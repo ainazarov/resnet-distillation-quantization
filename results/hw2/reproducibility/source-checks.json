@@ -1,0 +1,5 @@
+{
+  "train.py": "AST unchanged; comments only",
+  "android/quantize_student.py": "AST unchanged; comments only",
+  "hw2/verify_environment.py": "syntax compilation passed"
+}

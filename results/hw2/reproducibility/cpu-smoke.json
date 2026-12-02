@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "utc": "2026-12-02T19:23:18.822373+00:00",
+  "mode": "eager",
+  "python": "3.11.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "pillow": "11.3.0",
+    "numpy": "2.4.6"
+  },
+  "model_sha256": {
+    "teacher": "9e3df3a516df3ff8c67052ec66f7aed901e1f22943d704258aa5d9b31b3dfa20",
+    "distilled": "e3fa7754e35a355b561af8aefc625445a634d61704f714ad37ffd2736874194c"
+  },
+  "reference_sha256": "c502f4a299bd1c89dde5ca071ab7daf154567dcc76f4b55d3e3c4648f07bd7c7",
+  "photos": 101,
+  "ordered_top3_matches": {
+    "teacher": 101,
+    "distilled": 101
+  },
+  "intraop_threads": 4,
+  "interop_threads": 1,
+  "batch": 1,
+  "purpose": "Compatibility and prediction smoke check. Timing and full-test accuracy are measured separately."
+}

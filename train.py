@@ -38,6 +38,8 @@ def save(path, obj):
 
 
 def initialize(out, assets, seed):
+    # Save one ImageNet initialization, including the new 101-class head. Both
+    # student runs reload this file so their difference is the learning target.
     torch.manual_seed(seed)
     imagenet = assets / "resnet18-f37072fd.pth"
     if imagenet.is_file():
@@ -166,6 +168,8 @@ def train(args, role, fit, val, init, split_sha):
             print(f"Reusing completed {role} run", flush=True)
             return
     model = student_from(init, args.device)
+    # The teacher supplies fixed targets. eval() disables dropout and BatchNorm
+    # updates, while requires_grad_(False) excludes its weights from backprop.
     teacher = to_device(load_teacher(teacher_path), args.device).requires_grad_(False).eval() if distilled else None
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01,
                                   fused=args.device.type == "cuda")
@@ -189,6 +193,8 @@ def train(args, role, fit, val, init, split_sha):
 
     for epoch in range(len(history) + 1, args.epochs + 1):
         model.train()
+        # Reusing the epoch seed reproduces the sample order and augmentation
+        # stream in CE and KD runs; the first-batch hash catches input drift.
         epoch_seed = args.seed + epoch
         torch.manual_seed(epoch_seed)
         epoch_start = time.monotonic()
@@ -215,11 +221,20 @@ def train(args, role, fit, val, init, split_sha):
             with torch.autocast(args.device.type, dtype=torch.bfloat16, enabled=args.amp):
                 if teacher is not None:
                     with torch.no_grad():
+                        # T=2 softens the teacher distribution, exposing relative
+                        # preferences among classes beyond its largest logit.
+                        # Both models receive this very same augmented tensor.
                         targets = F.softmax(teacher(images).float() / 2, dim=1)
                 logits = model(images)
                 loss = F.cross_entropy(logits.float(), labels)
                 if teacher is not None:
+                    # PyTorch expects log student probabilities followed by
+                    # teacher probabilities: this computes KL(teacher || student).
+                    # batchmean sums class contributions and averages examples.
                     kl = F.kl_div(F.log_softmax(logits.float() / 2, dim=1), targets, reduction="batchmean")
+                    # Keep 50% ground-truth CE and 50% distillation. Multiplying
+                    # KL by T^2=4 compensates the temperature's gradient scaling.
+                    # Loss arithmetic uses FP32 even during BF16 GPU training.
                     loss = 0.5 * loss + 0.5 * 4 * kl
             loss.backward()
             optimizer.step()
@@ -237,6 +252,8 @@ def train(args, role, fit, val, init, split_sha):
         if not math.isfinite(mean_loss):
             raise RuntimeError(f"Non-finite {role} loss in epoch {epoch}")
         evaluated, _ = score({role: model}, val, args)
+        # Select using held-out training-split validation only. The official
+        # test split is evaluated after training and never selects a checkpoint.
         metrics = evaluated[role]
         rank = (metrics["top3_correct"], metrics["top1_correct"])
         if rank > best_score:

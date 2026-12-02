@@ -1,0 +1,7433 @@
+{
+  "mode": "latency",
+  "run": 2,
+  "pid": 3401,
+  "device_model": "SM-S926B",
+  "android_version": "16",
+  "android_sdk": 36,
+  "threads": 4,
+  "batch_size": 1,
+  "warmups": 20,
+  "photos": 101,
+  "executorch": "1.5.1",
+  "file_cache": "warm",
+  "load_mode": "MMAP",
+  "start_unix_ms": 1796241034286,
+  "debugger_attached": false,
+  "asset_sha256": {
+    "reference.json": "ede2455f2a8c444fce2f50ebab21dc7414ee95d0aca7a74162b87f564c68839a",
+    "classes_food101.txt": "efe7060c0e6aa88c98d3ad9532240013747f6b2179d45e1f750527890437c59d",
+    "photos/044.jpg": "0deafd59f1b9e7deb4334af6059e6874a5fa093dae270e5c0648e3a18a14ba7d",
+    "photos/032.jpg": "3231741e5715e501fb1ab631b781849c23a29415a3acd4aed498f3fede4e9b70",
+    "photos/063.jpg": "34ad2c6d091f96f79112b0121add0a3b11786cb88cc95b6dc922e46b8c9adb99",
+    "photos/009.jpg": "48c70747970ceed8a97e2e553d2166935c57137dada78d4a24f1a12d5a079721",
+    "photos/066.jpg": "0b14e5a674933b342f44b1a35f1619704db02b30c0889417d1241a8e5bae7e26",
+    "photos/030.jpg": "273042b75da54358e27220693955ef5ad9566d1ed51e3bad424f4bbbb4000da7",
+    "photos/001.jpg": "179531ddb312403eece8db64a43365b558c6be3e5385192588f43e1a2387fffd",
+    "photos/078.jpg": "28ace57222cfcec8d908645c01d107bc7b1d56a73e9c0c44675cee498744fc82",
+    "photos/015.jpg": "18b5b832ed118cfdf0aaeb65ad48cf907a449530fcf53b09676749f8526e411f",
+    "photos/079.jpg": "6616ed4f04c8be39647e58d9d56d7ba1ee4ae2192f2d4ea046f8f958318cd4c9",
+    "photos/073.jpg": "52f0e0a7f49930b29e271d07044e29eaac0975d132970552bc52c5421c5cb122",
+    "photos/010.jpg": "0c243dfe5f9004266634d4b99e5019ffa491806c12d35989a1a3db3c4b19c1b5",
+    "photos/100.jpg": "103779287f2f2d4e021f4230a91f1f62143a5f8655370e4bf4ebfa45824b767a",
+    "photos/042.jpg": "12053d25f68b5dc465385d08c91e8ea3fb194fc1a118ac068def55fc286fd520",
+    "photos/055.jpg": "3c5b06962cd85c0918b03e3cd3b749ef746794da061db1e972a9d8d2895bfefb",
+    "photos/041.jpg": "1dd76da330f94879392a787a9402f43f815c6fbdfe90bb5905890025e66f0a63",
+    "photos/049.jpg": "11d6cc468878697e9b4711191c394717a7ca66f00a985fed47419147643a3c3b",
+    "photos/095.jpg": "77d0db13939e092baed6793304c2dfa63026e0e63638e23bbf0d9b29310d2262",
+    "photos/074.jpg": "3c9ba9475eb4a8663a306ee7cfb153dcf3e812e3766443ad6ca0f941ebb9b7ac",
+    "photos/056.jpg": "0df993bcf7ec2175acd431f66ebf2b4a755655c39139807d2c18a5ded978b4e3",
+    "photos/058.jpg": "51c04de8bf2ced71078ffc44544e0c73f31fc4a495213318ddc90fe8be4f5953",
+    "photos/008.jpg": "327d6be2a44812b8b576af8ebd94c8ebc53fe33488b2c228cee9a90226b6175b",
+    "photos/021.jpg": "708fba8349203fd8720fb3b3dbe53993abb5b592720017f2130fa252020286d6",
+    "photos/033.jpg": "01d734c307e4ee54c744d28c3babc894ee275d3aaf86a7b2cdfc55407ce75a65",
+    "photos/080.jpg": "05a077ea4212f79f8659720a4a992307bf7e50b9103dbf5d9cb88a5e211d6e21",
+    "photos/065.jpg": "02cf5dc8916412ae926e202fee3b17963d8bb80056170734927c3a36a8ca25d7",
+    "photos/052.jpg": "0534ef796cb841b498b5d9c766115955aafaec985abd544748ecfb0cd295d071",
+    "photos/084.jpg": "41aa7ac61e93b15ceb45b415acaf0576fdef2db2dc4f69918aa08b911ff81f91",
+    "photos/026.jpg": "5f617dfe38b2f8be5c79680ae5fe201c24a0bddccc26ad164923b8a391611533",
+    "photos/070.jpg": "2cf6233d928d9389f363ad80c412ecf7a266897fb96ca392e8cd61a9fb1a8607",
+    "photos/050.jpg": "2840e0aaa0c49c083f1bcd969b8fc73b0f9e717c37e41ed84dffa42a81fbfadd",
+    "photos/093.jpg": "3f74acffa696d66b6d77f421b1d96825b04593bf9725603812792c709ffc1fd8",
+    "photos/048.jpg": "481bb1fda9406248ab9fe923ed907e9d52944235a0ace02f8d0f5b6c5d0098e2",
+    "photos/060.jpg": "0787e0c79091d215ae745cfd430ff05640f5d801368c053c94c841ee4bca9ea2",
+    "photos/037.jpg": "362e3102cb4afd478120585b288b01d9993848ef4cb9e4b894c618029896c1da",
+    "photos/047.jpg": "29587b70e7660da0dbc82fed763e5a37b9dbc852b56fe33b856d6ac0621f7e00",
+    "photos/045.jpg": "12bc575e145f55a64ebf8393e24741b3f0627c8729b05cc90ffb4b4d30e294e8",
+    "photos/099.jpg": "11dd552f13ca09ef4f984ebc67b965499503ea928cf362cf2272cbeec1ec9c06",
+    "photos/088.jpg": "025534b4a54b10d74204b33274688d2d3c39bc0aa45698ad7d4c51a1e9442d39",
+    "photos/091.jpg": "39d5cb707269e3db8114522cb5f8a75c8f4eabc30eb1af6b8126c83f55b196f6",
+    "photos/012.jpg": "0bc1c1c0c4de3ed8c9714385eaee45d89008be30ef08c68c8e84adb689a5c380",
+    "photos/036.jpg": "a64c33b5e3ecfc702ef66d72301ba5a587b17d53cd62c2298dac53e24463e392",
+    "photos/023.jpg": "0c01ff934aa4e8ea005aed89f965c22fc584528574fb70f85849ac65b9141654",
+    "photos/039.jpg": "2eb4ec2b346a7b040d7f7127b27eb3983396309b9ac4749a9a52a64eea205859",
+    "photos/040.jpg": "250b4b9e728e9b146a148dd37a55f8ef8aaeadacc797948e0830bb0917445f72",
+    "photos/018.jpg": "0f4e5dec2373102369b1996de61fea371f62e22eaa6d9f716fa0caf3126d5207",
+    "photos/067.jpg": "0ad72b862a781833863a66f195c115b04110df64a261bd2ef9a5d3b5cbc96517",
+    "photos/062.jpg": "24d3e05ba557354c6ccb3e96998686e68a1a561cf35d3f2d375c9450253d2fad",
+    "photos/061.jpg": "5367fadc168cc7525f99cade79dddbfd36339b9dbd57d50bc0858ede02fb40ee",
+    "photos/007.jpg": "0ba63035b57d1366a53347b16ef87d5c85c78833d01723d47ff44fa004ddf129",
+    "photos/034.jpg": "2a4b10906f51d5dc220cb294ea680b8500087a6cb096ec447dd82423bb7edcb4",
+    "photos/082.jpg": "0a49f3aa284a137bb1899f705cca60c08c3fe609424f1b9925524ad2aa470e91",
+    "photos/046.jpg": "9080560d0cecea2aa905be253f9c719c6aecfb045a5d2b9009f3efe7fc5d36f8",
+    "photos/002.jpg": "23655210853c863e4bb7b392a854dd806523f45562d0e8b8018ef1ed2c4015df",
+    "photos/051.jpg": "3d3a75ce5bd4eb4b725634c5b0a51e836ea5ea5432893ded028441db846b7f25",
+    "photos/016.jpg": "2decf0492fc198619a7b959d4559110e0dd220ac5e2d137bac63639ae6298a67",
+    "photos/038.jpg": "034905ab30865591207199e36fa655868627f2cfbfe4baa5201f6133ef2b4062",
+    "photos/059.jpg": "26a9c67f3345f493701388de1b9827173e65e356da399333d1a647bdfebe46dc",
+    "photos/076.jpg": "01bd8716c78ecb753b08332d17928f785b668f75d2223280445ed9dd878c48c3",
+    "photos/022.jpg": "04cda73e86dcf4d9697e4b57e6c77cdd3d9013cbb3ce89c492ffea20bb5e0718",
+    "photos/006.jpg": "71dc601eca3cbfd496242db63e01bf97e820a558eb3327815474e10611e7ce2c",
+    "photos/024.jpg": "017c4471c7740474468680fc05ed5734b5c30b559866b239d3a84220cd9ccbf0",
+    "photos/005.jpg": "270e81b129321c6d660e8f08ebfa3a88e47e069f95b93ccce0afcbe3d626d03c",
+    "photos/092.jpg": "15c5ba38037f7cb1568844bbd804c72a3ca6e3e514ac5199a27b3398cfed2bc1",
+    "photos/068.jpg": "081f72af11d3dc89a557ac05c890e918cd1026a92446209e4d67d22467fd849b",
+    "photos/083.jpg": "119985c88eb3095ee28ea9ad081a9bba9e2f2b62ed1b19a3cd426cb7f11b0a55",
+    "photos/019.jpg": "19686149c89ae8b4efd27f07e07566b7bb5989eefe1f3813ebf51a6e4c442ffa",
+    "photos/072.jpg": "6bc99408ebcf16f6368deb5a4d4db979d15330291c5350f9c673e5f8e23552be",
+    "photos/043.jpg": "aacbeba1920c53ad4b8e7f06117fb1294fadaf66b5d790e801929740c2bf5da1",
+    "photos/087.jpg": "23192b7b3cfd5164c3fcdc83dff3126e9153e0de260386c0bd092c32172d2fc5",
+    "photos/020.jpg": "1ec085bb5daddf65251b289fac31346622dbb4678ceed2b1cb53f2fe652310d2",
+    "photos/000.jpg": "14db6e36451c6ab48178350215abf6201da7a0659d4f0b4c206a62ac06fe1b03",
+    "photos/096.jpg": "43f4048fee5c4d732b3171f16bb6ef471870945b924e760d9786abef017b8bb3",
+    "photos/057.jpg": "1469649150816ae822024ac33b3f754da25bcf4d090f95b4049468c20c61d0ac",
+    "photos/097.jpg": "290f4a3fb0a45effd8400e6052611f847958dda72b7e7291f60faf3978c9c293",
+    "photos/053.jpg": "000fd17ddd979a80ef71d96f69cc3b4cfdc8027dd3406e30d438a0a09051c75d",
+    "photos/090.jpg": "19d5953fee0e630138b343078ac8d615c01296a5ea7f79be5552e7d5e034a104",
+    "photos/025.jpg": "7dc2c81f62cd02cef3bc69d05b90c6666a9730cc8c8b3b4059e5fc63f2bd71fc",
+    "photos/071.jpg": "002d7fe0a801f7202b9df11320b0f81241cefa6160e5f4bd51f407e690053acb",
+    "photos/085.jpg": "0c3e3ad66f814fb0f11c71842201b3c02d75408d97e77d35d36bfa4044e5b936",
+    "photos/077.jpg": "8a8c70fde9191ff8f58c5956a198be185ff2f2add9932ee9f06925f7e511917f",
+    "photos/064.jpg": "6255777a293dfdbb0d4662f910d0fcf7ed1872d94ef3fe92680b680a4d47bd37",
+    "photos/029.jpg": "4dde164045caab54818413b91c52043eeb5635f396270d9f0603d4c424d018ec",
+    "photos/027.jpg": "30aff4b388ef61dc5b93ba4a0648c495544c0a9205471463695cb4a44b00e6e6",
+    "photos/089.jpg": "1998f9d284fc82a2100efd74cf1c6610c6f6c1ab76b727cfa2099d264c075df6",
+    "photos/098.jpg": "2021e589bb82df2c12d6915cca27c6897b13da5a4a3ebdb59076ae947d7d3a2e",
+    "photos/004.jpg": "017500acecc0df6860154d80d1346bb27a818fbc36a498f204a53b6ceabefe5d",
+    "photos/054.jpg": "09d2548f3e1e766ef939e5d67909efc6a65b52dbccf8329f0ed9610573afb940",
+    "photos/075.jpg": "105dcb8333fdfdc54f358e1617a994b6c4e0d231647406a0b701bdcbef950789",
+    "photos/011.jpg": "4e8b02445dfdca52fd84c9e49827a1ed408c2a1f62ef75001ba3e73ec1bcc2fe",
+    "photos/069.jpg": "09282341b27029b2717d5e511497bccd92900983ea71c12bdac892d35f26fe88",
+    "photos/086.jpg": "1f6ee4cda119b4bd3685de0fad0fa13143b0e77495dc6aa03ba9c1fbab6b37f6",
+    "photos/013.jpg": "09158773b4bae9eaeea418e7e5bcca991d919931436b2aa3c5f047b4fa9ccbe8",
+    "photos/017.jpg": "2369fbedde35f41eda6388e5a6b3cf0f0759e15de86676a958b4ade1b12b65d4",
+    "photos/028.jpg": "0ec077144b259aa4ea0d647004e02f405599e0bd813df77b6161580f5ea5d5b4",
+    "photos/031.jpg": "0d838ea98e1aa3876dab36aea15c7698f9390ca18c068914ae01b9220f69840e",
+    "photos/035.jpg": "4908d996f4d94640c1f67d06be8edc8ba0a76ab49b1dbffc9d7b8bb125998b22",
+    "photos/094.jpg": "0569391c82e00281ff95ef0d440b1b8a0a86d567feeffcacccf4c5a23ceca3ad",
+    "photos/003.jpg": "00b2b08ad2d15c5156c40b09f421490e9d473614a0cf287b0569bb335e16dcc7",
+    "photos/014.jpg": "0d2b8a3108efd7298b8fe92ebca06a572363e74241ce0800dd5e0409eb9d370a",
+    "photos/081.jpg": "007a78ae43399e6d8a3ac5c9d900e1944ecc77880104b9506fff52aa5909194d",
+    "models/teacher.pte": "5a8ebdc194825bcd9472470f76faea098cfd054d53a367b5a7c9cfd82eeb7831",
+    "models/plain.pte": "8799d2c0d629ada6711ffdf58c13f8bfca442c3ca3320b8002ad505a2f761595",
+    "models/distilled.pte": "4b9158b00b0e6a10e4943e4b6de56e51b4b8340b6b833435d829d4ef7d230f9c",
+    "models/resnet18_int8.pte": "cef57b2a723b5f424f78363e051fa09f6bc87589fa703150a58f303ece26be75"
+  },
+  "power_save_start": false,
+  "thermal_status_start": 0,
+  "soc": "s5e9945",
+  "summary": {
+    "teacher": {
+      "median_forward_ms": 52.395274,
+      "p95_jpeg_to_top3_ms": 68.49332,
+      "ordered_python_matches": 101,
+      "requests": 101
+    },
+    "plain": {
+      "median_forward_ms": 23.86375,
+      "p95_jpeg_to_top3_ms": 34.573633,
+      "ordered_python_matches": 101,
+      "requests": 101
+    },
+    "distilled": {
+      "median_forward_ms": 24.228711,
+      "p95_jpeg_to_top3_ms": 34.589961,
+      "ordered_python_matches": 101,
+      "requests": 101
+    },
+    "resnet18_int8": {
+      "median_forward_ms": 5.800391,
+      "p95_jpeg_to_top3_ms": 12.535,
+      "ordered_python_matches": 101,
+      "requests": 101
+    }
+  },
+  "rows": [
+    {
+      "id": "fried_rice/3331345",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.562149,
+      "jpeg_to_top3_ms": 27.423321,
+      "top3": [
+        44,
+        71,
+        14
+      ],
+      "python_top3": [
+        44,
+        71,
+        14
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fried_rice/3331345",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.833945,
+      "jpeg_to_top3_ms": 9.516132,
+      "top3": [
+        44,
+        71,
+        14
+      ],
+      "python_top3": [
+        44,
+        71,
+        14
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fried_rice/3331345",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 48.673008,
+      "jpeg_to_top3_ms": 53.688164,
+      "top3": [
+        44,
+        71,
+        46
+      ],
+      "python_top3": [
+        44,
+        71,
+        46
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fried_rice/3331345",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 21.93754,
+      "jpeg_to_top3_ms": 26.762422,
+      "top3": [
+        44,
+        71,
+        7
+      ],
+      "python_top3": [
+        44,
+        71,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "dumplings/2630977",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 4.686133,
+      "jpeg_to_top3_ms": 8.834258,
+      "top3": [
+        32,
+        76,
+        86
+      ],
+      "python_top3": [
+        32,
+        76,
+        86
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "dumplings/2630977",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 49.126914,
+      "jpeg_to_top3_ms": 53.924922,
+      "top3": [
+        32,
+        94,
+        75
+      ],
+      "python_top3": [
+        32,
+        94,
+        75
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "dumplings/2630977",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 22.372969,
+      "jpeg_to_top3_ms": 26.589453,
+      "top3": [
+        32,
+        52,
+        47
+      ],
+      "python_top3": [
+        32,
+        52,
+        47
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "dumplings/2630977",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 21.811679,
+      "jpeg_to_top3_ms": 26.393633,
+      "top3": [
+        32,
+        76,
+        7
+      ],
+      "python_top3": [
+        32,
+        76,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macarons/3166758",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 48.901836,
+      "jpeg_to_top3_ms": 54.156445,
+      "top3": [
+        63,
+        55,
+        83
+      ],
+      "python_top3": [
+        63,
+        55,
+        83
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macarons/3166758",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 21.625391,
+      "jpeg_to_top3_ms": 26.812461,
+      "top3": [
+        63,
+        94,
+        83
+      ],
+      "python_top3": [
+        63,
+        94,
+        83
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macarons/3166758",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.542109,
+      "jpeg_to_top3_ms": 28.368789,
+      "top3": [
+        63,
+        94,
+        98
+      ],
+      "python_top3": [
+        63,
+        94,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macarons/3166758",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 4.885195,
+      "jpeg_to_top3_ms": 10.016172,
+      "top3": [
+        63,
+        94,
+        98
+      ],
+      "python_top3": [
+        63,
+        94,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "breakfast_burrito/140461",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 21.778985,
+      "jpeg_to_top3_ms": 25.811836,
+      "top3": [
+        10,
+        9,
+        17
+      ],
+      "python_top3": [
+        10,
+        9,
+        17
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "breakfast_burrito/140461",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 21.668946,
+      "jpeg_to_top3_ms": 25.358242,
+      "top3": [
+        10,
+        17,
+        9
+      ],
+      "python_top3": [
+        10,
+        17,
+        9
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "breakfast_burrito/140461",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 4.921719,
+      "jpeg_to_top3_ms": 8.628164,
+      "top3": [
+        10,
+        17,
+        9
+      ],
+      "python_top3": [
+        10,
+        17,
+        9
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "breakfast_burrito/140461",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 48.896602,
+      "jpeg_to_top3_ms": 52.547734,
+      "top3": [
+        17,
+        10,
+        9
+      ],
+      "python_top3": [
+        17,
+        10,
+        9
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "nachos/121508",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.00125,
+      "jpeg_to_top3_ms": 26.125977,
+      "top3": [
+        66,
+        96,
+        56
+      ],
+      "python_top3": [
+        66,
+        96,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "nachos/121508",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.736953,
+      "jpeg_to_top3_ms": 8.999179,
+      "top3": [
+        66,
+        96,
+        56
+      ],
+      "python_top3": [
+        66,
+        96,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "nachos/121508",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 48.75668,
+      "jpeg_to_top3_ms": 53.079492,
+      "top3": [
+        66,
+        51,
+        19
+      ],
+      "python_top3": [
+        66,
+        51,
+        19
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "nachos/121508",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 21.853672,
+      "jpeg_to_top3_ms": 26.35875,
+      "top3": [
+        66,
+        96,
+        56
+      ],
+      "python_top3": [
+        66,
+        96,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "deviled_eggs/1642423",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 5.052422,
+      "jpeg_to_top3_ms": 9.755156,
+      "top3": [
+        30,
+        87,
+        16
+      ],
+      "python_top3": [
+        30,
+        87,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "deviled_eggs/1642423",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.16125,
+      "jpeg_to_top3_ms": 56.038633,
+      "top3": [
+        30,
+        32,
+        87
+      ],
+      "python_top3": [
+        30,
+        32,
+        87
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "deviled_eggs/1642423",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 22.234218,
+      "jpeg_to_top3_ms": 26.772539,
+      "top3": [
+        30,
+        87,
+        16
+      ],
+      "python_top3": [
+        30,
+        87,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "deviled_eggs/1642423",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.612266,
+      "jpeg_to_top3_ms": 27.453945,
+      "top3": [
+        30,
+        87,
+        16
+      ],
+      "python_top3": [
+        30,
+        87,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baby_back_ribs/519489",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 52.258477,
+      "jpeg_to_top3_ms": 57.828516,
+      "top3": [
+        1,
+        80,
+        7
+      ],
+      "python_top3": [
+        1,
+        80,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baby_back_ribs/519489",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.84293,
+      "jpeg_to_top3_ms": 27.450469,
+      "top3": [
+        1,
+        7,
+        80
+      ],
+      "python_top3": [
+        1,
+        7,
+        80
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baby_back_ribs/519489",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.24918,
+      "jpeg_to_top3_ms": 26.968477,
+      "top3": [
+        1,
+        96,
+        66
+      ],
+      "python_top3": [
+        1,
+        96,
+        66
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baby_back_ribs/519489",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 4.941133,
+      "jpeg_to_top3_ms": 9.619336,
+      "top3": [
+        1,
+        66,
+        96
+      ],
+      "python_top3": [
+        1,
+        66,
+        96
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "poutine/2312311",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 22.615195,
+      "jpeg_to_top3_ms": 27.048164,
+      "top3": [
+        47,
+        82,
+        67
+      ],
+      "python_top3": [
+        47,
+        82,
+        67
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "poutine/2312311",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 22.952227,
+      "jpeg_to_top3_ms": 27.5375,
+      "top3": [
+        47,
+        82,
+        10
+      ],
+      "python_top3": [
+        47,
+        82,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "poutine/2312311",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.136953,
+      "jpeg_to_top3_ms": 10.365156,
+      "top3": [
+        47,
+        82,
+        10
+      ],
+      "python_top3": [
+        47,
+        82,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "poutine/2312311",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.045274,
+      "jpeg_to_top3_ms": 57.453515,
+      "top3": [
+        78,
+        40,
+        47
+      ],
+      "python_top3": [
+        78,
+        40,
+        47
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ceviche/826746",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.134961,
+      "jpeg_to_top3_ms": 26.590391,
+      "top3": [
+        15,
+        87,
+        96
+      ],
+      "python_top3": [
+        15,
+        87,
+        96
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ceviche/826746",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.922422,
+      "jpeg_to_top3_ms": 9.518945,
+      "top3": [
+        15,
+        87,
+        89
+      ],
+      "python_top3": [
+        15,
+        87,
+        89
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ceviche/826746",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.245078,
+      "jpeg_to_top3_ms": 54.706055,
+      "top3": [
+        15,
+        89,
+        92
+      ],
+      "python_top3": [
+        15,
+        89,
+        92
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ceviche/826746",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.55461,
+      "jpeg_to_top3_ms": 27.155469,
+      "top3": [
+        15,
+        89,
+        56
+      ],
+      "python_top3": [
+        15,
+        89,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "prime_rib/3260842",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 4.968555,
+      "jpeg_to_top3_ms": 9.003907,
+      "top3": [
+        79,
+        93,
+        77
+      ],
+      "python_top3": [
+        79,
+        93,
+        77
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "prime_rib/3260842",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.508828,
+      "jpeg_to_top3_ms": 54.541328,
+      "top3": [
+        79,
+        93,
+        37
+      ],
+      "python_top3": [
+        79,
+        93,
+        37
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "prime_rib/3260842",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 22.470898,
+      "jpeg_to_top3_ms": 26.451719,
+      "top3": [
+        79,
+        93,
+        37
+      ],
+      "python_top3": [
+        79,
+        93,
+        37
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "prime_rib/3260842",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.064687,
+      "jpeg_to_top3_ms": 26.139961,
+      "top3": [
+        79,
+        93,
+        77
+      ],
+      "python_top3": [
+        79,
+        93,
+        77
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "panna_cotta/3746420",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 50.235664,
+      "jpeg_to_top3_ms": 54.816094,
+      "top3": [
+        73,
+        99,
+        57
+      ],
+      "python_top3": [
+        73,
+        99,
+        57
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "panna_cotta/3746420",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.601524,
+      "jpeg_to_top3_ms": 27.049063,
+      "top3": [
+        73,
+        17,
+        94
+      ],
+      "python_top3": [
+        73,
+        17,
+        94
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "panna_cotta/3746420",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.215703,
+      "jpeg_to_top3_ms": 26.752657,
+      "top3": [
+        73,
+        17,
+        13
+      ],
+      "python_top3": [
+        73,
+        17,
+        13
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "panna_cotta/3746420",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.204258,
+      "jpeg_to_top3_ms": 10.249297,
+      "top3": [
+        73,
+        17,
+        13
+      ],
+      "python_top3": [
+        73,
+        17,
+        13
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bruschetta/642089",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 22.888906,
+      "jpeg_to_top3_ms": 27.485078,
+      "top3": [
+        10,
+        31,
+        97
+      ],
+      "python_top3": [
+        10,
+        31,
+        97
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bruschetta/642089",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 22.242226,
+      "jpeg_to_top3_ms": 27.043985,
+      "top3": [
+        10,
+        42,
+        31
+      ],
+      "python_top3": [
+        10,
+        42,
+        31
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bruschetta/642089",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 4.971289,
+      "jpeg_to_top3_ms": 10.874648,
+      "top3": [
+        10,
+        42,
+        31
+      ],
+      "python_top3": [
+        10,
+        42,
+        31
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bruschetta/642089",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.462618,
+      "jpeg_to_top3_ms": 56.119063,
+      "top3": [
+        10,
+        42,
+        97
+      ],
+      "python_top3": [
+        10,
+        42,
+        97
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "waffles/1648664",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.350117,
+      "jpeg_to_top3_ms": 26.415117,
+      "top3": [
+        100,
+        82,
+        87
+      ],
+      "python_top3": [
+        100,
+        82,
+        87
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "waffles/1648664",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.951914,
+      "jpeg_to_top3_ms": 8.797109,
+      "top3": [
+        100,
+        82,
+        47
+      ],
+      "python_top3": [
+        100,
+        82,
+        47
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "waffles/1648664",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.855742,
+      "jpeg_to_top3_ms": 54.709454,
+      "top3": [
+        100,
+        5,
+        73
+      ],
+      "python_top3": [
+        100,
+        5,
+        73
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "waffles/1648664",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.63164,
+      "jpeg_to_top3_ms": 26.646562,
+      "top3": [
+        82,
+        100,
+        87
+      ],
+      "python_top3": [
+        82,
+        100,
+        87
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_toast/1849074",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 4.91125,
+      "jpeg_to_top3_ms": 9.570586,
+      "top3": [
+        42,
+        31,
+        16
+      ],
+      "python_top3": [
+        42,
+        31,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_toast/1849074",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 49.599727,
+      "jpeg_to_top3_ms": 54.231367,
+      "top3": [
+        42,
+        50,
+        12
+      ],
+      "python_top3": [
+        42,
+        50,
+        12
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_toast/1849074",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 22.599687,
+      "jpeg_to_top3_ms": 27.349102,
+      "top3": [
+        42,
+        31,
+        93
+      ],
+      "python_top3": [
+        42,
+        31,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_toast/1849074",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.761328,
+      "jpeg_to_top3_ms": 27.456211,
+      "top3": [
+        42,
+        31,
+        16
+      ],
+      "python_top3": [
+        42,
+        31,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_dog/67755",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 50.978437,
+      "jpeg_to_top3_ms": 55.033086,
+      "top3": [
+        55,
+        61,
+        38
+      ],
+      "python_top3": [
+        55,
+        61,
+        38
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_dog/67755",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.842461,
+      "jpeg_to_top3_ms": 27.463008,
+      "top3": [
+        55,
+        53,
+        61
+      ],
+      "python_top3": [
+        55,
+        53,
+        61
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_dog/67755",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.858828,
+      "jpeg_to_top3_ms": 26.73164,
+      "top3": [
+        55,
+        53,
+        61
+      ],
+      "python_top3": [
+        55,
+        53,
+        61
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_dog/67755",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 4.874414,
+      "jpeg_to_top3_ms": 10.041094,
+      "top3": [
+        55,
+        53,
+        61
+      ],
+      "python_top3": [
+        55,
+        53,
+        61
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_onion_soup/801168",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 22.245859,
+      "jpeg_to_top3_ms": 25.931836,
+      "top3": [
+        41,
+        59,
+        62
+      ],
+      "python_top3": [
+        41,
+        59,
+        62
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_onion_soup/801168",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 22.064531,
+      "jpeg_to_top3_ms": 25.976328,
+      "top3": [
+        41,
+        59,
+        27
+      ],
+      "python_top3": [
+        41,
+        59,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_onion_soup/801168",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 4.88582,
+      "jpeg_to_top3_ms": 8.625665,
+      "top3": [
+        41,
+        59,
+        27
+      ],
+      "python_top3": [
+        41,
+        59,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_onion_soup/801168",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.720977,
+      "jpeg_to_top3_ms": 55.423516,
+      "top3": [
+        41,
+        59,
+        90
+      ],
+      "python_top3": [
+        41,
+        59,
+        90
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_cheese_sandwich/226046",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.487656,
+      "jpeg_to_top3_ms": 26.630664,
+      "top3": [
+        49,
+        98,
+        25
+      ],
+      "python_top3": [
+        49,
+        98,
+        25
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_cheese_sandwich/226046",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.979218,
+      "jpeg_to_top3_ms": 8.937148,
+      "top3": [
+        49,
+        98,
+        25
+      ],
+      "python_top3": [
+        49,
+        98,
+        25
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_cheese_sandwich/226046",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 52.504257,
+      "jpeg_to_top3_ms": 56.445586,
+      "top3": [
+        49,
+        28,
+        67
+      ],
+      "python_top3": [
+        49,
+        28,
+        67
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_cheese_sandwich/226046",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.165352,
+      "jpeg_to_top3_ms": 26.117265,
+      "top3": [
+        49,
+        25,
+        98
+      ],
+      "python_top3": [
+        49,
+        25,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sushi/1245193",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 4.94,
+      "jpeg_to_top3_ms": 7.986446,
+      "top3": [
+        95,
+        86,
+        76
+      ],
+      "python_top3": [
+        95,
+        86,
+        76
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sushi/1245193",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.47375,
+      "jpeg_to_top3_ms": 53.514922,
+      "top3": [
+        95,
+        86,
+        76
+      ],
+      "python_top3": [
+        95,
+        86,
+        76
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sushi/1245193",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 22.006679,
+      "jpeg_to_top3_ms": 25.240898,
+      "top3": [
+        95,
+        86,
+        10
+      ],
+      "python_top3": [
+        95,
+        86,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sushi/1245193",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 21.884804,
+      "jpeg_to_top3_ms": 25.019141,
+      "top3": [
+        95,
+        86,
+        76
+      ],
+      "python_top3": [
+        95,
+        86,
+        76
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "peking_duck/3020706",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 50.159649,
+      "jpeg_to_top3_ms": 54.780586,
+      "top3": [
+        7,
+        80,
+        70
+      ],
+      "python_top3": [
+        7,
+        80,
+        70
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "peking_duck/3020706",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.419102,
+      "jpeg_to_top3_ms": 27.103008,
+      "top3": [
+        7,
+        70,
+        80
+      ],
+      "python_top3": [
+        7,
+        70,
+        80
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "peking_duck/3020706",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 23.122461,
+      "jpeg_to_top3_ms": 27.834258,
+      "top3": [
+        7,
+        70,
+        80
+      ],
+      "python_top3": [
+        7,
+        70,
+        80
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "peking_duck/3020706",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.715195,
+      "jpeg_to_top3_ms": 10.420547,
+      "top3": [
+        7,
+        70,
+        80
+      ],
+      "python_top3": [
+        7,
+        70,
+        80
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "huevos_rancheros/728966",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 22.364648,
+      "jpeg_to_top3_ms": 26.936797,
+      "top3": [
+        56,
+        59,
+        7
+      ],
+      "python_top3": [
+        56,
+        59,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "huevos_rancheros/728966",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 21.913281,
+      "jpeg_to_top3_ms": 26.639648,
+      "top3": [
+        56,
+        59,
+        7
+      ],
+      "python_top3": [
+        56,
+        59,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "huevos_rancheros/728966",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.361016,
+      "jpeg_to_top3_ms": 9.74332,
+      "top3": [
+        56,
+        59,
+        7
+      ],
+      "python_top3": [
+        56,
+        59,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "huevos_rancheros/728966",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.959179,
+      "jpeg_to_top3_ms": 56.322305,
+      "top3": [
+        56,
+        90,
+        59
+      ],
+      "python_top3": [
+        56,
+        90,
+        59
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ice_cream/2005858",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.465,
+      "jpeg_to_top3_ms": 27.097735,
+      "top3": [
+        58,
+        22,
+        21
+      ],
+      "python_top3": [
+        58,
+        22,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ice_cream/2005858",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 5.223008,
+      "jpeg_to_top3_ms": 9.775274,
+      "top3": [
+        58,
+        22,
+        21
+      ],
+      "python_top3": [
+        58,
+        22,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ice_cream/2005858",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.297696,
+      "jpeg_to_top3_ms": 54.847734,
+      "top3": [
+        58,
+        29,
+        22
+      ],
+      "python_top3": [
+        58,
+        29,
+        22
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ice_cream/2005858",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.658906,
+      "jpeg_to_top3_ms": 27.151836,
+      "top3": [
+        58,
+        16,
+        22
+      ],
+      "python_top3": [
+        58,
+        16,
+        22
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bread_pudding/423174",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 5.788477,
+      "jpeg_to_top3_ms": 11.630782,
+      "top3": [
+        8,
+        0,
+        74
+      ],
+      "python_top3": [
+        8,
+        0,
+        74
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bread_pudding/423174",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 51.07543,
+      "jpeg_to_top3_ms": 55.100742,
+      "top3": [
+        8,
+        0,
+        20
+      ],
+      "python_top3": [
+        8,
+        0,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bread_pudding/423174",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 23.86375,
+      "jpeg_to_top3_ms": 27.530273,
+      "top3": [
+        0,
+        8,
+        74
+      ],
+      "python_top3": [
+        0,
+        8,
+        74
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bread_pudding/423174",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.314258,
+      "jpeg_to_top3_ms": 26.062618,
+      "top3": [
+        8,
+        0,
+        74
+      ],
+      "python_top3": [
+        8,
+        0,
+        74
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_cake/3120351",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 51.24164,
+      "jpeg_to_top3_ms": 55.548399,
+      "top3": [
+        12,
+        21,
+        23
+      ],
+      "python_top3": [
+        12,
+        21,
+        23
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_cake/3120351",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.000078,
+      "jpeg_to_top3_ms": 26.285039,
+      "top3": [
+        42,
+        100,
+        72
+      ],
+      "python_top3": [
+        42,
+        100,
+        72
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_cake/3120351",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.379414,
+      "jpeg_to_top3_ms": 26.663359,
+      "top3": [
+        21,
+        72,
+        42
+      ],
+      "python_top3": [
+        21,
+        72,
+        42
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_cake/3120351",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.472304,
+      "jpeg_to_top3_ms": 12.409102,
+      "top3": [
+        21,
+        42,
+        72
+      ],
+      "python_top3": [
+        21,
+        42,
+        72
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "edamame/3669870",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 22.278867,
+      "jpeg_to_top3_ms": 25.895117,
+      "top3": [
+        33,
+        51,
+        88
+      ],
+      "python_top3": [
+        33,
+        51,
+        88
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "edamame/3669870",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 21.857461,
+      "jpeg_to_top3_ms": 25.487773,
+      "top3": [
+        33,
+        88,
+        99
+      ],
+      "python_top3": [
+        33,
+        88,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "edamame/3669870",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.023242,
+      "jpeg_to_top3_ms": 8.736328,
+      "top3": [
+        33,
+        88,
+        99
+      ],
+      "python_top3": [
+        33,
+        88,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "edamame/3669870",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.618945,
+      "jpeg_to_top3_ms": 55.367617,
+      "top3": [
+        33,
+        85,
+        99
+      ],
+      "python_top3": [
+        33,
+        85,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pulled_pork_sandwich/3760542",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 21.974023,
+      "jpeg_to_top3_ms": 25.387539,
+      "top3": [
+        70,
+        80,
+        91
+      ],
+      "python_top3": [
+        70,
+        80,
+        91
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pulled_pork_sandwich/3760542",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.89711,
+      "jpeg_to_top3_ms": 8.324102,
+      "top3": [
+        70,
+        80,
+        91
+      ],
+      "python_top3": [
+        70,
+        80,
+        91
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pulled_pork_sandwich/3760542",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 49.795234,
+      "jpeg_to_top3_ms": 53.175391,
+      "top3": [
+        80,
+        70,
+        7
+      ],
+      "python_top3": [
+        80,
+        70,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pulled_pork_sandwich/3760542",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.430508,
+      "jpeg_to_top3_ms": 25.84664,
+      "top3": [
+        70,
+        91,
+        80
+      ],
+      "python_top3": [
+        70,
+        91,
+        80
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "mussels/1032631",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 4.91,
+      "jpeg_to_top3_ms": 7.764648,
+      "top3": [
+        65,
+        71,
+        17
+      ],
+      "python_top3": [
+        65,
+        71,
+        17
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "mussels/1032631",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 52.729648,
+      "jpeg_to_top3_ms": 55.542656,
+      "top3": [
+        65,
+        71,
+        24
+      ],
+      "python_top3": [
+        65,
+        71,
+        24
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "mussels/1032631",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 24.356758,
+      "jpeg_to_top3_ms": 27.265196,
+      "top3": [
+        65,
+        71,
+        24
+      ],
+      "python_top3": [
+        65,
+        71,
+        24
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "mussels/1032631",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 23.698671,
+      "jpeg_to_top3_ms": 26.710078,
+      "top3": [
+        65,
+        71,
+        17
+      ],
+      "python_top3": [
+        65,
+        71,
+        17
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gyoza/3368789",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 52.293438,
+      "jpeg_to_top3_ms": 56.747578,
+      "top3": [
+        52,
+        32,
+        97
+      ],
+      "python_top3": [
+        52,
+        32,
+        97
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gyoza/3368789",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 23.303516,
+      "jpeg_to_top3_ms": 28.821172,
+      "top3": [
+        52,
+        32,
+        41
+      ],
+      "python_top3": [
+        52,
+        32,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gyoza/3368789",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.425664,
+      "jpeg_to_top3_ms": 27.034687,
+      "top3": [
+        52,
+        32,
+        41
+      ],
+      "python_top3": [
+        52,
+        32,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gyoza/3368789",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.066953,
+      "jpeg_to_top3_ms": 9.634961,
+      "top3": [
+        52,
+        32,
+        41
+      ],
+      "python_top3": [
+        52,
+        32,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "risotto/2739060",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 24.029297,
+      "jpeg_to_top3_ms": 28.415664,
+      "top3": [
+        84,
+        82,
+        47
+      ],
+      "python_top3": [
+        84,
+        82,
+        47
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "risotto/2739060",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 23.0125,
+      "jpeg_to_top3_ms": 27.341289,
+      "top3": [
+        84,
+        24,
+        47
+      ],
+      "python_top3": [
+        84,
+        24,
+        47
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "risotto/2739060",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.933008,
+      "jpeg_to_top3_ms": 10.174843,
+      "top3": [
+        84,
+        24,
+        47
+      ],
+      "python_top3": [
+        84,
+        24,
+        47
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "risotto/2739060",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 49.537812,
+      "jpeg_to_top3_ms": 53.917852,
+      "top3": [
+        84,
+        89,
+        62
+      ],
+      "python_top3": [
+        84,
+        89,
+        62
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "crab_cakes/2316460",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 21.994023,
+      "jpeg_to_top3_ms": 25.373867,
+      "top3": [
+        26,
+        37,
+        50
+      ],
+      "python_top3": [
+        26,
+        37,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "crab_cakes/2316460",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.981289,
+      "jpeg_to_top3_ms": 8.346289,
+      "top3": [
+        26,
+        37,
+        50
+      ],
+      "python_top3": [
+        26,
+        37,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "crab_cakes/2316460",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 52.395274,
+      "jpeg_to_top3_ms": 55.624922,
+      "top3": [
+        26,
+        87,
+        50
+      ],
+      "python_top3": [
+        26,
+        87,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "crab_cakes/2316460",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 23.191132,
+      "jpeg_to_top3_ms": 26.549765,
+      "top3": [
+        26,
+        37,
+        77
+      ],
+      "python_top3": [
+        26,
+        37,
+        77
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pad_thai/3828756",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 4.895352,
+      "jpeg_to_top3_ms": 8.035625,
+      "top3": [
+        70,
+        44,
+        50
+      ],
+      "python_top3": [
+        70,
+        44,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pad_thai/3828756",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.837344,
+      "jpeg_to_top3_ms": 53.910313,
+      "top3": [
+        70,
+        18,
+        50
+      ],
+      "python_top3": [
+        70,
+        18,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pad_thai/3828756",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 23.23957,
+      "jpeg_to_top3_ms": 26.303516,
+      "top3": [
+        70,
+        44,
+        18
+      ],
+      "python_top3": [
+        70,
+        44,
+        18
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pad_thai/3828756",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.19004,
+      "jpeg_to_top3_ms": 25.303867,
+      "top3": [
+        70,
+        44,
+        50
+      ],
+      "python_top3": [
+        70,
+        44,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_salmon/2540331",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 51.313789,
+      "jpeg_to_top3_ms": 55.439922,
+      "top3": [
+        50,
+        46,
+        55
+      ],
+      "python_top3": [
+        50,
+        46,
+        55
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_salmon/2540331",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.132226,
+      "jpeg_to_top3_ms": 26.072969,
+      "top3": [
+        50,
+        46,
+        55
+      ],
+      "python_top3": [
+        50,
+        46,
+        55
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_salmon/2540331",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.0425,
+      "jpeg_to_top3_ms": 26.071641,
+      "top3": [
+        50,
+        46,
+        12
+      ],
+      "python_top3": [
+        50,
+        46,
+        12
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "grilled_salmon/2540331",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.020938,
+      "jpeg_to_top3_ms": 8.797188,
+      "top3": [
+        50,
+        46,
+        12
+      ],
+      "python_top3": [
+        50,
+        46,
+        12
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "steak/504349",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 22.678321,
+      "jpeg_to_top3_ms": 27.936914,
+      "top3": [
+        37,
+        93,
+        79
+      ],
+      "python_top3": [
+        37,
+        93,
+        79
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "steak/504349",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 22.552344,
+      "jpeg_to_top3_ms": 29.045196,
+      "top3": [
+        93,
+        37,
+        77
+      ],
+      "python_top3": [
+        93,
+        37,
+        77
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "steak/504349",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.598125,
+      "jpeg_to_top3_ms": 10.899766,
+      "top3": [
+        93,
+        37,
+        77
+      ],
+      "python_top3": [
+        93,
+        37,
+        77
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "steak/504349",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 50.365312,
+      "jpeg_to_top3_ms": 57.634844,
+      "top3": [
+        93,
+        79,
+        37
+      ],
+      "python_top3": [
+        93,
+        79,
+        37
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "greek_salad/193155",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.13125,
+      "jpeg_to_top3_ms": 26.045899,
+      "top3": [
+        48,
+        36,
+        11
+      ],
+      "python_top3": [
+        48,
+        36,
+        11
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "greek_salad/193155",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.926562,
+      "jpeg_to_top3_ms": 8.816133,
+      "top3": [
+        48,
+        36,
+        11
+      ],
+      "python_top3": [
+        48,
+        36,
+        11
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "greek_salad/193155",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.378633,
+      "jpeg_to_top3_ms": 54.561953,
+      "top3": [
+        48,
+        11,
+        13
+      ],
+      "python_top3": [
+        48,
+        11,
+        13
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "greek_salad/193155",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.993047,
+      "jpeg_to_top3_ms": 26.996523,
+      "top3": [
+        48,
+        5,
+        11
+      ],
+      "python_top3": [
+        48,
+        5,
+        11
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_bisque/2179217",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 5.570274,
+      "jpeg_to_top3_ms": 9.927969,
+      "top3": [
+        60,
+        18,
+        41
+      ],
+      "python_top3": [
+        60,
+        18,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_bisque/2179217",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.538789,
+      "jpeg_to_top3_ms": 54.778711,
+      "top3": [
+        60,
+        18,
+        64
+      ],
+      "python_top3": [
+        60,
+        18,
+        64
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_bisque/2179217",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 23.226602,
+      "jpeg_to_top3_ms": 27.574062,
+      "top3": [
+        60,
+        18,
+        41
+      ],
+      "python_top3": [
+        60,
+        18,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_bisque/2179217",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.337032,
+      "jpeg_to_top3_ms": 26.938282,
+      "top3": [
+        60,
+        18,
+        41
+      ],
+      "python_top3": [
+        60,
+        18,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "filet_mignon/138362",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 50.108164,
+      "jpeg_to_top3_ms": 53.688828,
+      "top3": [
+        37,
+        93,
+        26
+      ],
+      "python_top3": [
+        37,
+        93,
+        26
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "filet_mignon/138362",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.189141,
+      "jpeg_to_top3_ms": 25.943242,
+      "top3": [
+        26,
+        99,
+        37
+      ],
+      "python_top3": [
+        26,
+        99,
+        37
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "filet_mignon/138362",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.453906,
+      "jpeg_to_top3_ms": 25.960391,
+      "top3": [
+        37,
+        26,
+        99
+      ],
+      "python_top3": [
+        37,
+        26,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "filet_mignon/138362",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.019375,
+      "jpeg_to_top3_ms": 8.514219,
+      "top3": [
+        37,
+        26,
+        99
+      ],
+      "python_top3": [
+        37,
+        26,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gnocchi/3821730",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 23.050117,
+      "jpeg_to_top3_ms": 27.549765,
+      "top3": [
+        84,
+        82,
+        47
+      ],
+      "python_top3": [
+        84,
+        82,
+        47
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gnocchi/3821730",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 23.114688,
+      "jpeg_to_top3_ms": 27.61957,
+      "top3": [
+        82,
+        47,
+        89
+      ],
+      "python_top3": [
+        82,
+        47,
+        89
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gnocchi/3821730",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.510078,
+      "jpeg_to_top3_ms": 9.995391,
+      "top3": [
+        82,
+        47,
+        89
+      ],
+      "python_top3": [
+        82,
+        47,
+        89
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "gnocchi/3821730",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.249101,
+      "jpeg_to_top3_ms": 55.735664,
+      "top3": [
+        47,
+        82,
+        35
+      ],
+      "python_top3": [
+        47,
+        82,
+        35
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "frozen_yogurt/2750098",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 23.066796,
+      "jpeg_to_top3_ms": 27.521093,
+      "top3": [
+        45,
+        5,
+        78
+      ],
+      "python_top3": [
+        45,
+        5,
+        78
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "frozen_yogurt/2750098",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 5.45836,
+      "jpeg_to_top3_ms": 9.9675,
+      "top3": [
+        45,
+        5,
+        78
+      ],
+      "python_top3": [
+        45,
+        5,
+        78
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "frozen_yogurt/2750098",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.065625,
+      "jpeg_to_top3_ms": 54.473516,
+      "top3": [
+        45,
+        58,
+        78
+      ],
+      "python_top3": [
+        45,
+        58,
+        78
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "frozen_yogurt/2750098",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.276289,
+      "jpeg_to_top3_ms": 26.78043,
+      "top3": [
+        45,
+        5,
+        78
+      ],
+      "python_top3": [
+        45,
+        5,
+        78
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tuna_tartare/884242",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 5.347813,
+      "jpeg_to_top3_ms": 9.863789,
+      "top3": [
+        99,
+        4,
+        15
+      ],
+      "python_top3": [
+        99,
+        4,
+        15
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tuna_tartare/884242",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.592188,
+      "jpeg_to_top3_ms": 55.09332,
+      "top3": [
+        99,
+        4,
+        8
+      ],
+      "python_top3": [
+        99,
+        4,
+        8
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tuna_tartare/884242",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 22.686406,
+      "jpeg_to_top3_ms": 27.417187,
+      "top3": [
+        99,
+        4,
+        10
+      ],
+      "python_top3": [
+        99,
+        4,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tuna_tartare/884242",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 23.252773,
+      "jpeg_to_top3_ms": 27.819727,
+      "top3": [
+        99,
+        4,
+        15
+      ],
+      "python_top3": [
+        99,
+        4,
+        15
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "seaweed_salad/3270222",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 51.137851,
+      "jpeg_to_top3_ms": 55.563555,
+      "top3": [
+        88,
+        84,
+        29
+      ],
+      "python_top3": [
+        88,
+        84,
+        29
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "seaweed_salad/3270222",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 24.369414,
+      "jpeg_to_top3_ms": 29.133125,
+      "top3": [
+        88,
+        5,
+        99
+      ],
+      "python_top3": [
+        88,
+        5,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "seaweed_salad/3270222",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.459648,
+      "jpeg_to_top3_ms": 26.872851,
+      "top3": [
+        88,
+        84,
+        5
+      ],
+      "python_top3": [
+        88,
+        84,
+        5
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "seaweed_salad/3270222",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.572657,
+      "jpeg_to_top3_ms": 10.020312,
+      "top3": [
+        88,
+        84,
+        5
+      ],
+      "python_top3": [
+        88,
+        84,
+        5
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_carbonara/1804630",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 23.003047,
+      "jpeg_to_top3_ms": 27.481211,
+      "top3": [
+        91,
+        90,
+        67
+      ],
+      "python_top3": [
+        91,
+        90,
+        67
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_carbonara/1804630",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 22.328711,
+      "jpeg_to_top3_ms": 26.936406,
+      "top3": [
+        91,
+        90,
+        67
+      ],
+      "python_top3": [
+        91,
+        90,
+        67
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_carbonara/1804630",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.62375,
+      "jpeg_to_top3_ms": 9.979141,
+      "top3": [
+        91,
+        90,
+        67
+      ],
+      "python_top3": [
+        91,
+        90,
+        67
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_carbonara/1804630",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 52.479532,
+      "jpeg_to_top3_ms": 56.980703,
+      "top3": [
+        91,
+        90,
+        62
+      ],
+      "python_top3": [
+        91,
+        90,
+        62
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cannoli/2181827",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.31957,
+      "jpeg_to_top3_ms": 25.761368,
+      "top3": [
+        12,
+        2,
+        39
+      ],
+      "python_top3": [
+        12,
+        2,
+        39
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cannoli/2181827",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.880976,
+      "jpeg_to_top3_ms": 8.068789,
+      "top3": [
+        12,
+        2,
+        39
+      ],
+      "python_top3": [
+        12,
+        2,
+        39
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cannoli/2181827",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.707383,
+      "jpeg_to_top3_ms": 54.166562,
+      "top3": [
+        12,
+        50,
+        92
+      ],
+      "python_top3": [
+        12,
+        50,
+        92
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cannoli/2181827",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.2325,
+      "jpeg_to_top3_ms": 25.713867,
+      "top3": [
+        2,
+        12,
+        0
+      ],
+      "python_top3": [
+        2,
+        12,
+        0
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "falafel/3376916",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 4.993203,
+      "jpeg_to_top3_ms": 8.852304,
+      "top3": [
+        36,
+        26,
+        4
+      ],
+      "python_top3": [
+        36,
+        26,
+        4
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "falafel/3376916",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.669492,
+      "jpeg_to_top3_ms": 54.53,
+      "top3": [
+        36,
+        26,
+        31
+      ],
+      "python_top3": [
+        36,
+        26,
+        31
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "falafel/3376916",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 22.330586,
+      "jpeg_to_top3_ms": 26.65668,
+      "top3": [
+        36,
+        26,
+        4
+      ],
+      "python_top3": [
+        36,
+        26,
+        4
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "falafel/3376916",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 24.230078,
+      "jpeg_to_top3_ms": 28.317578,
+      "top3": [
+        36,
+        26,
+        4
+      ],
+      "python_top3": [
+        36,
+        26,
+        4
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "churros/3479518",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 50.289805,
+      "jpeg_to_top3_ms": 54.230547,
+      "top3": [
+        23,
+        93,
+        42
+      ],
+      "python_top3": [
+        23,
+        93,
+        42
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "churros/3479518",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.348242,
+      "jpeg_to_top3_ms": 26.677812,
+      "top3": [
+        23,
+        42,
+        1
+      ],
+      "python_top3": [
+        23,
+        42,
+        1
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "churros/3479518",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.356992,
+      "jpeg_to_top3_ms": 26.2125,
+      "top3": [
+        23,
+        1,
+        42
+      ],
+      "python_top3": [
+        23,
+        1,
+        42
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "churros/3479518",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 4.98875,
+      "jpeg_to_top3_ms": 8.952968,
+      "top3": [
+        23,
+        1,
+        42
+      ],
+      "python_top3": [
+        23,
+        1,
+        42
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "foie_gras/1979453",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 23.604766,
+      "jpeg_to_top3_ms": 27.158789,
+      "top3": [
+        37,
+        93,
+        79
+      ],
+      "python_top3": [
+        37,
+        93,
+        79
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "foie_gras/1979453",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 23.070234,
+      "jpeg_to_top3_ms": 26.896484,
+      "top3": [
+        81,
+        37,
+        79
+      ],
+      "python_top3": [
+        81,
+        37,
+        79
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "foie_gras/1979453",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.147148,
+      "jpeg_to_top3_ms": 9.634219,
+      "top3": [
+        37,
+        81,
+        79
+      ],
+      "python_top3": [
+        37,
+        81,
+        79
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "foie_gras/1979453",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.336094,
+      "jpeg_to_top3_ms": 54.82789,
+      "top3": [
+        39,
+        87,
+        93
+      ],
+      "python_top3": [
+        39,
+        87,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_fries/3543947",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 22.338047,
+      "jpeg_to_top3_ms": 27.329648,
+      "top3": [
+        40,
+        23,
+        20
+      ],
+      "python_top3": [
+        40,
+        23,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_fries/3543947",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 4.975585,
+      "jpeg_to_top3_ms": 9.857812,
+      "top3": [
+        40,
+        23,
+        20
+      ],
+      "python_top3": [
+        40,
+        23,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_fries/3543947",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.755977,
+      "jpeg_to_top3_ms": 55.326914,
+      "top3": [
+        40,
+        78,
+        45
+      ],
+      "python_top3": [
+        40,
+        78,
+        45
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "french_fries/3543947",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.940273,
+      "jpeg_to_top3_ms": 27.910586,
+      "top3": [
+        40,
+        78,
+        38
+      ],
+      "python_top3": [
+        40,
+        78,
+        38
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_curry/418069",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 5.357618,
+      "jpeg_to_top3_ms": 10.067109,
+      "top3": [
+        18,
+        89,
+        93
+      ],
+      "python_top3": [
+        18,
+        89,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_curry/418069",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 54.159727,
+      "jpeg_to_top3_ms": 58.692929,
+      "top3": [
+        18,
+        77,
+        93
+      ],
+      "python_top3": [
+        18,
+        77,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_curry/418069",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 23.85043,
+      "jpeg_to_top3_ms": 28.731132,
+      "top3": [
+        18,
+        93,
+        89
+      ],
+      "python_top3": [
+        18,
+        93,
+        89
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_curry/418069",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.476446,
+      "jpeg_to_top3_ms": 27.189922,
+      "top3": [
+        18,
+        89,
+        93
+      ],
+      "python_top3": [
+        18,
+        89,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "omelette/3156980",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 50.790274,
+      "jpeg_to_top3_ms": 54.34668,
+      "top3": [
+        72,
+        49,
+        27
+      ],
+      "python_top3": [
+        72,
+        49,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "omelette/3156980",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 22.361171,
+      "jpeg_to_top3_ms": 26.428085,
+      "top3": [
+        0,
+        72,
+        6
+      ],
+      "python_top3": [
+        0,
+        72,
+        6
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "omelette/3156980",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 25.163281,
+      "jpeg_to_top3_ms": 28.770703,
+      "top3": [
+        0,
+        72,
+        6
+      ],
+      "python_top3": [
+        0,
+        72,
+        6
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "omelette/3156980",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 5.03914,
+      "jpeg_to_top3_ms": 8.749649,
+      "top3": [
+        0,
+        72,
+        85
+      ],
+      "python_top3": [
+        0,
+        72,
+        85
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macaroni_and_cheese/1439523",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 22.347227,
+      "jpeg_to_top3_ms": 26.701914,
+      "top3": [
+        62,
+        40,
+        91
+      ],
+      "python_top3": [
+        62,
+        40,
+        91
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macaroni_and_cheese/1439523",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 25.528047,
+      "jpeg_to_top3_ms": 30.045547,
+      "top3": [
+        62,
+        91,
+        40
+      ],
+      "python_top3": [
+        62,
+        91,
+        40
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macaroni_and_cheese/1439523",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 4.981875,
+      "jpeg_to_top3_ms": 9.651133,
+      "top3": [
+        62,
+        91,
+        40
+      ],
+      "python_top3": [
+        62,
+        91,
+        40
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "macaroni_and_cheese/1439523",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.410781,
+      "jpeg_to_top3_ms": 55.655235,
+      "top3": [
+        62,
+        91,
+        78
+      ],
+      "python_top3": [
+        62,
+        91,
+        78
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_roll_sandwich/1863757",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 24.228711,
+      "jpeg_to_top3_ms": 28.843125,
+      "top3": [
+        61,
+        80,
+        10
+      ],
+      "python_top3": [
+        61,
+        80,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_roll_sandwich/1863757",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 5.001054,
+      "jpeg_to_top3_ms": 9.530274,
+      "top3": [
+        61,
+        80,
+        10
+      ],
+      "python_top3": [
+        61,
+        80,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_roll_sandwich/1863757",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.061172,
+      "jpeg_to_top3_ms": 54.719258,
+      "top3": [
+        61,
+        38,
+        25
+      ],
+      "python_top3": [
+        61,
+        38,
+        25
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lobster_roll_sandwich/1863757",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.536641,
+      "jpeg_to_top3_ms": 27.558164,
+      "top3": [
+        61,
+        80,
+        15
+      ],
+      "python_top3": [
+        61,
+        80,
+        15
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bibimbap/83215",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 5.061524,
+      "jpeg_to_top3_ms": 9.298321,
+      "top3": [
+        7,
+        81,
+        88
+      ],
+      "python_top3": [
+        7,
+        81,
+        88
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bibimbap/83215",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 50.739336,
+      "jpeg_to_top3_ms": 54.712149,
+      "top3": [
+        7,
+        81,
+        97
+      ],
+      "python_top3": [
+        7,
+        81,
+        97
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bibimbap/83215",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 23.434609,
+      "jpeg_to_top3_ms": 28.066836,
+      "top3": [
+        7,
+        81,
+        88
+      ],
+      "python_top3": [
+        7,
+        81,
+        88
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "bibimbap/83215",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 23.854961,
+      "jpeg_to_top3_ms": 27.830469,
+      "top3": [
+        7,
+        81,
+        88
+      ],
+      "python_top3": [
+        7,
+        81,
+        88
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "eggs_benedict/1653071",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 52.102227,
+      "jpeg_to_top3_ms": 56.669883,
+      "top3": [
+        34,
+        10,
+        28
+      ],
+      "python_top3": [
+        34,
+        10,
+        28
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "eggs_benedict/1653071",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 23.225703,
+      "jpeg_to_top3_ms": 27.8425,
+      "top3": [
+        34,
+        13,
+        28
+      ],
+      "python_top3": [
+        34,
+        13,
+        28
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "eggs_benedict/1653071",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 22.268516,
+      "jpeg_to_top3_ms": 27.027852,
+      "top3": [
+        34,
+        13,
+        26
+      ],
+      "python_top3": [
+        34,
+        13,
+        26
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "eggs_benedict/1653071",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 4.988321,
+      "jpeg_to_top3_ms": 9.438946,
+      "top3": [
+        34,
+        13,
+        26
+      ],
+      "python_top3": [
+        34,
+        13,
+        26
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ravioli/3086649",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 23.083711,
+      "jpeg_to_top3_ms": 26.816758,
+      "top3": [
+        82,
+        91,
+        89
+      ],
+      "python_top3": [
+        82,
+        91,
+        89
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ravioli/3086649",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 22.405,
+      "jpeg_to_top3_ms": 26.362696,
+      "top3": [
+        82,
+        91,
+        89
+      ],
+      "python_top3": [
+        82,
+        91,
+        89
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ravioli/3086649",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 5.193789,
+      "jpeg_to_top3_ms": 9.206328,
+      "top3": [
+        82,
+        91,
+        89
+      ],
+      "python_top3": [
+        82,
+        91,
+        89
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ravioli/3086649",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 51.272422,
+      "jpeg_to_top3_ms": 54.941172,
+      "top3": [
+        82,
+        3,
+        18
+      ],
+      "python_top3": [
+        82,
+        3,
+        18
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "garlic_bread/1799852",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 23.076484,
+      "jpeg_to_top3_ms": 27.589726,
+      "top3": [
+        46,
+        68,
+        10
+      ],
+      "python_top3": [
+        46,
+        68,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "garlic_bread/1799852",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 5.800391,
+      "jpeg_to_top3_ms": 10.62457,
+      "top3": [
+        46,
+        68,
+        10
+      ],
+      "python_top3": [
+        46,
+        68,
+        10
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "garlic_bread/1799852",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 50.56082,
+      "jpeg_to_top3_ms": 55.326094,
+      "top3": [
+        46,
+        49,
+        42
+      ],
+      "python_top3": [
+        46,
+        49,
+        42
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "garlic_bread/1799852",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 22.793281,
+      "jpeg_to_top3_ms": 27.592343,
+      "top3": [
+        46,
+        85,
+        42
+      ],
+      "python_top3": [
+        46,
+        85,
+        42
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baklava/2379083",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 7.62418,
+      "jpeg_to_top3_ms": 12.167969,
+      "top3": [
+        2,
+        85,
+        0
+      ],
+      "python_top3": [
+        2,
+        85,
+        0
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baklava/2379083",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 51.442812,
+      "jpeg_to_top3_ms": 55.928282,
+      "top3": [
+        2,
+        85,
+        31
+      ],
+      "python_top3": [
+        2,
+        85,
+        31
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baklava/2379083",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 23.087344,
+      "jpeg_to_top3_ms": 27.651445,
+      "top3": [
+        2,
+        0,
+        85
+      ],
+      "python_top3": [
+        2,
+        0,
+        85
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "baklava/2379083",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 22.655859,
+      "jpeg_to_top3_ms": 27.137187,
+      "top3": [
+        2,
+        85,
+        0
+      ],
+      "python_top3": [
+        2,
+        85,
+        0
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "guacamole/1407255",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 51.769375,
+      "jpeg_to_top3_ms": 56.225391,
+      "top3": [
+        51,
+        91,
+        11
+      ],
+      "python_top3": [
+        51,
+        91,
+        11
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "guacamole/1407255",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 27.276641,
+      "jpeg_to_top3_ms": 31.814727,
+      "top3": [
+        51,
+        11,
+        48
+      ],
+      "python_top3": [
+        51,
+        11,
+        48
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "guacamole/1407255",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 28.585508,
+      "jpeg_to_top3_ms": 36.171563,
+      "top3": [
+        51,
+        11,
+        18
+      ],
+      "python_top3": [
+        51,
+        11,
+        18
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "guacamole/1407255",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.125195,
+      "jpeg_to_top3_ms": 11.655039,
+      "top3": [
+        51,
+        11,
+        18
+      ],
+      "python_top3": [
+        51,
+        11,
+        18
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheese_plate/1769785",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.285196,
+      "jpeg_to_top3_ms": 32.723321,
+      "top3": [
+        16,
+        34,
+        17
+      ],
+      "python_top3": [
+        16,
+        34,
+        17
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheese_plate/1769785",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 27.760665,
+      "jpeg_to_top3_ms": 33.287852,
+      "top3": [
+        16,
+        34,
+        67
+      ],
+      "python_top3": [
+        16,
+        34,
+        67
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheese_plate/1769785",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.205547,
+      "jpeg_to_top3_ms": 11.765547,
+      "top3": [
+        16,
+        34,
+        67
+      ],
+      "python_top3": [
+        16,
+        34,
+        67
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheese_plate/1769785",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.396094,
+      "jpeg_to_top3_ms": 67.878398,
+      "top3": [
+        16,
+        67,
+        57
+      ],
+      "python_top3": [
+        16,
+        67,
+        57
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fish_and_chips/2497717",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 27.839062,
+      "jpeg_to_top3_ms": 33.312383,
+      "top3": [
+        38,
+        97,
+        20
+      ],
+      "python_top3": [
+        38,
+        97,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fish_and_chips/2497717",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.275508,
+      "jpeg_to_top3_ms": 11.652969,
+      "top3": [
+        38,
+        97,
+        20
+      ],
+      "python_top3": [
+        38,
+        97,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fish_and_chips/2497717",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.155742,
+      "jpeg_to_top3_ms": 77.148672,
+      "top3": [
+        38,
+        20,
+        97
+      ],
+      "python_top3": [
+        38,
+        20,
+        97
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fish_and_chips/2497717",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 28.148477,
+      "jpeg_to_top3_ms": 33.614727,
+      "top3": [
+        38,
+        20,
+        43
+      ],
+      "python_top3": [
+        38,
+        20,
+        43
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lasagna/3437022",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.483633,
+      "jpeg_to_top3_ms": 12.267578,
+      "top3": [
+        59,
+        77,
+        93
+      ],
+      "python_top3": [
+        59,
+        77,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lasagna/3437022",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.119296,
+      "jpeg_to_top3_ms": 67.765118,
+      "top3": [
+        59,
+        56,
+        28
+      ],
+      "python_top3": [
+        59,
+        56,
+        28
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lasagna/3437022",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 27.664922,
+      "jpeg_to_top3_ms": 33.331328,
+      "top3": [
+        59,
+        41,
+        28
+      ],
+      "python_top3": [
+        59,
+        41,
+        28
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "lasagna/3437022",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 27.996016,
+      "jpeg_to_top3_ms": 33.625352,
+      "top3": [
+        59,
+        93,
+        77
+      ],
+      "python_top3": [
+        59,
+        93,
+        77
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pizza/2406842",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.398281,
+      "jpeg_to_top3_ms": 68.087539,
+      "top3": [
+        76,
+        67,
+        56
+      ],
+      "python_top3": [
+        76,
+        67,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pizza/2406842",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 27.694414,
+      "jpeg_to_top3_ms": 33.351172,
+      "top3": [
+        76,
+        67,
+        9
+      ],
+      "python_top3": [
+        76,
+        67,
+        9
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pizza/2406842",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 28.11164,
+      "jpeg_to_top3_ms": 33.838867,
+      "top3": [
+        76,
+        67,
+        66
+      ],
+      "python_top3": [
+        76,
+        67,
+        66
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pizza/2406842",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.928555,
+      "jpeg_to_top3_ms": 12.510977,
+      "top3": [
+        76,
+        67,
+        66
+      ],
+      "python_top3": [
+        76,
+        67,
+        66
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_mousse/2868214",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.753828,
+      "jpeg_to_top3_ms": 34.142734,
+      "top3": [
+        22,
+        21,
+        98
+      ],
+      "python_top3": [
+        22,
+        21,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_mousse/2868214",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 28.398359,
+      "jpeg_to_top3_ms": 33.221641,
+      "top3": [
+        21,
+        22,
+        39
+      ],
+      "python_top3": [
+        21,
+        22,
+        39
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_mousse/2868214",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.466992,
+      "jpeg_to_top3_ms": 11.151406,
+      "top3": [
+        21,
+        22,
+        39
+      ],
+      "python_top3": [
+        21,
+        22,
+        39
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chocolate_mousse/2868214",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.186328,
+      "jpeg_to_top3_ms": 66.768242,
+      "top3": [
+        22,
+        21,
+        39
+      ],
+      "python_top3": [
+        22,
+        21,
+        39
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beignets/1222571",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 29.282617,
+      "jpeg_to_top3_ms": 34.20086,
+      "top3": [
+        6,
+        9,
+        36
+      ],
+      "python_top3": [
+        6,
+        9,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beignets/1222571",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.594687,
+      "jpeg_to_top3_ms": 11.358086,
+      "top3": [
+        6,
+        9,
+        36
+      ],
+      "python_top3": [
+        6,
+        9,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beignets/1222571",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.483515,
+      "jpeg_to_top3_ms": 67.28332,
+      "top3": [
+        6,
+        12,
+        21
+      ],
+      "python_top3": [
+        6,
+        12,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beignets/1222571",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 27.689765,
+      "jpeg_to_top3_ms": 32.44,
+      "top3": [
+        6,
+        31,
+        36
+      ],
+      "python_top3": [
+        6,
+        31,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "clam_chowder/3868218",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.534453,
+      "jpeg_to_top3_ms": 11.889141,
+      "top3": [
+        24,
+        60,
+        41
+      ],
+      "python_top3": [
+        24,
+        60,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "clam_chowder/3868218",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.206055,
+      "jpeg_to_top3_ms": 67.426719,
+      "top3": [
+        24,
+        60,
+        41
+      ],
+      "python_top3": [
+        24,
+        60,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "clam_chowder/3868218",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 27.926836,
+      "jpeg_to_top3_ms": 33.2825,
+      "top3": [
+        24,
+        60,
+        41
+      ],
+      "python_top3": [
+        24,
+        60,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "clam_chowder/3868218",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 27.805859,
+      "jpeg_to_top3_ms": 33.251523,
+      "top3": [
+        24,
+        60,
+        41
+      ],
+      "python_top3": [
+        24,
+        60,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beet_salad/177929",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.156484,
+      "jpeg_to_top3_ms": 68.364805,
+      "top3": [
+        5,
+        88,
+        11
+      ],
+      "python_top3": [
+        5,
+        88,
+        11
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beet_salad/177929",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 28.453906,
+      "jpeg_to_top3_ms": 34.625078,
+      "top3": [
+        5,
+        13,
+        88
+      ],
+      "python_top3": [
+        5,
+        13,
+        88
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beet_salad/177929",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 28.867383,
+      "jpeg_to_top3_ms": 35.057149,
+      "top3": [
+        5,
+        39,
+        13
+      ],
+      "python_top3": [
+        5,
+        39,
+        13
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beet_salad/177929",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.464922,
+      "jpeg_to_top3_ms": 12.535,
+      "top3": [
+        5,
+        39,
+        13
+      ],
+      "python_top3": [
+        5,
+        39,
+        13
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spring_rolls/3619897",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.635312,
+      "jpeg_to_top3_ms": 33.093633,
+      "top3": [
+        92,
+        85,
+        20
+      ],
+      "python_top3": [
+        92,
+        85,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spring_rolls/3619897",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 28.494609,
+      "jpeg_to_top3_ms": 34.036562,
+      "top3": [
+        92,
+        85,
+        38
+      ],
+      "python_top3": [
+        92,
+        85,
+        38
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spring_rolls/3619897",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.550313,
+      "jpeg_to_top3_ms": 12.016094,
+      "top3": [
+        92,
+        38,
+        85
+      ],
+      "python_top3": [
+        92,
+        38,
+        85
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spring_rolls/3619897",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.465508,
+      "jpeg_to_top3_ms": 69.623008,
+      "top3": [
+        92,
+        20,
+        38
+      ],
+      "python_top3": [
+        92,
+        20,
+        38
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "onion_rings/71645",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 28.067031,
+      "jpeg_to_top3_ms": 32.543086,
+      "top3": [
+        68,
+        43,
+        23
+      ],
+      "python_top3": [
+        68,
+        43,
+        23
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "onion_rings/71645",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.829336,
+      "jpeg_to_top3_ms": 11.350195,
+      "top3": [
+        68,
+        43,
+        23
+      ],
+      "python_top3": [
+        68,
+        43,
+        23
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "onion_rings/71645",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.570742,
+      "jpeg_to_top3_ms": 67.134102,
+      "top3": [
+        68,
+        43,
+        20
+      ],
+      "python_top3": [
+        68,
+        43,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "onion_rings/71645",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 29.2975,
+      "jpeg_to_top3_ms": 33.990508,
+      "top3": [
+        68,
+        43,
+        23
+      ],
+      "python_top3": [
+        68,
+        43,
+        23
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "red_velvet_cake/1802478",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.468516,
+      "jpeg_to_top3_ms": 12.026836,
+      "top3": [
+        83,
+        98,
+        21
+      ],
+      "python_top3": [
+        83,
+        98,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "red_velvet_cake/1802478",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.214922,
+      "jpeg_to_top3_ms": 67.753321,
+      "top3": [
+        83,
+        21,
+        98
+      ],
+      "python_top3": [
+        83,
+        21,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "red_velvet_cake/1802478",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 27.825664,
+      "jpeg_to_top3_ms": 33.723398,
+      "top3": [
+        83,
+        98,
+        21
+      ],
+      "python_top3": [
+        83,
+        98,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "red_velvet_cake/1802478",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 27.673086,
+      "jpeg_to_top3_ms": 33.256172,
+      "top3": [
+        83,
+        98,
+        21
+      ],
+      "python_top3": [
+        83,
+        98,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_quesadilla/779730",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.29418,
+      "jpeg_to_top3_ms": 66.641484,
+      "top3": [
+        19,
+        25,
+        50
+      ],
+      "python_top3": [
+        19,
+        25,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_quesadilla/779730",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 27.958984,
+      "jpeg_to_top3_ms": 32.310117,
+      "top3": [
+        74,
+        19,
+        69
+      ],
+      "python_top3": [
+        74,
+        19,
+        69
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_quesadilla/779730",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 27.928399,
+      "jpeg_to_top3_ms": 32.344805,
+      "top3": [
+        25,
+        19,
+        69
+      ],
+      "python_top3": [
+        25,
+        19,
+        69
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_quesadilla/779730",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.498477,
+      "jpeg_to_top3_ms": 10.875781,
+      "top3": [
+        25,
+        19,
+        69
+      ],
+      "python_top3": [
+        25,
+        19,
+        69
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pancakes/470161",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.976523,
+      "jpeg_to_top3_ms": 33.427031,
+      "top3": [
+        72,
+        42,
+        56
+      ],
+      "python_top3": [
+        72,
+        42,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pancakes/470161",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 27.899414,
+      "jpeg_to_top3_ms": 33.431796,
+      "top3": [
+        72,
+        42,
+        56
+      ],
+      "python_top3": [
+        72,
+        42,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pancakes/470161",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.774687,
+      "jpeg_to_top3_ms": 12.301524,
+      "top3": [
+        72,
+        42,
+        56
+      ],
+      "python_top3": [
+        72,
+        42,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pancakes/470161",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.43332,
+      "jpeg_to_top3_ms": 67.850703,
+      "top3": [
+        72,
+        42,
+        56
+      ],
+      "python_top3": [
+        72,
+        42,
+        56
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fried_calamari/1021613",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 29.170273,
+      "jpeg_to_top3_ms": 34.697461,
+      "top3": [
+        43,
+        68,
+        73
+      ],
+      "python_top3": [
+        43,
+        68,
+        73
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fried_calamari/1021613",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.894609,
+      "jpeg_to_top3_ms": 12.614219,
+      "top3": [
+        43,
+        68,
+        73
+      ],
+      "python_top3": [
+        43,
+        68,
+        73
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fried_calamari/1021613",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.038047,
+      "jpeg_to_top3_ms": 67.565117,
+      "top3": [
+        43,
+        68,
+        73
+      ],
+      "python_top3": [
+        43,
+        68,
+        73
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "fried_calamari/1021613",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 27.92,
+      "jpeg_to_top3_ms": 33.543906,
+      "top3": [
+        43,
+        68,
+        20
+      ],
+      "python_top3": [
+        43,
+        68,
+        20
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "scallops/457077",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.61043,
+      "jpeg_to_top3_ms": 11.33418,
+      "top3": [
+        87,
+        26,
+        24
+      ],
+      "python_top3": [
+        87,
+        26,
+        24
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "scallops/457077",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.155703,
+      "jpeg_to_top3_ms": 66.838672,
+      "top3": [
+        87,
+        50,
+        26
+      ],
+      "python_top3": [
+        87,
+        50,
+        26
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "scallops/457077",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 28.240196,
+      "jpeg_to_top3_ms": 33.061406,
+      "top3": [
+        87,
+        26,
+        77
+      ],
+      "python_top3": [
+        87,
+        26,
+        77
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "scallops/457077",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 28.977187,
+      "jpeg_to_top3_ms": 33.6925,
+      "top3": [
+        87,
+        26,
+        24
+      ],
+      "python_top3": [
+        87,
+        26,
+        24
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_wings/3250522",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.330234,
+      "jpeg_to_top3_ms": 68.154883,
+      "top3": [
+        20,
+        71,
+        1
+      ],
+      "python_top3": [
+        20,
+        71,
+        1
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_wings/3250522",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 28.422266,
+      "jpeg_to_top3_ms": 34.373945,
+      "top3": [
+        20,
+        1,
+        78
+      ],
+      "python_top3": [
+        20,
+        1,
+        78
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_wings/3250522",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 27.96789,
+      "jpeg_to_top3_ms": 33.626641,
+      "top3": [
+        20,
+        1,
+        40
+      ],
+      "python_top3": [
+        20,
+        1,
+        40
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "chicken_wings/3250522",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.490586,
+      "jpeg_to_top3_ms": 12.237265,
+      "top3": [
+        20,
+        1,
+        40
+      ],
+      "python_top3": [
+        20,
+        1,
+        40
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "apple_pie/343461",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.81582,
+      "jpeg_to_top3_ms": 32.49293,
+      "top3": [
+        0,
+        46,
+        8
+      ],
+      "python_top3": [
+        0,
+        46,
+        8
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "apple_pie/343461",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 28.852891,
+      "jpeg_to_top3_ms": 33.593046,
+      "top3": [
+        0,
+        49,
+        2
+      ],
+      "python_top3": [
+        0,
+        49,
+        2
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "apple_pie/343461",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.448398,
+      "jpeg_to_top3_ms": 11.192812,
+      "top3": [
+        0,
+        49,
+        2
+      ],
+      "python_top3": [
+        0,
+        49,
+        2
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "apple_pie/343461",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.911016,
+      "jpeg_to_top3_ms": 67.641406,
+      "top3": [
+        0,
+        49,
+        2
+      ],
+      "python_top3": [
+        0,
+        49,
+        2
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tacos/622425",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 28.654375,
+      "jpeg_to_top3_ms": 33.788008,
+      "top3": [
+        96,
+        11,
+        36
+      ],
+      "python_top3": [
+        96,
+        11,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tacos/622425",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.361993,
+      "jpeg_to_top3_ms": 11.20582,
+      "top3": [
+        96,
+        11,
+        36
+      ],
+      "python_top3": [
+        96,
+        11,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tacos/622425",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.163907,
+      "jpeg_to_top3_ms": 66.72543,
+      "top3": [
+        96,
+        11,
+        36
+      ],
+      "python_top3": [
+        96,
+        11,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tacos/622425",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 28.471875,
+      "jpeg_to_top3_ms": 33.224961,
+      "top3": [
+        11,
+        96,
+        5
+      ],
+      "python_top3": [
+        11,
+        96,
+        5
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hummus/868622",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.538359,
+      "jpeg_to_top3_ms": 11.349922,
+      "top3": [
+        86,
+        57,
+        75
+      ],
+      "python_top3": [
+        86,
+        57,
+        75
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hummus/868622",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.250859,
+      "jpeg_to_top3_ms": 67.405196,
+      "top3": [
+        86,
+        57,
+        75
+      ],
+      "python_top3": [
+        86,
+        57,
+        75
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hummus/868622",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 28.334141,
+      "jpeg_to_top3_ms": 32.864063,
+      "top3": [
+        86,
+        75,
+        57
+      ],
+      "python_top3": [
+        86,
+        75,
+        57
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hummus/868622",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 28.144961,
+      "jpeg_to_top3_ms": 32.65914,
+      "top3": [
+        86,
+        57,
+        75
+      ],
+      "python_top3": [
+        86,
+        57,
+        75
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "takoyaki/893088",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.329727,
+      "jpeg_to_top3_ms": 68.285821,
+      "top3": [
+        97,
+        7,
+        74
+      ],
+      "python_top3": [
+        97,
+        7,
+        74
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "takoyaki/893088",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 28.027734,
+      "jpeg_to_top3_ms": 33.766914,
+      "top3": [
+        97,
+        10,
+        7
+      ],
+      "python_top3": [
+        97,
+        10,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "takoyaki/893088",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 27.733945,
+      "jpeg_to_top3_ms": 33.436172,
+      "top3": [
+        97,
+        10,
+        7
+      ],
+      "python_top3": [
+        97,
+        10,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "takoyaki/893088",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.635625,
+      "jpeg_to_top3_ms": 12.336954,
+      "top3": [
+        97,
+        10,
+        6
+      ],
+      "python_top3": [
+        97,
+        10,
+        6
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hamburger/2906568",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 29.543593,
+      "jpeg_to_top3_ms": 34.949766,
+      "top3": [
+        53,
+        61,
+        80
+      ],
+      "python_top3": [
+        53,
+        61,
+        80
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hamburger/2906568",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 27.96125,
+      "jpeg_to_top3_ms": 33.414336,
+      "top3": [
+        53,
+        99,
+        100
+      ],
+      "python_top3": [
+        53,
+        99,
+        100
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hamburger/2906568",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 7.244453,
+      "jpeg_to_top3_ms": 12.844453,
+      "top3": [
+        53,
+        99,
+        100
+      ],
+      "python_top3": [
+        53,
+        99,
+        100
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hamburger/2906568",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.919297,
+      "jpeg_to_top3_ms": 68.228008,
+      "top3": [
+        53,
+        80,
+        55
+      ],
+      "python_top3": [
+        53,
+        80,
+        55
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_bolognese/3248158",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 27.66875,
+      "jpeg_to_top3_ms": 32.341016,
+      "top3": [
+        90,
+        91,
+        93
+      ],
+      "python_top3": [
+        90,
+        91,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_bolognese/3248158",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.441328,
+      "jpeg_to_top3_ms": 11.044844,
+      "top3": [
+        90,
+        91,
+        93
+      ],
+      "python_top3": [
+        90,
+        91,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_bolognese/3248158",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.131836,
+      "jpeg_to_top3_ms": 66.64039,
+      "top3": [
+        91,
+        90,
+        81
+      ],
+      "python_top3": [
+        91,
+        90,
+        81
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "spaghetti_bolognese/3248158",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 27.872148,
+      "jpeg_to_top3_ms": 32.517735,
+      "top3": [
+        90,
+        91,
+        7
+      ],
+      "python_top3": [
+        90,
+        91,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "club_sandwich/2369002",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.641914,
+      "jpeg_to_top3_ms": 12.302968,
+      "top3": [
+        25,
+        53,
+        36
+      ],
+      "python_top3": [
+        25,
+        53,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "club_sandwich/2369002",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 61.696914,
+      "jpeg_to_top3_ms": 67.372773,
+      "top3": [
+        25,
+        63,
+        53
+      ],
+      "python_top3": [
+        25,
+        63,
+        53
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "club_sandwich/2369002",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 27.926328,
+      "jpeg_to_top3_ms": 33.557422,
+      "top3": [
+        25,
+        53,
+        49
+      ],
+      "python_top3": [
+        25,
+        53,
+        49
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "club_sandwich/2369002",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 27.773985,
+      "jpeg_to_top3_ms": 33.573477,
+      "top3": [
+        25,
+        53,
+        94
+      ],
+      "python_top3": [
+        25,
+        53,
+        94
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "paella/797855",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 63.811367,
+      "jpeg_to_top3_ms": 69.471601,
+      "top3": [
+        71,
+        7,
+        84
+      ],
+      "python_top3": [
+        71,
+        7,
+        84
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "paella/797855",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 27.810742,
+      "jpeg_to_top3_ms": 33.541329,
+      "top3": [
+        71,
+        65,
+        84
+      ],
+      "python_top3": [
+        71,
+        65,
+        84
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "paella/797855",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 27.455312,
+      "jpeg_to_top3_ms": 33.225039,
+      "top3": [
+        71,
+        65,
+        7
+      ],
+      "python_top3": [
+        71,
+        65,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "paella/797855",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.613593,
+      "jpeg_to_top3_ms": 12.261641,
+      "top3": [
+        71,
+        65,
+        7
+      ],
+      "python_top3": [
+        71,
+        65,
+        7
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "samosa/144404",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.90914,
+      "jpeg_to_top3_ms": 32.224883,
+      "top3": [
+        85,
+        92,
+        52
+      ],
+      "python_top3": [
+        85,
+        92,
+        52
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "samosa/144404",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 28.368399,
+      "jpeg_to_top3_ms": 32.768633,
+      "top3": [
+        85,
+        52,
+        32
+      ],
+      "python_top3": [
+        85,
+        52,
+        32
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "samosa/144404",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.442227,
+      "jpeg_to_top3_ms": 10.800937,
+      "top3": [
+        85,
+        32,
+        52
+      ],
+      "python_top3": [
+        85,
+        32,
+        52
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "samosa/144404",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 61.889922,
+      "jpeg_to_top3_ms": 66.167226,
+      "top3": [
+        85,
+        51,
+        32
+      ],
+      "python_top3": [
+        85,
+        51,
+        32
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pork_chop/3661948",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 28.428008,
+      "jpeg_to_top3_ms": 33.980039,
+      "top3": [
+        77,
+        37,
+        93
+      ],
+      "python_top3": [
+        77,
+        37,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pork_chop/3661948",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.619063,
+      "jpeg_to_top3_ms": 12.201172,
+      "top3": [
+        77,
+        37,
+        93
+      ],
+      "python_top3": [
+        77,
+        37,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pork_chop/3661948",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 63.258594,
+      "jpeg_to_top3_ms": 68.660274,
+      "top3": [
+        77,
+        37,
+        93
+      ],
+      "python_top3": [
+        77,
+        37,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pork_chop/3661948",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 27.87914,
+      "jpeg_to_top3_ms": 33.469922,
+      "top3": [
+        77,
+        37,
+        93
+      ],
+      "python_top3": [
+        77,
+        37,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "miso_soup/3218344",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.195898,
+      "jpeg_to_top3_ms": 9.769141,
+      "top3": [
+        54,
+        64,
+        15
+      ],
+      "python_top3": [
+        54,
+        64,
+        15
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "miso_soup/3218344",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 61.720664,
+      "jpeg_to_top3_ms": 65.210664,
+      "top3": [
+        64,
+        54,
+        15
+      ],
+      "python_top3": [
+        64,
+        54,
+        15
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "miso_soup/3218344",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 27.370117,
+      "jpeg_to_top3_ms": 30.857461,
+      "top3": [
+        54,
+        64,
+        41
+      ],
+      "python_top3": [
+        54,
+        64,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "miso_soup/3218344",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 27.912226,
+      "jpeg_to_top3_ms": 31.44414,
+      "top3": [
+        54,
+        64,
+        15
+      ],
+      "python_top3": [
+        54,
+        64,
+        15
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cup_cakes/198629",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 61.998438,
+      "jpeg_to_top3_ms": 66.260469,
+      "top3": [
+        29,
+        83,
+        21
+      ],
+      "python_top3": [
+        29,
+        83,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cup_cakes/198629",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 27.958477,
+      "jpeg_to_top3_ms": 32.009296,
+      "top3": [
+        29,
+        31,
+        21
+      ],
+      "python_top3": [
+        29,
+        31,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cup_cakes/198629",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 27.428125,
+      "jpeg_to_top3_ms": 31.58543,
+      "top3": [
+        29,
+        83,
+        21
+      ],
+      "python_top3": [
+        29,
+        83,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cup_cakes/198629",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 7.761602,
+      "jpeg_to_top3_ms": 11.91625,
+      "top3": [
+        29,
+        83,
+        21
+      ],
+      "python_top3": [
+        29,
+        83,
+        21
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "creme_brulee/856848",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.718046,
+      "jpeg_to_top3_ms": 33.424375,
+      "top3": [
+        41,
+        35,
+        27
+      ],
+      "python_top3": [
+        41,
+        35,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "creme_brulee/856848",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 27.597461,
+      "jpeg_to_top3_ms": 33.320703,
+      "top3": [
+        41,
+        35,
+        27
+      ],
+      "python_top3": [
+        41,
+        35,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "creme_brulee/856848",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.509961,
+      "jpeg_to_top3_ms": 12.207109,
+      "top3": [
+        41,
+        35,
+        27
+      ],
+      "python_top3": [
+        41,
+        35,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "creme_brulee/856848",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.781797,
+      "jpeg_to_top3_ms": 68.49332,
+      "top3": [
+        27,
+        41,
+        35
+      ],
+      "python_top3": [
+        27,
+        41,
+        35
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "shrimp_and_grits/552618",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 28.075195,
+      "jpeg_to_top3_ms": 33.774453,
+      "top3": [
+        89,
+        47,
+        62
+      ],
+      "python_top3": [
+        89,
+        47,
+        62
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "shrimp_and_grits/552618",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.526133,
+      "jpeg_to_top3_ms": 12.082422,
+      "top3": [
+        89,
+        47,
+        62
+      ],
+      "python_top3": [
+        89,
+        47,
+        62
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "shrimp_and_grits/552618",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 63.932266,
+      "jpeg_to_top3_ms": 69.464688,
+      "top3": [
+        89,
+        47,
+        87
+      ],
+      "python_top3": [
+        89,
+        47,
+        87
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "shrimp_and_grits/552618",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 27.891328,
+      "jpeg_to_top3_ms": 33.483672,
+      "top3": [
+        89,
+        47,
+        62
+      ],
+      "python_top3": [
+        89,
+        47,
+        62
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tiramisu/2026255",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.901094,
+      "jpeg_to_top3_ms": 12.620313,
+      "top3": [
+        98,
+        49,
+        14
+      ],
+      "python_top3": [
+        98,
+        49,
+        14
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tiramisu/2026255",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 61.832539,
+      "jpeg_to_top3_ms": 67.261015,
+      "top3": [
+        98,
+        8,
+        22
+      ],
+      "python_top3": [
+        98,
+        8,
+        22
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tiramisu/2026255",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 29.352031,
+      "jpeg_to_top3_ms": 35.038632,
+      "top3": [
+        98,
+        8,
+        14
+      ],
+      "python_top3": [
+        98,
+        8,
+        14
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "tiramisu/2026255",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 27.450078,
+      "jpeg_to_top3_ms": 33.177188,
+      "top3": [
+        98,
+        14,
+        49
+      ],
+      "python_top3": [
+        98,
+        14,
+        49
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_tartare/3095479",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.94125,
+      "jpeg_to_top3_ms": 68.437187,
+      "top3": [
+        4,
+        3,
+        84
+      ],
+      "python_top3": [
+        4,
+        3,
+        84
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_tartare/3095479",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 29.063984,
+      "jpeg_to_top3_ms": 34.573633,
+      "top3": [
+        47,
+        5,
+        50
+      ],
+      "python_top3": [
+        47,
+        5,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_tartare/3095479",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 27.409101,
+      "jpeg_to_top3_ms": 32.951679,
+      "top3": [
+        4,
+        5,
+        50
+      ],
+      "python_top3": [
+        4,
+        5,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_tartare/3095479",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.607812,
+      "jpeg_to_top3_ms": 12.179531,
+      "top3": [
+        4,
+        5,
+        50
+      ],
+      "python_top3": [
+        4,
+        5,
+        50
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_and_sour_soup/1134579",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.773125,
+      "jpeg_to_top3_ms": 32.35793,
+      "top3": [
+        54,
+        41,
+        81
+      ],
+      "python_top3": [
+        54,
+        41,
+        81
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_and_sour_soup/1134579",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 27.718008,
+      "jpeg_to_top3_ms": 32.340273,
+      "top3": [
+        54,
+        75,
+        41
+      ],
+      "python_top3": [
+        54,
+        75,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_and_sour_soup/1134579",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.574023,
+      "jpeg_to_top3_ms": 11.221328,
+      "top3": [
+        54,
+        75,
+        41
+      ],
+      "python_top3": [
+        54,
+        75,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "hot_and_sour_soup/1134579",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.221367,
+      "jpeg_to_top3_ms": 66.777031,
+      "top3": [
+        54,
+        75,
+        41
+      ],
+      "python_top3": [
+        54,
+        75,
+        41
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pho/1217919",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 27.506914,
+      "jpeg_to_top3_ms": 33.330313,
+      "top3": [
+        75,
+        54,
+        70
+      ],
+      "python_top3": [
+        75,
+        54,
+        70
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pho/1217919",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.47207,
+      "jpeg_to_top3_ms": 12.151289,
+      "top3": [
+        75,
+        54,
+        70
+      ],
+      "python_top3": [
+        75,
+        54,
+        70
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pho/1217919",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 61.995078,
+      "jpeg_to_top3_ms": 67.606641,
+      "top3": [
+        75,
+        70,
+        54
+      ],
+      "python_top3": [
+        75,
+        70,
+        54
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "pho/1217919",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 27.886016,
+      "jpeg_to_top3_ms": 33.510391,
+      "top3": [
+        75,
+        81,
+        54
+      ],
+      "python_top3": [
+        75,
+        81,
+        54
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caesar_salad/2070814",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.085625,
+      "jpeg_to_top3_ms": 10.919844,
+      "top3": [
+        11,
+        5,
+        96
+      ],
+      "python_top3": [
+        11,
+        5,
+        96
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caesar_salad/2070814",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.359648,
+      "jpeg_to_top3_ms": 67.071015,
+      "top3": [
+        11,
+        5,
+        3
+      ],
+      "python_top3": [
+        11,
+        5,
+        3
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caesar_salad/2070814",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 27.714493,
+      "jpeg_to_top3_ms": 32.454453,
+      "top3": [
+        11,
+        26,
+        34
+      ],
+      "python_top3": [
+        11,
+        26,
+        34
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caesar_salad/2070814",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 29.771797,
+      "jpeg_to_top3_ms": 34.625508,
+      "top3": [
+        11,
+        5,
+        96
+      ],
+      "python_top3": [
+        11,
+        5,
+        96
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "oysters/168218",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.005664,
+      "jpeg_to_top3_ms": 66.655351,
+      "top3": [
+        37,
+        93,
+        69
+      ],
+      "python_top3": [
+        37,
+        93,
+        69
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "oysters/168218",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 27.821562,
+      "jpeg_to_top3_ms": 32.65957,
+      "top3": [
+        69,
+        35,
+        37
+      ],
+      "python_top3": [
+        69,
+        35,
+        37
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "oysters/168218",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 28.029023,
+      "jpeg_to_top3_ms": 32.661133,
+      "top3": [
+        37,
+        93,
+        36
+      ],
+      "python_top3": [
+        37,
+        93,
+        36
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "oysters/168218",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.402344,
+      "jpeg_to_top3_ms": 11.281992,
+      "top3": [
+        37,
+        36,
+        93
+      ],
+      "python_top3": [
+        37,
+        36,
+        93
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sashimi/1225779",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.909883,
+      "jpeg_to_top3_ms": 33.601484,
+      "top3": [
+        86,
+        95,
+        74
+      ],
+      "python_top3": [
+        86,
+        95,
+        74
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sashimi/1225779",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 28.413399,
+      "jpeg_to_top3_ms": 34.177149,
+      "top3": [
+        86,
+        95,
+        79
+      ],
+      "python_top3": [
+        86,
+        95,
+        79
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sashimi/1225779",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 7.023633,
+      "jpeg_to_top3_ms": 12.766718,
+      "top3": [
+        86,
+        95,
+        79
+      ],
+      "python_top3": [
+        86,
+        95,
+        79
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "sashimi/1225779",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.441172,
+      "jpeg_to_top3_ms": 68.238438,
+      "top3": [
+        86,
+        95,
+        79
+      ],
+      "python_top3": [
+        86,
+        95,
+        79
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caprese_salad/2118947",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 28.503477,
+      "jpeg_to_top3_ms": 34.144492,
+      "top3": [
+        13,
+        48,
+        16
+      ],
+      "python_top3": [
+        13,
+        48,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caprese_salad/2118947",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.593438,
+      "jpeg_to_top3_ms": 12.223398,
+      "top3": [
+        13,
+        48,
+        16
+      ],
+      "python_top3": [
+        13,
+        48,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caprese_salad/2118947",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.428789,
+      "jpeg_to_top3_ms": 67.959023,
+      "top3": [
+        46,
+        10,
+        13
+      ],
+      "python_top3": [
+        46,
+        10,
+        13
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "caprese_salad/2118947",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 28.73582,
+      "jpeg_to_top3_ms": 34.316446,
+      "top3": [
+        48,
+        13,
+        16
+      ],
+      "python_top3": [
+        48,
+        13,
+        16
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheesecake/1725587",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 7.097343,
+      "jpeg_to_top3_ms": 12.464414,
+      "top3": [
+        94,
+        17,
+        98
+      ],
+      "python_top3": [
+        94,
+        17,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheesecake/1725587",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.101914,
+      "jpeg_to_top3_ms": 67.37332,
+      "top3": [
+        94,
+        17,
+        13
+      ],
+      "python_top3": [
+        94,
+        17,
+        13
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheesecake/1725587",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 28.092148,
+      "jpeg_to_top3_ms": 33.469258,
+      "top3": [
+        94,
+        17,
+        98
+      ],
+      "python_top3": [
+        94,
+        17,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "cheesecake/1725587",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 30.435195,
+      "jpeg_to_top3_ms": 35.785234,
+      "top3": [
+        94,
+        17,
+        98
+      ],
+      "python_top3": [
+        94,
+        17,
+        98
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "croque_madame/940149",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.275821,
+      "jpeg_to_top3_ms": 67.898828,
+      "top3": [
+        28,
+        7,
+        34
+      ],
+      "python_top3": [
+        28,
+        7,
+        34
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "croque_madame/940149",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 30.182773,
+      "jpeg_to_top3_ms": 35.746093,
+      "top3": [
+        28,
+        56,
+        34
+      ],
+      "python_top3": [
+        28,
+        56,
+        34
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "croque_madame/940149",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 27.60957,
+      "jpeg_to_top3_ms": 33.241641,
+      "top3": [
+        28,
+        56,
+        34
+      ],
+      "python_top3": [
+        28,
+        56,
+        34
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "croque_madame/940149",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 6.181953,
+      "jpeg_to_top3_ms": 11.804218,
+      "top3": [
+        28,
+        56,
+        34
+      ],
+      "python_top3": [
+        28,
+        56,
+        34
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "donuts/361877",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.817929,
+      "jpeg_to_top3_ms": 32.69625,
+      "top3": [
+        31,
+        36,
+        29
+      ],
+      "python_top3": [
+        31,
+        36,
+        29
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "donuts/361877",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 27.862578,
+      "jpeg_to_top3_ms": 32.848828,
+      "top3": [
+        31,
+        29,
+        53
+      ],
+      "python_top3": [
+        31,
+        29,
+        53
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "donuts/361877",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.59961,
+      "jpeg_to_top3_ms": 11.483633,
+      "top3": [
+        31,
+        29,
+        37
+      ],
+      "python_top3": [
+        31,
+        29,
+        37
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "donuts/361877",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.400235,
+      "jpeg_to_top3_ms": 67.306407,
+      "top3": [
+        31,
+        29,
+        63
+      ],
+      "python_top3": [
+        31,
+        29,
+        63
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "escargots/3803422",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 28.173516,
+      "jpeg_to_top3_ms": 33.833555,
+      "top3": [
+        35,
+        97,
+        32
+      ],
+      "python_top3": [
+        35,
+        97,
+        32
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "escargots/3803422",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.670273,
+      "jpeg_to_top3_ms": 12.279961,
+      "top3": [
+        35,
+        97,
+        32
+      ],
+      "python_top3": [
+        35,
+        97,
+        32
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "escargots/3803422",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.603945,
+      "jpeg_to_top3_ms": 68.311992,
+      "top3": [
+        35,
+        87,
+        32
+      ],
+      "python_top3": [
+        35,
+        87,
+        32
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "escargots/3803422",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 28.078828,
+      "jpeg_to_top3_ms": 33.677304,
+      "top3": [
+        35,
+        97,
+        24
+      ],
+      "python_top3": [
+        35,
+        97,
+        24
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "strawberry_shortcake/1196710",
+      "model": "resnet18_int8",
+      "position": 0,
+      "forward_ms": 6.720664,
+      "jpeg_to_top3_ms": 12.270468,
+      "top3": [
+        94,
+        17,
+        27
+      ],
+      "python_top3": [
+        94,
+        17,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "strawberry_shortcake/1196710",
+      "model": "teacher",
+      "position": 1,
+      "forward_ms": 62.387969,
+      "jpeg_to_top3_ms": 67.831953,
+      "top3": [
+        94,
+        99,
+        17
+      ],
+      "python_top3": [
+        94,
+        99,
+        17
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "strawberry_shortcake/1196710",
+      "model": "plain",
+      "position": 2,
+      "forward_ms": 28.230625,
+      "jpeg_to_top3_ms": 33.772969,
+      "top3": [
+        94,
+        17,
+        27
+      ],
+      "python_top3": [
+        94,
+        17,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "strawberry_shortcake/1196710",
+      "model": "distilled",
+      "position": 3,
+      "forward_ms": 29.098945,
+      "jpeg_to_top3_ms": 34.589961,
+      "top3": [
+        94,
+        17,
+        27
+      ],
+      "python_top3": [
+        94,
+        17,
+        27
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_carpaccio/3889985",
+      "model": "teacher",
+      "position": 0,
+      "forward_ms": 62.381289,
+      "jpeg_to_top3_ms": 67.997266,
+      "top3": [
+        3,
+        10,
+        4
+      ],
+      "python_top3": [
+        3,
+        10,
+        4
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_carpaccio/3889985",
+      "model": "plain",
+      "position": 1,
+      "forward_ms": 27.961289,
+      "jpeg_to_top3_ms": 33.73082,
+      "top3": [
+        3,
+        10,
+        4
+      ],
+      "python_top3": [
+        3,
+        10,
+        4
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_carpaccio/3889985",
+      "model": "distilled",
+      "position": 2,
+      "forward_ms": 28.009765,
+      "jpeg_to_top3_ms": 33.569531,
+      "top3": [
+        3,
+        4,
+        99
+      ],
+      "python_top3": [
+        3,
+        4,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "beef_carpaccio/3889985",
+      "model": "resnet18_int8",
+      "position": 3,
+      "forward_ms": 7.180274,
+      "jpeg_to_top3_ms": 12.789258,
+      "top3": [
+        3,
+        4,
+        99
+      ],
+      "python_top3": [
+        3,
+        4,
+        99
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "carrot_cake/2894362",
+      "model": "plain",
+      "position": 0,
+      "forward_ms": 27.655782,
+      "jpeg_to_top3_ms": 32.293593,
+      "top3": [
+        14,
+        98,
+        83
+      ],
+      "python_top3": [
+        14,
+        98,
+        83
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "carrot_cake/2894362",
+      "model": "distilled",
+      "position": 1,
+      "forward_ms": 28.807773,
+      "jpeg_to_top3_ms": 33.602421,
+      "top3": [
+        14,
+        98,
+        83
+      ],
+      "python_top3": [
+        14,
+        98,
+        83
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "carrot_cake/2894362",
+      "model": "resnet18_int8",
+      "position": 2,
+      "forward_ms": 6.290586,
+      "jpeg_to_top3_ms": 11.279844,
+      "top3": [
+        14,
+        98,
+        83
+      ],
+      "python_top3": [
+        14,
+        98,
+        83
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "carrot_cake/2894362",
+      "model": "teacher",
+      "position": 3,
+      "forward_ms": 62.339843,
+      "jpeg_to_top3_ms": 67.101211,
+      "top3": [
+        14,
+        98,
+        8
+      ],
+      "python_top3": [
+        14,
+        98,
+        8
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ramen/3242614",
+      "model": "distilled",
+      "position": 0,
+      "forward_ms": 27.706992,
+      "jpeg_to_top3_ms": 32.458477,
+      "top3": [
+        81,
+        56,
+        18
+      ],
+      "python_top3": [
+        81,
+        56,
+        18
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ramen/3242614",
+      "model": "resnet18_int8",
+      "position": 1,
+      "forward_ms": 6.973125,
+      "jpeg_to_top3_ms": 11.735625,
+      "top3": [
+        81,
+        56,
+        18
+      ],
+      "python_top3": [
+        81,
+        56,
+        18
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ramen/3242614",
+      "model": "teacher",
+      "position": 2,
+      "forward_ms": 62.766172,
+      "jpeg_to_top3_ms": 67.408125,
+      "top3": [
+        81,
+        54,
+        75
+      ],
+      "python_top3": [
+        81,
+        54,
+        75
+      ],
+      "ordered_match": true
+    },
+    {
+      "id": "ramen/3242614",
+      "model": "plain",
+      "position": 3,
+      "forward_ms": 31.179453,
+      "jpeg_to_top3_ms": 35.905391,
+      "top3": [
+        81,
+        7,
+        18
+      ],
+      "python_top3": [
+        81,
+        7,
+        18
+      ],
+      "ordered_match": true
+    }
+  ],
+  "power_save_end": false,
+  "thermal_status_end": 0,
+  "finish_unix_ms": 1796241050091,
+  "foreground_entire_run": true
+}

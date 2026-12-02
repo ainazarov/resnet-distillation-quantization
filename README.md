@@ -1,14 +1,33 @@
 # ResNet distillation and INT8 quantization
 
-**This repository includes an [accompanying PDF report (in Russian)](HW1_Report_Nazarov.pdf)** with architecture diagrams, profiling measurements and results from the Galaxy S24+.
+**This repository includes accompanying PDF reports (in Russian): [HW1](HW1_Report_Nazarov.pdf) and [HW2](HW2_Report_Nazarov.pdf)** with architecture diagrams, profiling measurements and results from the Galaxy S24+.
 
 ResNet-50 to ResNet-18 distillation and INT8 quantization for offline food recognition on Android. Includes Food-101 accuracy results and Galaxy S24+ latency benchmarks.
 
 [Editable report](report/HW1_Food101_v5.md) · [Android benchmark app](android/README.md)
 
+HW1 is preserved in the [initial commit](https://github.com/ainazarov/resnet-distillation-quantization/tree/90d96734aca17be97d682731c1dab116453006d0). HW2 builds on its report, integrating algorithm explanations, reproducibility checks, a direct four-model phone comparison and isolated process-memory measurements into the original narrative. [Editable HW2 report](report/HW2_Food101.md) · [HW2 reproduction instructions](hw2/README.md)
+
 This experiment compares a Food-101 ResNet-50 teacher with two ImageNet-initialized ResNet-18 students. Top-3 accuracy measures how often the labeled dish appears among the three suggestions.
 
-## Measured results
+## HW2: direct phone comparison and measured RAM
+
+The new Galaxy S24+ series compares all four unchanged exports under one protocol: the same 101 JPEGs, four XNNPACK CPU threads, batch one, 20 warmups and three fresh-process passes. Model order rotates for every photo and pass. All 303 ordered top-three predictions per model matched the Python reference. Accuracy below remains the preserved full-test evaluation of 25,250 images.
+
+| Model | Top-3 | Export, MB | Median forward, ms | JPEG-to-top-3 p95, ms | Sampled peak PSS, MiB |
+|---|---:|---:|---:|---:|---:|
+| ResNet-50 FP32 | 95.176% | 94.80 | 54.62 | 70.56 | 205.67 |
+| ResNet-18 CE FP32 | 92.978% | 44.91 | 24.56 | 34.88 | 155.15 |
+| ResNet-18 distilled FP32 | 93.628% | 44.91 | 24.54 | 34.87 | 155.08 |
+| ResNet-18 distilled INT8 | 93.620% | 11.31 | 5.82 | 12.77 | 118.74 |
+
+PSS is whole-process memory, measured separately with one model loaded per fresh process. Values are the mean of three sampled lifecycle peaks, including loading, warmup, inference and release; raw readings, ranges and baseline deltas are retained. These are sampled maxima, not guaranteed instantaneous peaks. Memory sampling is absent from latency runs; all four models remain loaded during the latency comparison. Export sizes use decimal MB; memory uses binary MiB.
+
+**Teacher to final INT8 student:** median forward decreased by 48.80 ms (89.3%), end-to-end p95 by 57.80 ms (81.9%), mean sampled peak PSS by 86.93 MiB (42.3%), and export size by 83.49 MB (88.1%). The cost is 1.556 percentage points of top-3 accuracy, or 393 fewer correct top-three results on the full test. Distillation itself gained 164 correct results over CE; subsequent quantization lost a net two.
+
+[Raw HW2 measurements](results/hw2/android/) · [Combined metrics CSV](results/hw2/report_metrics.csv) · [Clean-environment verification](results/hw2/reproducibility/) · [Reproduce HW2](hw2/README.md)
+
+## HW1: historical measurements
 
 Accuracy uses all 25,250 official test photos. Latency uses 505 original JPEGs on the same laptop CPU, with warmed models, batch size one and FP32. End-to-end includes file access, decode, preprocessing, inference and lookup of the top three dish names.
 

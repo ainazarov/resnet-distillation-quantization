@@ -37,6 +37,8 @@ def write_json(path, obj):
 
 
 def calibration_set():
+    # Calibration observes activation ranges, so all 505 photos must belong to
+    # the fitting split. Labels balance sampling; they are not optimization targets.
     with (RESULTS / "calibration.csv").open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
     with (ROOT / "results/split.csv").open(encoding="utf-8-sig", newline="") as f:
@@ -73,6 +75,8 @@ def make_reference(reference, quantized, transform, paths):
             if logits.shape != (1, 101) or not logits.isfinite().all():
                 raise ValueError(f"Invalid output for {name} on {photo['id']}")
             pred = logits[0].argsort(descending=True, stable=True)[:3].tolist()
+            # INT8 logits can tie. Stable ordering makes the lower class index
+            # win in both Python and Android, including full-test evaluation.
             photo[name] = pred
             if name == FP32 and pred != photo["distilled"]:
                 raise ValueError(f"FP32 disagrees with previous Python reference on {photo['id']}")
@@ -108,6 +112,8 @@ def main():
     model_dir = PRECISION / "models"
     model_dir.mkdir(parents=True, exist_ok=True)
     paths = {name: model_dir / (name + ".pte") for name in (FP32, INT8)}
+    # Keep the already-verified FP32 export as a byte-identical control so only
+    # quantization changes between these two deployments of the same checkpoint.
     shutil.copyfile(baseline, paths[FP32])
     calibration = calibration_set()
     transform = eval_transform()
@@ -115,9 +121,14 @@ def main():
     student.load_state_dict(torch.load(checkpoint, weights_only=True, map_location="cpu"))
     student.float().requires_grad_(False).eval()
     example = (torch.zeros(1, 3, 224, 224),)
+    # Static PTQ fixes activation scales during calibration. Per-output-channel
+    # weight scales accommodate filters with different ranges. QAT is disabled;
+    # no weights are trained or updated in this program.
     config = get_symmetric_quantization_config(is_per_channel=True, is_dynamic=False, is_qat=False)
     quantizer = XNNPACKQuantizer().set_global(config)
     captured = torch.export.export(student, example, strict=False).module()
+    # prepare_pt2e inserts observers. Executing representative evaluation inputs
+    # collects their ranges using exactly the deployed resize/crop/normalization.
     prepared = prepare_pt2e(captured, quantizer)
     start = time.monotonic()
     with torch.no_grad():
@@ -126,6 +137,9 @@ def main():
             if i % 50 == 0 or i == len(calibration):
                 print(f"Calibrated {i}/{len(calibration)} in {time.monotonic()-start:.1f}s", flush=True)
     quantized = convert_pt2e(prepared)
+    # convert_pt2e replaces observers with quantize/dequantize operations using
+    # their fitted scales. XNNPACK lowering turns supported patterns into actual
+    # INT8 kernels; a smaller file alone would not establish integer execution.
     exported = torch.export.export(quantized, example, strict=False)
     edge = to_edge_transform_and_lower(
         exported, partitioner=[XnnpackPartitioner()], transform_passes=get_transform_passes(),
@@ -140,6 +154,9 @@ def main():
     print(f"Exported {paths[INT8]}", flush=True)
     with torch.no_grad():
         checks = make_reference(reference, quantized, transform, paths)
+    # Measure predictions from the serialized PTEs, then audit their delegated
+    # graph. The saved report identifies every INT8 convolution and linear op,
+    # file hashes, calibration inputs and the backend used by the Android app.
     report = dict(executorch=version("executorch"), torch=torch.__version__, torchao=version("torchao"),
                   checkpoint_sha256=sha256(checkpoint), calibration_count=len(calibration),
                   calibration_manifest_sha256=sha256(RESULTS / "calibration.csv"),

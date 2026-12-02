@@ -19,6 +19,12 @@ android {
     }
     buildFeatures { buildConfig true }
     buildTypes {
+        hw2 {
+            initWith debug
+            applicationIdSuffix '.hw2'
+            matchingFallbacks = ['debug']
+            manifestPlaceholders = [appLabel: 'Food-101 HW2']
+        }
         control {
             initWith debug
             applicationIdSuffix '.ce'
@@ -40,6 +46,7 @@ android {
         release.assets.srcDirs = ['src/main/assets']
         precision.assets.srcDirs = ['src/precision/assets', layout.buildDirectory.dir('generated/precisionPhotos')]
         control.assets.srcDirs = ['src/control/assets', layout.buildDirectory.dir('generated/controlShared')]
+        hw2.assets.srcDirs = ['src/hw2/assets', layout.buildDirectory.dir('generated/hw2Shared')]
     }
     androidResources { noCompress += ['pte', 'jpg'] }
 }
@@ -62,4 +69,14 @@ tasks.matching { it.name == 'mergeControlAssets' }.configureEach {
 
 dependencies {
     implementation 'org.pytorch:executorch-android:1.5.1'
+}
+
+def hw2Shared = tasks.register('syncHw2Assets', Sync) {
+    from('src/main/assets') { include 'photos/*.jpg', 'classes_food101.txt', 'models/teacher.pte', 'models/distilled.pte' }
+    from('src/control/assets') { include 'models/plain.pte' }
+    from('src/precision/assets') { include 'models/resnet18_int8.pte' }
+    into layout.buildDirectory.dir('generated/hw2Shared')
+}
+tasks.matching { it.name == 'mergeHw2Assets' }.configureEach {
+    dependsOn hw2Shared
 }

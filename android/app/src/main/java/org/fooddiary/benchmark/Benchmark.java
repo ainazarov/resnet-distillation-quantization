@@ -32,7 +32,7 @@ final class Benchmark {
     private static final int THREADS = 4;
     private static final int WARMUP = 20;
 
-    private static File stage(Context app, String asset, JSONObject hashes) throws Exception {
+    static File stage(Context app, String asset, JSONObject hashes) throws Exception {
         // Stage each packaged asset once per pass. Only JPEG file open through label lookup is timed.
         File dest = new File(app.getCacheDir(), asset);
         Files.createDirectories(dest.getParentFile().toPath());
@@ -46,7 +46,7 @@ final class Benchmark {
         return dest;
     }
 
-    private static final class Measurement {
+    static final class Measurement {
         long forwardNs;
         long elapsedNs;
         long decodeNs;
@@ -56,7 +56,7 @@ final class Benchmark {
         final String[] dishes = new String[3];
     }
 
-    private static Measurement measure(Module module, File photo, List<String> names, boolean stages) throws Exception {
+    static Measurement measure(Module module, File photo, List<String> names, boolean stages) throws Exception {
         Measurement m = new Measurement();
         long[] decodedAt = stages ? new long[1] : null;
         long start = SystemClock.elapsedRealtimeNanos();
@@ -89,7 +89,7 @@ final class Benchmark {
         return m;
     }
 
-    private static double percentileMs(long[] times, double quantile) {
+    static double percentileMs(long[] times, double quantile) {
         Arrays.sort(times);
         double index = quantile * (times.length - 1);
         int left = (int) index;
@@ -97,7 +97,7 @@ final class Benchmark {
         return (times[left] + (right - times[left]) * (index - left)) / 1e6;
     }
 
-    private static void checkDebugger() {
+    static void checkDebugger() {
         if (Debug.isDebuggerConnected() || Debug.waitingForDebugger())
             throw new IllegalStateException("Disconnect the debugger and run the benchmark again.");
     }

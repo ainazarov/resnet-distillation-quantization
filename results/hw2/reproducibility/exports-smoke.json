@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "utc": "2026-12-02T19:43:32.712281+00:00",
+  "mode": "exports",
+  "python": "3.11.11",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.14.0+cpu",
+    "torchvision": "0.29.0+cpu",
+    "pillow": "13.0.0",
+    "numpy": "2.4.6",
+    "executorch": "1.5.1",
+    "torchao": "0.18.0"
+  },
+  "model_sha256": {
+    "teacher": "5a8ebdc194825bcd9472470f76faea098cfd054d53a367b5a7c9cfd82eeb7831",
+    "distilled": "4b9158b00b0e6a10e4943e4b6de56e51b4b8340b6b833435d829d4ef7d230f9c",
+    "resnet18_fp32": "4b9158b00b0e6a10e4943e4b6de56e51b4b8340b6b833435d829d4ef7d230f9c",
+    "resnet18_int8": "cef57b2a723b5f424f78363e051fa09f6bc87589fa703150a58f303ece26be75"
+  },
+  "reference_sha256": "c502f4a299bd1c89dde5ca071ab7daf154567dcc76f4b55d3e3c4648f07bd7c7",
+  "photos": 101,
+  "ordered_top3_matches": {
+    "teacher": 101,
+    "distilled": 101,
+    "resnet18_fp32": 101,
+    "resnet18_int8": 101
+  },
+  "intraop_threads": 4,
+  "interop_threads": 1,
+  "batch": 1,
+  "purpose": "Compatibility and prediction smoke check. Timing and full-test accuracy are measured separately."
+}

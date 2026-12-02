@@ -1,0 +1,15 @@
+{
+  "purpose": "Read-only inventory of the existing training environment; no retraining performed for HW2.",
+  "python": "3.10.20",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.12.0",
+    "torchvision": "0.27.0",
+    "pillow": "12.1.1"
+  },
+  "torch_runtime_version": "2.12.0+cu130",
+  "torchvision_runtime_version": "0.27.0+cu130",
+  "cuda_runtime": "13.0",
+  "cuda_available": true,
+  "device": "NVIDIA GeForce RTX 4070 Ti SUPER"
+}

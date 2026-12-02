@@ -1,5 +1,26 @@
 # Galaxy S24+ Food-101 benchmark
 
+## HW2: paired four-model latency and isolated memory
+
+The `hw2` variant installs as **Food-101 HW2** alongside the HW1 apps. It measures teacher FP32, plain CE student FP32, distilled student FP32 and distilled student INT8 using the same 101 JPEGs and existing preprocessing. Historical HW1 measurements below remain separate. The HW2 runner produces [raw runs and summaries](../results/hw2/android/).
+
+After generating all four PTE files using the export commands below, run from this directory:
+
+```powershell
+python prepare_hw2.py
+.\gradlew.bat :app:assembleHw2
+adb -d install -r app/build/outputs/apk/hw2/app-hw2.apk
+python run_hw2.py --out ../results/hw2/android-repeat
+```
+
+Keep the phone unlocked, power saving off and the benchmark in the foreground. The runner uses three fresh-process latency passes, rotating the order of four models for each image and run. Each model receives 20 warmup requests and then 101 timed requests per pass: 303 requests per model in the pooled summary. Forward measures the synchronous ExecuTorch call; JPEG-to-top-3 also includes file opening, decoding, resize/crop, normalization, tensor construction, output readback, ranking and label lookup. Loading, warmup and UI drawing are outside those timing intervals. CPU execution uses four XNNPACK threads, batch size one, and no debugger. The runner checks every ordered top-three prediction against that export's Python reference, plus photo IDs, asset hashes, power state and Android thermal status.
+
+Memory is measured separately, with only one model loaded in each fresh process, three repetitions per model. `Debug.MemoryInfo` provides total process PSS; `/proc/self/status` provides RSS and the process RSS high-water mark. The baseline is taken after asset staging and a requested garbage collection, before model load. A dedicated sampler sleeps 50 ms between readings and records actual timestamps. Loading, warmup, inference and model release are sampled, with additional explicit snapshots immediately after loading, warmup and inference. The reported sampled peak is the maximum observed **whole-process** value, not model tensor memory alone or a guaranteed instantaneous peak. `summary.json` includes each phase, the mean and range of the three peaks, the increment above baseline, and measured sampling intervals. No sampler runs during the latency experiment.
+
+The runner waits 20 seconds between runs, rejects interrupted/locked-device attempts, and can resume valid existing raw files in an output directory. Use a new output directory for a separate experiment. `summary.csv` is the compact comparison; each raw JSON retains all timing requests or memory samples and the device conditions.
+
+## HW1: original two-model benchmark
+
 On a fresh checkout, first [export the model files](#regenerate-the-packaged-assets). Then open this directory in Android Studio, select the connected phone, choose **Run**, and tap **Run benchmark**. The app packages both models, their labels and 101 Food-101 test JPEGs for offline use. It displays median forward time, p95 JPEG-to-top-3 time and agreement with Python for each model. [Android device setup](https://developer.android.com/studio/run/device)
 
 ## Measured on the Samsung Galaxy S24+
