@@ -19,6 +19,12 @@ android {
     }
     buildFeatures { buildConfig true }
     buildTypes {
+        demo {
+            initWith debug
+            applicationIdSuffix '.demo'
+            matchingFallbacks = ['debug']
+            manifestPlaceholders = [appLabel: 'Food Lens']
+        }
         hw2 {
             initWith debug
             applicationIdSuffix '.hw2'
@@ -47,6 +53,7 @@ android {
         precision.assets.srcDirs = ['src/precision/assets', layout.buildDirectory.dir('generated/precisionPhotos')]
         control.assets.srcDirs = ['src/control/assets', layout.buildDirectory.dir('generated/controlShared')]
         hw2.assets.srcDirs = ['src/hw2/assets', layout.buildDirectory.dir('generated/hw2Shared')]
+        demo.assets.srcDirs = ['src/demo/assets', layout.buildDirectory.dir('generated/demoShared')]
     }
     androidResources { noCompress += ['pte', 'jpg'] }
 }
@@ -79,4 +86,13 @@ def hw2Shared = tasks.register('syncHw2Assets', Sync) {
 }
 tasks.matching { it.name == 'mergeHw2Assets' }.configureEach {
     dependsOn hw2Shared
+}
+
+def demoShared = tasks.register('syncDemoAssets', Sync) {
+    from('src/main/assets') { include 'photos/*.jpg', 'classes_food101.txt', 'models/teacher.pte' }
+    from('src/precision/assets') { include 'models/resnet18_int8.pte' }
+    into layout.buildDirectory.dir('generated/demoShared')
+}
+tasks.matching { it.name == 'mergeDemoAssets' }.configureEach {
+    dependsOn demoShared
 }

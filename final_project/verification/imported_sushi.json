@@ -1,0 +1,47 @@
+{
+  "photo_id": "imported",
+  "photo_sha256": "cc6dd05e1657238823e1187ad212f0702e8e628f66dacbf15b037921202c9ff3",
+  "threads": 4,
+  "batch": 1,
+  "device": "SM-S926B",
+  "timestamp": 1796650902158,
+  "scope": "Single interactive request, not a benchmark percentile",
+  "teacher": {
+    "top3": [
+      95,
+      86,
+      76
+    ],
+    "dishes": [
+      "sushi",
+      "sashimi",
+      "pizza"
+    ],
+    "probabilities": [
+      0.9759241921307531,
+      0.007050405638100257,
+      0.0023607918087379426
+    ],
+    "forward_ms": 203.565547,
+    "jpeg_to_top3_ms": 220.481992
+  },
+  "resnet18_int8": {
+    "top3": [
+      95,
+      86,
+      76
+    ],
+    "dishes": [
+      "sushi",
+      "sashimi",
+      "pizza"
+    ],
+    "probabilities": [
+      0.9585330635153504,
+      0.0062193846995015995,
+      0.004502980229789945
+    ],
+    "forward_ms": 17.991914,
+    "jpeg_to_top3_ms": 21.84875
+  }
+}

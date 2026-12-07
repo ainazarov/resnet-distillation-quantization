@@ -1,10 +1,16 @@
 # ResNet distillation and INT8 quantization
 
-**This repository includes accompanying PDF reports (in Russian): [HW1](HW1_Report_Nazarov.pdf) and [HW2](HW2_Report_Nazarov.pdf)** with architecture diagrams, profiling measurements and results from the Galaxy S24+.
+**Project PDFs (in Russian)** · [HW1 report](HW1_Report_Nazarov.pdf) · [HW2 report](HW2_Report_Nazarov.pdf) · [Final project presentation](Final_Project_Nazarov.pdf)
 
 ResNet-50 to ResNet-18 distillation and INT8 quantization for offline food recognition on Android. Includes Food-101 accuracy results and Galaxy S24+ latency benchmarks.
 
 [Editable report](report/HW1_Food101_v5.md) · [Android benchmark app](android/README.md)
+
+**Final project.** [Food Lens Android demo](final_project/README.md) · [Editable PowerPoint](final_project/presentation/Final_Project_Nazarov.pptx)
+
+On the Galaxy S24+, we open the built-in gallery, choose baklava and run both models. Both rank baklava first. The result cards show each model’s three suggestions and the time for this request.
+
+<a href="final_project/screenshots/food-lens-demo.gif"><img src="final_project/screenshots/food-lens-demo.gif" width="420" alt="Food Lens on Galaxy S24+: choosing baklava from the gallery and comparing predictions and timings from ResNet-50 FP32 and ResNet-18 INT8."></a>
 
 HW1 is preserved in the [initial commit](https://github.com/ainazarov/resnet-distillation-quantization/tree/90d96734aca17be97d682731c1dab116453006d0). HW2 builds on its report, integrating algorithm explanations, reproducibility checks, a direct four-model phone comparison and isolated process-memory measurements into the original narrative. [Editable HW2 report](report/HW2_Food101.md) · [HW2 reproduction instructions](hw2/README.md)
 

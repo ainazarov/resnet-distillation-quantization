@@ -1,0 +1,47 @@
+{
+  "photo_id": "pizza\/2406842",
+  "photo_sha256": "01bd8716c78ecb753b08332d17928f785b668f75d2223280445ed9dd878c48c3",
+  "threads": 4,
+  "batch": 1,
+  "device": "SM-S926B",
+  "timestamp": 1796649802671,
+  "scope": "Single interactive request, not a benchmark percentile",
+  "teacher": {
+    "top3": [
+      76,
+      67,
+      56
+    ],
+    "dishes": [
+      "pizza",
+      "omelette",
+      "huevos_rancheros"
+    ],
+    "probabilities": [
+      0.6794123953326384,
+      0.05274577697014648,
+      0.028287355486447754
+    ],
+    "forward_ms": 59.46543,
+    "jpeg_to_top3_ms": 69.267696
+  },
+  "resnet18_int8": {
+    "top3": [
+      76,
+      67,
+      66
+    ],
+    "dishes": [
+      "pizza",
+      "omelette",
+      "nachos"
+    ],
+    "probabilities": [
+      0.8240034648127816,
+      0.0395916382854993,
+      0.022139006393739932
+    ],
+    "forward_ms": 6.067148,
+    "jpeg_to_top3_ms": 10.904258
+  }
+}

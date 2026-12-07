@@ -1,0 +1,4385 @@
+{
+  "photos": 101,
+  "matches": [
+    101,
+    101
+  ],
+  "device": "SM-S926B",
+  "threads": 4,
+  "batch": 1,
+  "models": {
+    "teacher": {
+      "model": "teacher",
+      "label": "ResNet-50 FP32",
+      "top1_percent": "85.8970297029703",
+      "top3_percent": "95.17623762376238",
+      "export_bytes": "94797844",
+      "export_mb": "94.797844",
+      "median_forward_ms": "54.619844",
+      "p95_jpeg_to_top3_ms": "70.5639607",
+      "sampled_peak_pss_mib_mean": "205.66634114583334",
+      "sampled_peak_pss_mib_min": "205.125",
+      "sampled_peak_pss_mib_max": "206.2119140625",
+      "pte_sha256": "5a8ebdc194825bcd9472470f76faea098cfd054d53a367b5a7c9cfd82eeb7831"
+    },
+    "resnet18_int8": {
+      "model": "resnet18_int8",
+      "label": "ResNet-18 KD INT8",
+      "top1_percent": "82.37227722772278",
+      "top3_percent": "93.61980198019802",
+      "export_bytes": "11307796",
+      "export_mb": "11.307796",
+      "median_forward_ms": "5.822383",
+      "p95_jpeg_to_top3_ms": "12.7664993",
+      "sampled_peak_pss_mib_mean": "118.7373046875",
+      "sampled_peak_pss_mib_min": "117.5537109375",
+      "sampled_peak_pss_mib_max": "120.4990234375",
+      "pte_sha256": "cef57b2a723b5f424f78363e051fa09f6bc87589fa703150a58f303ece26be75"
+    }
+  },
+  "rows": [
+    {
+      "id": "apple_pie\/343461",
+      "teacher": {
+        "top3": [
+          0,
+          49,
+          2
+        ],
+        "dishes": [
+          "apple_pie",
+          "grilled_cheese_sandwich",
+          "baklava"
+        ],
+        "probabilities": [
+          0.88949072694399,
+          0.016724414241980293,
+          0.014008880333265786
+        ],
+        "forward_ms": 50.778203,
+        "jpeg_to_top3_ms": 56.733594,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          0,
+          49,
+          2
+        ],
+        "dishes": [
+          "apple_pie",
+          "grilled_cheese_sandwich",
+          "baklava"
+        ],
+        "probabilities": [
+          0.9323609796005808,
+          0.008912949912816808,
+          0.0068837256154477885
+        ],
+        "forward_ms": 4.586602,
+        "jpeg_to_top3_ms": 8.330391,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "baby_back_ribs\/519489",
+      "teacher": {
+        "top3": [
+          1,
+          80,
+          7
+        ],
+        "dishes": [
+          "baby_back_ribs",
+          "pulled_pork_sandwich",
+          "bibimbap"
+        ],
+        "probabilities": [
+          0.7116318334995875,
+          0.021412927791133327,
+          0.02002582768596296
+        ],
+        "forward_ms": 46.190937,
+        "jpeg_to_top3_ms": 50.469141,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          1,
+          66,
+          96
+        ],
+        "dishes": [
+          "baby_back_ribs",
+          "nachos",
+          "tacos"
+        ],
+        "probabilities": [
+          0.7582265621136021,
+          0.03643117869425811,
+          0.03643117869425811
+        ],
+        "forward_ms": 4.61668,
+        "jpeg_to_top3_ms": 8.885196,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "baklava\/2379083",
+      "teacher": {
+        "top3": [
+          2,
+          85,
+          31
+        ],
+        "dishes": [
+          "baklava",
+          "samosa",
+          "donuts"
+        ],
+        "probabilities": [
+          0.9247016705959997,
+          0.003826231504507847,
+          0.00291929713995061
+        ],
+        "forward_ms": 45.539102,
+        "jpeg_to_top3_ms": 49.728203,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          2,
+          85,
+          0
+        ],
+        "dishes": [
+          "baklava",
+          "samosa",
+          "apple_pie"
+        ],
+        "probabilities": [
+          0.9741915008887684,
+          0.0027298664243908533,
+          0.001852868297209965
+        ],
+        "forward_ms": 6.449687,
+        "jpeg_to_top3_ms": 10.782149,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "beef_carpaccio\/3889985",
+      "teacher": {
+        "top3": [
+          3,
+          10,
+          4
+        ],
+        "dishes": [
+          "beef_carpaccio",
+          "bruschetta",
+          "beef_tartare"
+        ],
+        "probabilities": [
+          0.8045227109339445,
+          0.022109014114994194,
+          0.015499451923315938
+        ],
+        "forward_ms": 45.900157,
+        "jpeg_to_top3_ms": 50.318125,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          3,
+          4,
+          99
+        ],
+        "dishes": [
+          "beef_carpaccio",
+          "beef_tartare",
+          "tuna_tartare"
+        ],
+        "probabilities": [
+          0.717200072156887,
+          0.04461825928409386,
+          0.04461825928409386
+        ],
+        "forward_ms": 4.603984,
+        "jpeg_to_top3_ms": 9.101524,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "beef_tartare\/3095479",
+      "teacher": {
+        "top3": [
+          4,
+          3,
+          84
+        ],
+        "dishes": [
+          "beef_tartare",
+          "beef_carpaccio",
+          "risotto"
+        ],
+        "probabilities": [
+          0.6754250897233134,
+          0.1796505962777449,
+          0.014100808663861765
+        ],
+        "forward_ms": 46.210117,
+        "jpeg_to_top3_ms": 50.379844,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          4,
+          5,
+          50
+        ],
+        "dishes": [
+          "beef_tartare",
+          "beet_salad",
+          "grilled_salmon"
+        ],
+        "probabilities": [
+          0.12760572666529704,
+          0.09238953564455647,
+          0.0713550754056427
+        ],
+        "forward_ms": 7.209531,
+        "jpeg_to_top3_ms": 11.489648,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "beet_salad\/177929",
+      "teacher": {
+        "top3": [
+          5,
+          88,
+          11
+        ],
+        "dishes": [
+          "beet_salad",
+          "seaweed_salad",
+          "caesar_salad"
+        ],
+        "probabilities": [
+          0.9300133550665113,
+          0.008276474531192282,
+          0.0073217644950563645
+        ],
+        "forward_ms": 46.644531,
+        "jpeg_to_top3_ms": 51.281368,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          5,
+          39,
+          13
+        ],
+        "dishes": [
+          "beet_salad",
+          "foie_gras",
+          "caprese_salad"
+        ],
+        "probabilities": [
+          0.6493772467568488,
+          0.037872140197055384,
+          0.03550343149513465
+        ],
+        "forward_ms": 5.510547,
+        "jpeg_to_top3_ms": 10.297343,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "beignets\/1222571",
+      "teacher": {
+        "top3": [
+          6,
+          12,
+          21
+        ],
+        "dishes": [
+          "beignets",
+          "cannoli",
+          "chocolate_cake"
+        ],
+        "probabilities": [
+          0.7405186285763182,
+          0.04681936922178747,
+          0.01569783550312354
+        ],
+        "forward_ms": 49.615898,
+        "jpeg_to_top3_ms": 53.333477,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          6,
+          9,
+          36
+        ],
+        "dishes": [
+          "beignets",
+          "breakfast_burrito",
+          "falafel"
+        ],
+        "probabilities": [
+          0.8218234944640358,
+          0.03470194757528644,
+          0.013170783282948005
+        ],
+        "forward_ms": 6.446406,
+        "jpeg_to_top3_ms": 10.476094,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "bibimbap\/83215",
+      "teacher": {
+        "top3": [
+          7,
+          81,
+          97
+        ],
+        "dishes": [
+          "bibimbap",
+          "ramen",
+          "takoyaki"
+        ],
+        "probabilities": [
+          0.9805671156727926,
+          0.0034338812032635117,
+          0.0024058124845468517
+        ],
+        "forward_ms": 48.635899,
+        "jpeg_to_top3_ms": 52.408085,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          7,
+          81,
+          88
+        ],
+        "dishes": [
+          "bibimbap",
+          "ramen",
+          "seaweed_salad"
+        ],
+        "probabilities": [
+          0.9909233287324845,
+          0.002603081413891602,
+          7.630404110381771E-4
+        ],
+        "forward_ms": 4.653008,
+        "jpeg_to_top3_ms": 8.571172,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "bread_pudding\/423174",
+      "teacher": {
+        "top3": [
+          8,
+          0,
+          20
+        ],
+        "dishes": [
+          "bread_pudding",
+          "apple_pie",
+          "chicken_wings"
+        ],
+        "probabilities": [
+          0.9279115678340826,
+          0.029197402011654962,
+          0.004671594639744017
+        ],
+        "forward_ms": 47.076445,
+        "jpeg_to_top3_ms": 50.59625,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          8,
+          0,
+          74
+        ],
+        "dishes": [
+          "bread_pudding",
+          "apple_pie",
+          "peking_duck"
+        ],
+        "probabilities": [
+          0.46771306658132955,
+          0.20199293936588703,
+          0.06737441570505451
+        ],
+        "forward_ms": 4.607891,
+        "jpeg_to_top3_ms": 8.324883,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "breakfast_burrito\/140461",
+      "teacher": {
+        "top3": [
+          17,
+          10,
+          9
+        ],
+        "dishes": [
+          "cheesecake",
+          "bruschetta",
+          "breakfast_burrito"
+        ],
+        "probabilities": [
+          0.30488453475153926,
+          0.2631375122988359,
+          0.08118000786835697
+        ],
+        "forward_ms": 47.224844,
+        "jpeg_to_top3_ms": 50.638593,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          10,
+          17,
+          9
+        ],
+        "dishes": [
+          "bruschetta",
+          "cheesecake",
+          "breakfast_burrito"
+        ],
+        "probabilities": [
+          0.4052684506686653,
+          0.13517666341786913,
+          0.11136616725747192
+        ],
+        "forward_ms": 4.635625,
+        "jpeg_to_top3_ms": 8.091601,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "bruschetta\/642089",
+      "teacher": {
+        "top3": [
+          10,
+          42,
+          97
+        ],
+        "dishes": [
+          "bruschetta",
+          "french_toast",
+          "takoyaki"
+        ],
+        "probabilities": [
+          0.8550065402700607,
+          0.052536697997488425,
+          0.009295637470860773
+        ],
+        "forward_ms": 47.108476,
+        "jpeg_to_top3_ms": 51.461914,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          10,
+          42,
+          31
+        ],
+        "dishes": [
+          "bruschetta",
+          "french_toast",
+          "donuts"
+        ],
+        "probabilities": [
+          0.7023684171638653,
+          0.07814165775902528,
+          0.04369555632604661
+        ],
+        "forward_ms": 5.220547,
+        "jpeg_to_top3_ms": 9.707265,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "caesar_salad\/2070814",
+      "teacher": {
+        "top3": [
+          11,
+          5,
+          3
+        ],
+        "dishes": [
+          "caesar_salad",
+          "beet_salad",
+          "beef_carpaccio"
+        ],
+        "probabilities": [
+          0.7844777015577413,
+          0.04420177824024497,
+          0.013275269608822549
+        ],
+        "forward_ms": 46.437188,
+        "jpeg_to_top3_ms": 50.190508,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          11,
+          5,
+          96
+        ],
+        "dishes": [
+          "caesar_salad",
+          "beet_salad",
+          "tacos"
+        ],
+        "probabilities": [
+          0.7793900556990819,
+          0.025417468483059757,
+          0.015161300789140679
+        ],
+        "forward_ms": 4.751992,
+        "jpeg_to_top3_ms": 8.624609,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "cannoli\/2181827",
+      "teacher": {
+        "top3": [
+          12,
+          50,
+          92
+        ],
+        "dishes": [
+          "cannoli",
+          "grilled_salmon",
+          "spring_rolls"
+        ],
+        "probabilities": [
+          0.9521217938333663,
+          0.006357182349486527,
+          0.0037544918259315193
+        ],
+        "forward_ms": 48.415156,
+        "jpeg_to_top3_ms": 51.819297,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          12,
+          2,
+          39
+        ],
+        "dishes": [
+          "cannoli",
+          "baklava",
+          "foie_gras"
+        ],
+        "probabilities": [
+          0.5197744689194123,
+          0.14283190005164564,
+          0.08519799681902833
+        ],
+        "forward_ms": 4.625899,
+        "jpeg_to_top3_ms": 8.136094,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "caprese_salad\/2118947",
+      "teacher": {
+        "top3": [
+          46,
+          10,
+          13
+        ],
+        "dishes": [
+          "garlic_bread",
+          "bruschetta",
+          "caprese_salad"
+        ],
+        "probabilities": [
+          0.42229741503287443,
+          0.18882490589032241,
+          0.11994131192174397
+        ],
+        "forward_ms": 46.661094,
+        "jpeg_to_top3_ms": 50.915469,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          13,
+          48,
+          16
+        ],
+        "dishes": [
+          "caprese_salad",
+          "greek_salad",
+          "cheese_plate"
+        ],
+        "probabilities": [
+          0.19371333157595388,
+          0.14025299036465244,
+          0.08365968945425953
+        ],
+        "forward_ms": 5.996562,
+        "jpeg_to_top3_ms": 10.306914,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "carrot_cake\/2894362",
+      "teacher": {
+        "top3": [
+          14,
+          98,
+          8
+        ],
+        "dishes": [
+          "carrot_cake",
+          "tiramisu",
+          "bread_pudding"
+        ],
+        "probabilities": [
+          0.9785254596639185,
+          0.00288865172426626,
+          0.0023346401129743324
+        ],
+        "forward_ms": 46.674023,
+        "jpeg_to_top3_ms": 50.520781,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          14,
+          98,
+          83
+        ],
+        "dishes": [
+          "carrot_cake",
+          "tiramisu",
+          "red_velvet_cake"
+        ],
+        "probabilities": [
+          0.9972758587025754,
+          4.0255769659716087E-4,
+          2.251037527703846E-4
+        ],
+        "forward_ms": 4.612812,
+        "jpeg_to_top3_ms": 8.42543,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "ceviche\/826746",
+      "teacher": {
+        "top3": [
+          15,
+          89,
+          92
+        ],
+        "dishes": [
+          "ceviche",
+          "shrimp_and_grits",
+          "spring_rolls"
+        ],
+        "probabilities": [
+          0.8304015804748633,
+          0.029158107626347234,
+          0.010444090612595613
+        ],
+        "forward_ms": 47.322343,
+        "jpeg_to_top3_ms": 51.809571,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          15,
+          87,
+          89
+        ],
+        "dishes": [
+          "ceviche",
+          "scallops",
+          "shrimp_and_grits"
+        ],
+        "probabilities": [
+          0.4986005992185455,
+          0.06733158518039795,
+          0.040162709996474526
+        ],
+        "forward_ms": 4.954375,
+        "jpeg_to_top3_ms": 9.612422,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "cheese_plate\/1769785",
+      "teacher": {
+        "top3": [
+          16,
+          67,
+          57
+        ],
+        "dishes": [
+          "cheese_plate",
+          "omelette",
+          "hummus"
+        ],
+        "probabilities": [
+          0.9299684607055531,
+          0.011943056781319095,
+          0.005507232239881541
+        ],
+        "forward_ms": 46.86418,
+        "jpeg_to_top3_ms": 51.175468,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          16,
+          34,
+          67
+        ],
+        "dishes": [
+          "cheese_plate",
+          "eggs_benedict",
+          "omelette"
+        ],
+        "probabilities": [
+          0.725953512093741,
+          0.05481879117663339,
+          0.020805933639724862
+        ],
+        "forward_ms": 5.279765,
+        "jpeg_to_top3_ms": 9.785351,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "cheesecake\/1725587",
+      "teacher": {
+        "top3": [
+          94,
+          17,
+          13
+        ],
+        "dishes": [
+          "strawberry_shortcake",
+          "cheesecake",
+          "caprese_salad"
+        ],
+        "probabilities": [
+          0.5660359108897612,
+          0.3214780909581906,
+          0.029013860866381806
+        ],
+        "forward_ms": 46.658829,
+        "jpeg_to_top3_ms": 50.775117,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          94,
+          17,
+          98
+        ],
+        "dishes": [
+          "strawberry_shortcake",
+          "cheesecake",
+          "tiramisu"
+        ],
+        "probabilities": [
+          0.8575030259865901,
+          0.12352394976571929,
+          0.001528925983766399
+        ],
+        "forward_ms": 4.61082,
+        "jpeg_to_top3_ms": 8.812813,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "chicken_curry\/418069",
+      "teacher": {
+        "top3": [
+          18,
+          77,
+          93
+        ],
+        "dishes": [
+          "chicken_curry",
+          "pork_chop",
+          "steak"
+        ],
+        "probabilities": [
+          0.3515128836496578,
+          0.1997863135386546,
+          0.10517034663364008
+        ],
+        "forward_ms": 46.928125,
+        "jpeg_to_top3_ms": 51.553516,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          18,
+          89,
+          93
+        ],
+        "dishes": [
+          "chicken_curry",
+          "shrimp_and_grits",
+          "steak"
+        ],
+        "probabilities": [
+          0.5279877447901817,
+          0.1120563192015486,
+          0.08113140035026949
+        ],
+        "forward_ms": 4.846679,
+        "jpeg_to_top3_ms": 9.359532,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "chicken_quesadilla\/779730",
+      "teacher": {
+        "top3": [
+          19,
+          25,
+          50
+        ],
+        "dishes": [
+          "chicken_quesadilla",
+          "club_sandwich",
+          "grilled_salmon"
+        ],
+        "probabilities": [
+          0.5667698125869336,
+          0.20967619838266233,
+          0.04444169351438513
+        ],
+        "forward_ms": 46.887695,
+        "jpeg_to_top3_ms": 50.624922,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          25,
+          19,
+          69
+        ],
+        "dishes": [
+          "club_sandwich",
+          "chicken_quesadilla",
+          "oysters"
+        ],
+        "probabilities": [
+          0.2619567083211101,
+          0.20231661861497022,
+          0.055595793303435316
+        ],
+        "forward_ms": 4.630781,
+        "jpeg_to_top3_ms": 8.220586,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "chicken_wings\/3250522",
+      "teacher": {
+        "top3": [
+          20,
+          71,
+          1
+        ],
+        "dishes": [
+          "chicken_wings",
+          "paella",
+          "baby_back_ribs"
+        ],
+        "probabilities": [
+          0.9549680942513907,
+          0.0026753143559668166,
+          0.0025652709140703382
+        ],
+        "forward_ms": 50.209609,
+        "jpeg_to_top3_ms": 54.587539,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          20,
+          1,
+          40
+        ],
+        "dishes": [
+          "chicken_wings",
+          "baby_back_ribs",
+          "french_fries"
+        ],
+        "probabilities": [
+          0.9793468470767336,
+          0.0022609207939465435,
+          0.0019869476117149016
+        ],
+        "forward_ms": 5.566055,
+        "jpeg_to_top3_ms": 10.410274,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "chocolate_cake\/3120351",
+      "teacher": {
+        "top3": [
+          12,
+          21,
+          23
+        ],
+        "dishes": [
+          "cannoli",
+          "chocolate_cake",
+          "churros"
+        ],
+        "probabilities": [
+          0.17773712702461478,
+          0.16451523639137727,
+          0.10180158765688326
+        ],
+        "forward_ms": 48.902383,
+        "jpeg_to_top3_ms": 53.2,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          21,
+          42,
+          72
+        ],
+        "dishes": [
+          "chocolate_cake",
+          "french_toast",
+          "pancakes"
+        ],
+        "probabilities": [
+          0.15039327882692505,
+          0.15039327882692505,
+          0.15039327882692505
+        ],
+        "forward_ms": 5.101758,
+        "jpeg_to_top3_ms": 9.326953,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "chocolate_mousse\/2868214",
+      "teacher": {
+        "top3": [
+          22,
+          21,
+          39
+        ],
+        "dishes": [
+          "chocolate_mousse",
+          "chocolate_cake",
+          "foie_gras"
+        ],
+        "probabilities": [
+          0.7477059620934716,
+          0.10201354846629265,
+          0.029158521300049884
+        ],
+        "forward_ms": 47.425664,
+        "jpeg_to_top3_ms": 51.300898,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          21,
+          22,
+          39
+        ],
+        "dishes": [
+          "chocolate_cake",
+          "chocolate_mousse",
+          "foie_gras"
+        ],
+        "probabilities": [
+          0.4326008917044524,
+          0.3801792198848211,
+          0.10447169605923935
+        ],
+        "forward_ms": 4.717969,
+        "jpeg_to_top3_ms": 8.420117,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "churros\/3479518",
+      "teacher": {
+        "top3": [
+          23,
+          93,
+          42
+        ],
+        "dishes": [
+          "churros",
+          "steak",
+          "french_toast"
+        ],
+        "probabilities": [
+          0.9937059061302851,
+          7.458076472587483E-4,
+          4.783362493708324E-4
+        ],
+        "forward_ms": 47.909336,
+        "jpeg_to_top3_ms": 51.641445,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          23,
+          1,
+          42
+        ],
+        "dishes": [
+          "churros",
+          "baby_back_ribs",
+          "french_toast"
+        ],
+        "probabilities": [
+          0.9891928008682447,
+          0.0031541111305525794,
+          0.0018814000931900673
+        ],
+        "forward_ms": 6.391757,
+        "jpeg_to_top3_ms": 10.356015,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "clam_chowder\/3868218",
+      "teacher": {
+        "top3": [
+          24,
+          60,
+          41
+        ],
+        "dishes": [
+          "clam_chowder",
+          "lobster_bisque",
+          "french_onion_soup"
+        ],
+        "probabilities": [
+          0.8560934465933243,
+          0.015494185223862988,
+          0.007815983637886787
+        ],
+        "forward_ms": 50.401836,
+        "jpeg_to_top3_ms": 54.539219,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          24,
+          60,
+          41
+        ],
+        "dishes": [
+          "clam_chowder",
+          "lobster_bisque",
+          "french_onion_soup"
+        ],
+        "probabilities": [
+          0.9706688531309078,
+          0.006718325450616599,
+          0.005534935815885762
+        ],
+        "forward_ms": 5.049414,
+        "jpeg_to_top3_ms": 10.204961,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "club_sandwich\/2369002",
+      "teacher": {
+        "top3": [
+          25,
+          63,
+          53
+        ],
+        "dishes": [
+          "club_sandwich",
+          "macarons",
+          "hamburger"
+        ],
+        "probabilities": [
+          0.9249794745852307,
+          0.004647669981601946,
+          0.0028816965546990163
+        ],
+        "forward_ms": 48.033398,
+        "jpeg_to_top3_ms": 52.343789,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          25,
+          53,
+          36
+        ],
+        "dishes": [
+          "club_sandwich",
+          "hamburger",
+          "falafel"
+        ],
+        "probabilities": [
+          0.9778882156238242,
+          0.0011834317537241165,
+          9.139981214895486E-4
+        ],
+        "forward_ms": 7.287148,
+        "jpeg_to_top3_ms": 12.991523,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "crab_cakes\/2316460",
+      "teacher": {
+        "top3": [
+          26,
+          87,
+          50
+        ],
+        "dishes": [
+          "crab_cakes",
+          "scallops",
+          "grilled_salmon"
+        ],
+        "probabilities": [
+          0.9952427333586774,
+          5.99353402600506E-4,
+          4.2830455447215445E-4
+        ],
+        "forward_ms": 48.958633,
+        "jpeg_to_top3_ms": 52.18918,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          26,
+          37,
+          50
+        ],
+        "dishes": [
+          "crab_cakes",
+          "filet_mignon",
+          "grilled_salmon"
+        ],
+        "probabilities": [
+          0.9956798550182784,
+          5.203915126311874E-4,
+          4.5733155687059966E-4
+        ],
+        "forward_ms": 4.766524,
+        "jpeg_to_top3_ms": 8.217735,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "creme_brulee\/856848",
+      "teacher": {
+        "top3": [
+          27,
+          41,
+          35
+        ],
+        "dishes": [
+          "creme_brulee",
+          "french_onion_soup",
+          "escargots"
+        ],
+        "probabilities": [
+          0.36680147487590564,
+          0.3114983385302698,
+          0.12938034176611646
+        ],
+        "forward_ms": 47.792461,
+        "jpeg_to_top3_ms": 52.177304,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          41,
+          35,
+          27
+        ],
+        "dishes": [
+          "french_onion_soup",
+          "escargots",
+          "creme_brulee"
+        ],
+        "probabilities": [
+          0.5283611348685127,
+          0.22818529510871932,
+          0.03740263042311048
+        ],
+        "forward_ms": 7.311797,
+        "jpeg_to_top3_ms": 11.745703,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "croque_madame\/940149",
+      "teacher": {
+        "top3": [
+          28,
+          7,
+          34
+        ],
+        "dishes": [
+          "croque_madame",
+          "bibimbap",
+          "eggs_benedict"
+        ],
+        "probabilities": [
+          0.749120906392096,
+          0.01825297070938613,
+          0.016020100548539168
+        ],
+        "forward_ms": 48.079219,
+        "jpeg_to_top3_ms": 52.284218,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          28,
+          56,
+          34
+        ],
+        "dishes": [
+          "croque_madame",
+          "huevos_rancheros",
+          "eggs_benedict"
+        ],
+        "probabilities": [
+          0.8318090277661317,
+          0.02712696246678031,
+          0.01726055478900356
+        ],
+        "forward_ms": 4.77707,
+        "jpeg_to_top3_ms": 9.150117,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "cup_cakes\/198629",
+      "teacher": {
+        "top3": [
+          29,
+          83,
+          21
+        ],
+        "dishes": [
+          "cup_cakes",
+          "red_velvet_cake",
+          "chocolate_cake"
+        ],
+        "probabilities": [
+          0.8320189658234454,
+          0.011772254250668723,
+          0.011591259466829923
+        ],
+        "forward_ms": 47.652891,
+        "jpeg_to_top3_ms": 50.923203,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          29,
+          83,
+          21
+        ],
+        "dishes": [
+          "cup_cakes",
+          "red_velvet_cake",
+          "chocolate_cake"
+        ],
+        "probabilities": [
+          0.9465708510291058,
+          0.005757633750467931,
+          0.005397523202285437
+        ],
+        "forward_ms": 6.673711,
+        "jpeg_to_top3_ms": 11.066757,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "deviled_eggs\/1642423",
+      "teacher": {
+        "top3": [
+          30,
+          32,
+          87
+        ],
+        "dishes": [
+          "deviled_eggs",
+          "dumplings",
+          "scallops"
+        ],
+        "probabilities": [
+          0.9853633863541529,
+          8.08356015992344E-4,
+          5.579352129189862E-4
+        ],
+        "forward_ms": 48.629883,
+        "jpeg_to_top3_ms": 52.731484,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          30,
+          87,
+          16
+        ],
+        "dishes": [
+          "deviled_eggs",
+          "scallops",
+          "cheese_plate"
+        ],
+        "probabilities": [
+          0.9823472453505186,
+          0.0033412616780576334,
+          8.607387316294815E-4
+        ],
+        "forward_ms": 4.909453,
+        "jpeg_to_top3_ms": 14.333125,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "donuts\/361877",
+      "teacher": {
+        "top3": [
+          31,
+          29,
+          63
+        ],
+        "dishes": [
+          "donuts",
+          "cup_cakes",
+          "macarons"
+        ],
+        "probabilities": [
+          0.9767156939897297,
+          0.004401064207762539,
+          0.0012414615146043315
+        ],
+        "forward_ms": 52.354102,
+        "jpeg_to_top3_ms": 56.175547,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          31,
+          29,
+          37
+        ],
+        "dishes": [
+          "donuts",
+          "cup_cakes",
+          "filet_mignon"
+        ],
+        "probabilities": [
+          0.8761484446608265,
+          0.01818062527282443,
+          0.008934382396820916
+        ],
+        "forward_ms": 7.156797,
+        "jpeg_to_top3_ms": 10.994531,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "dumplings\/2630977",
+      "teacher": {
+        "top3": [
+          32,
+          94,
+          75
+        ],
+        "dishes": [
+          "dumplings",
+          "strawberry_shortcake",
+          "pho"
+        ],
+        "probabilities": [
+          0.937384660462257,
+          0.0015235229205052764,
+          0.0014339213926855719
+        ],
+        "forward_ms": 49.7625,
+        "jpeg_to_top3_ms": 53.856758,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          32,
+          76,
+          86
+        ],
+        "dishes": [
+          "dumplings",
+          "pizza",
+          "sashimi"
+        ],
+        "probabilities": [
+          0.9038610607602069,
+          0.0023743749279746336,
+          0.0018337974727948537
+        ],
+        "forward_ms": 4.760313,
+        "jpeg_to_top3_ms": 8.873789,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "edamame\/3669870",
+      "teacher": {
+        "top3": [
+          33,
+          85,
+          99
+        ],
+        "dishes": [
+          "edamame",
+          "samosa",
+          "tuna_tartare"
+        ],
+        "probabilities": [
+          0.9645906836596921,
+          0.0022978820342655715,
+          0.0015866397413028923
+        ],
+        "forward_ms": 52.56875,
+        "jpeg_to_top3_ms": 56.141484,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          33,
+          88,
+          99
+        ],
+        "dishes": [
+          "edamame",
+          "seaweed_salad",
+          "tuna_tartare"
+        ],
+        "probabilities": [
+          0.9080565498991382,
+          0.004550461108644349,
+          0.003748926775602878
+        ],
+        "forward_ms": 5.245274,
+        "jpeg_to_top3_ms": 9.4275,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "eggs_benedict\/1653071",
+      "teacher": {
+        "top3": [
+          34,
+          10,
+          28
+        ],
+        "dishes": [
+          "eggs_benedict",
+          "bruschetta",
+          "croque_madame"
+        ],
+        "probabilities": [
+          0.8965052052511112,
+          0.027451608508754874,
+          0.01332514062369057
+        ],
+        "forward_ms": 54.019219,
+        "jpeg_to_top3_ms": 58.73625,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          34,
+          13,
+          26
+        ],
+        "dishes": [
+          "eggs_benedict",
+          "caprese_salad",
+          "crab_cakes"
+        ],
+        "probabilities": [
+          0.8651603087757351,
+          0.013865311722835203,
+          0.009410934260400705
+        ],
+        "forward_ms": 5.575781,
+        "jpeg_to_top3_ms": 10.38875,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "escargots\/3803422",
+      "teacher": {
+        "top3": [
+          35,
+          87,
+          32
+        ],
+        "dishes": [
+          "escargots",
+          "scallops",
+          "dumplings"
+        ],
+        "probabilities": [
+          0.9035178045526402,
+          0.008226031366541126,
+          0.004194919682643139
+        ],
+        "forward_ms": 55.815743,
+        "jpeg_to_top3_ms": 60.705859,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          35,
+          97,
+          32
+        ],
+        "dishes": [
+          "escargots",
+          "takoyaki",
+          "dumplings"
+        ],
+        "probabilities": [
+          0.9355511640789211,
+          0.01499341969775311,
+          0.004120131446118674
+        ],
+        "forward_ms": 5.360743,
+        "jpeg_to_top3_ms": 10.331485,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "falafel\/3376916",
+      "teacher": {
+        "top3": [
+          36,
+          26,
+          31
+        ],
+        "dishes": [
+          "falafel",
+          "crab_cakes",
+          "donuts"
+        ],
+        "probabilities": [
+          0.9533396144440413,
+          0.00738376880364152,
+          0.002557096652044583
+        ],
+        "forward_ms": 56.943555,
+        "jpeg_to_top3_ms": 61.230313,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          36,
+          26,
+          4
+        ],
+        "dishes": [
+          "falafel",
+          "crab_cakes",
+          "beef_tartare"
+        ],
+        "probabilities": [
+          0.9800995648421514,
+          0.01675532147762296,
+          4.8021013142144053E-4
+        ],
+        "forward_ms": 5.253672,
+        "jpeg_to_top3_ms": 9.432969,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "filet_mignon\/138362",
+      "teacher": {
+        "top3": [
+          37,
+          93,
+          26
+        ],
+        "dishes": [
+          "filet_mignon",
+          "steak",
+          "crab_cakes"
+        ],
+        "probabilities": [
+          0.8654176373722205,
+          0.014306874289532496,
+          0.012098192521889655
+        ],
+        "forward_ms": 53.841485,
+        "jpeg_to_top3_ms": 57.455273,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          37,
+          26,
+          99
+        ],
+        "dishes": [
+          "filet_mignon",
+          "crab_cakes",
+          "tuna_tartare"
+        ],
+        "probabilities": [
+          0.7062882226830834,
+          0.07857773508743746,
+          0.04119122855408346
+        ],
+        "forward_ms": 5.294219,
+        "jpeg_to_top3_ms": 8.986133,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "fish_and_chips\/2497717",
+      "teacher": {
+        "top3": [
+          38,
+          20,
+          97
+        ],
+        "dishes": [
+          "fish_and_chips",
+          "chicken_wings",
+          "takoyaki"
+        ],
+        "probabilities": [
+          0.8671799770098875,
+          0.03535943921513804,
+          0.013520584047133143
+        ],
+        "forward_ms": 56.011485,
+        "jpeg_to_top3_ms": 60.707539,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          38,
+          97,
+          20
+        ],
+        "dishes": [
+          "fish_and_chips",
+          "takoyaki",
+          "chicken_wings"
+        ],
+        "probabilities": [
+          0.2530375772645659,
+          0.22237506557774678,
+          0.0741728406829854
+        ],
+        "forward_ms": 5.417969,
+        "jpeg_to_top3_ms": 10.705117,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "foie_gras\/1979453",
+      "teacher": {
+        "top3": [
+          39,
+          87,
+          93
+        ],
+        "dishes": [
+          "foie_gras",
+          "scallops",
+          "steak"
+        ],
+        "probabilities": [
+          0.36623240756955117,
+          0.11338455218102832,
+          0.061866055607157286
+        ],
+        "forward_ms": 53.448125,
+        "jpeg_to_top3_ms": 59.609492,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          37,
+          81,
+          79
+        ],
+        "dishes": [
+          "filet_mignon",
+          "ramen",
+          "prime_rib"
+        ],
+        "probabilities": [
+          0.10676958385937851,
+          0.10676958385937851,
+          0.08796281128301914
+        ],
+        "forward_ms": 5.300391,
+        "jpeg_to_top3_ms": 9.092929,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "french_fries\/3543947",
+      "teacher": {
+        "top3": [
+          40,
+          78,
+          45
+        ],
+        "dishes": [
+          "french_fries",
+          "poutine",
+          "frozen_yogurt"
+        ],
+        "probabilities": [
+          0.8587665786369489,
+          0.0326382219795709,
+          0.005552393181109152
+        ],
+        "forward_ms": 54.041563,
+        "jpeg_to_top3_ms": 59.005351,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          40,
+          23,
+          20
+        ],
+        "dishes": [
+          "french_fries",
+          "churros",
+          "chicken_wings"
+        ],
+        "probabilities": [
+          0.8721245351885348,
+          0.036825936594780576,
+          0.021966353648767454
+        ],
+        "forward_ms": 5.397149,
+        "jpeg_to_top3_ms": 10.330898,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "french_onion_soup\/801168",
+      "teacher": {
+        "top3": [
+          41,
+          59,
+          90
+        ],
+        "dishes": [
+          "french_onion_soup",
+          "lasagna",
+          "spaghetti_bolognese"
+        ],
+        "probabilities": [
+          0.8985382923712343,
+          0.020122849567022205,
+          0.014462598231747647
+        ],
+        "forward_ms": 53.674492,
+        "jpeg_to_top3_ms": 57.837032,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          41,
+          59,
+          27
+        ],
+        "dishes": [
+          "french_onion_soup",
+          "lasagna",
+          "creme_brulee"
+        ],
+        "probabilities": [
+          0.9304140100520297,
+          0.018099136063747443,
+          0.009487746744083309
+        ],
+        "forward_ms": 5.346133,
+        "jpeg_to_top3_ms": 9.354023,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "french_toast\/1849074",
+      "teacher": {
+        "top3": [
+          42,
+          50,
+          12
+        ],
+        "dishes": [
+          "french_toast",
+          "grilled_salmon",
+          "cannoli"
+        ],
+        "probabilities": [
+          0.766931481471832,
+          0.01465686648038267,
+          0.013047417542097916
+        ],
+        "forward_ms": 54.289726,
+        "jpeg_to_top3_ms": 59.310547,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          42,
+          31,
+          16
+        ],
+        "dishes": [
+          "french_toast",
+          "donuts",
+          "cheese_plate"
+        ],
+        "probabilities": [
+          0.6445855551990091,
+          0.15566533392230747,
+          0.029033900429128005
+        ],
+        "forward_ms": 5.496836,
+        "jpeg_to_top3_ms": 10.413633,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "fried_calamari\/1021613",
+      "teacher": {
+        "top3": [
+          43,
+          68,
+          73
+        ],
+        "dishes": [
+          "fried_calamari",
+          "onion_rings",
+          "panna_cotta"
+        ],
+        "probabilities": [
+          0.9461422540359414,
+          0.004792478050980614,
+          0.0030114007313224735
+        ],
+        "forward_ms": 54.251523,
+        "jpeg_to_top3_ms": 58.996485,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          43,
+          68,
+          73
+        ],
+        "dishes": [
+          "fried_calamari",
+          "onion_rings",
+          "panna_cotta"
+        ],
+        "probabilities": [
+          0.8633964295131499,
+          0.09605675121015668,
+          0.0021262208738035454
+        ],
+        "forward_ms": 5.856329,
+        "jpeg_to_top3_ms": 10.67711,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "fried_rice\/3331345",
+      "teacher": {
+        "top3": [
+          44,
+          71,
+          46
+        ],
+        "dishes": [
+          "fried_rice",
+          "paella",
+          "garlic_bread"
+        ],
+        "probabilities": [
+          0.9607984386167705,
+          0.002424994228967008,
+          0.0011648891961522996
+        ],
+        "forward_ms": 53.479687,
+        "jpeg_to_top3_ms": 58.277578,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          44,
+          71,
+          14
+        ],
+        "dishes": [
+          "fried_rice",
+          "paella",
+          "carrot_cake"
+        ],
+        "probabilities": [
+          0.9196746496544702,
+          0.0027490383204643175,
+          0.0021231607592920097
+        ],
+        "forward_ms": 7.182891,
+        "jpeg_to_top3_ms": 12.18789,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "frozen_yogurt\/2750098",
+      "teacher": {
+        "top3": [
+          45,
+          58,
+          78
+        ],
+        "dishes": [
+          "frozen_yogurt",
+          "ice_cream",
+          "poutine"
+        ],
+        "probabilities": [
+          0.9173001255371886,
+          0.011957272446348765,
+          0.010466149302206644
+        ],
+        "forward_ms": 53.648672,
+        "jpeg_to_top3_ms": 58.296133,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          45,
+          5,
+          78
+        ],
+        "dishes": [
+          "frozen_yogurt",
+          "beet_salad",
+          "poutine"
+        ],
+        "probabilities": [
+          0.8580338774511094,
+          0.020259768942027655,
+          0.011328937801914723
+        ],
+        "forward_ms": 5.666797,
+        "jpeg_to_top3_ms": 10.38793,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "garlic_bread\/1799852",
+      "teacher": {
+        "top3": [
+          46,
+          49,
+          42
+        ],
+        "dishes": [
+          "garlic_bread",
+          "grilled_cheese_sandwich",
+          "french_toast"
+        ],
+        "probabilities": [
+          0.4641328563441964,
+          0.053529507322207896,
+          0.03057471906582863
+        ],
+        "forward_ms": 53.836211,
+        "jpeg_to_top3_ms": 58.588593,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          46,
+          68,
+          10
+        ],
+        "dishes": [
+          "garlic_bread",
+          "onion_rings",
+          "bruschetta"
+        ],
+        "probabilities": [
+          0.8635342599124077,
+          0.015747505259930485,
+          0.01476257933420633
+        ],
+        "forward_ms": 5.843085,
+        "jpeg_to_top3_ms": 10.658046,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "gnocchi\/3821730",
+      "teacher": {
+        "top3": [
+          47,
+          82,
+          35
+        ],
+        "dishes": [
+          "gnocchi",
+          "ravioli",
+          "escargots"
+        ],
+        "probabilities": [
+          0.46095091864177723,
+          0.11676522580430933,
+          0.10038288355194838
+        ],
+        "forward_ms": 53.956407,
+        "jpeg_to_top3_ms": 58.841133,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          82,
+          47,
+          89
+        ],
+        "dishes": [
+          "ravioli",
+          "gnocchi",
+          "shrimp_and_grits"
+        ],
+        "probabilities": [
+          0.3304518512202476,
+          0.14271347420108754,
+          0.1033278988038211
+        ],
+        "forward_ms": 5.847578,
+        "jpeg_to_top3_ms": 10.621094,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "greek_salad\/193155",
+      "teacher": {
+        "top3": [
+          48,
+          11,
+          13
+        ],
+        "dishes": [
+          "greek_salad",
+          "caesar_salad",
+          "caprese_salad"
+        ],
+        "probabilities": [
+          0.8020246560367184,
+          0.08895777514507303,
+          0.019609687263986337
+        ],
+        "forward_ms": 54.055,
+        "jpeg_to_top3_ms": 58.228711,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          48,
+          36,
+          11
+        ],
+        "dishes": [
+          "greek_salad",
+          "falafel",
+          "caesar_salad"
+        ],
+        "probabilities": [
+          0.989405579321131,
+          0.0025990931604471467,
+          0.0021412796876731123
+        ],
+        "forward_ms": 8.703242,
+        "jpeg_to_top3_ms": 12.85625,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "grilled_cheese_sandwich\/226046",
+      "teacher": {
+        "top3": [
+          49,
+          28,
+          67
+        ],
+        "dishes": [
+          "grilled_cheese_sandwich",
+          "croque_madame",
+          "omelette"
+        ],
+        "probabilities": [
+          0.9755253291873974,
+          0.002873151472515782,
+          0.0027172064037487374
+        ],
+        "forward_ms": 54.088008,
+        "jpeg_to_top3_ms": 58.128047,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          49,
+          98,
+          25
+        ],
+        "dishes": [
+          "grilled_cheese_sandwich",
+          "tiramisu",
+          "club_sandwich"
+        ],
+        "probabilities": [
+          0.9473954136418887,
+          0.012508809637424257,
+          0.006994724859426685
+        ],
+        "forward_ms": 5.893047,
+        "jpeg_to_top3_ms": 10.001953,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "grilled_salmon\/2540331",
+      "teacher": {
+        "top3": [
+          50,
+          46,
+          55
+        ],
+        "dishes": [
+          "grilled_salmon",
+          "garlic_bread",
+          "hot_dog"
+        ],
+        "probabilities": [
+          0.710559110643426,
+          0.02808672512404198,
+          0.013365076985546552
+        ],
+        "forward_ms": 54.376601,
+        "jpeg_to_top3_ms": 58.16086,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          50,
+          46,
+          12
+        ],
+        "dishes": [
+          "grilled_salmon",
+          "garlic_bread",
+          "cannoli"
+        ],
+        "probabilities": [
+          0.5467752225129867,
+          0.16027604373236623,
+          0.03870615718040589
+        ],
+        "forward_ms": 5.333204,
+        "jpeg_to_top3_ms": 9.170429,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "guacamole\/1407255",
+      "teacher": {
+        "top3": [
+          51,
+          91,
+          11
+        ],
+        "dishes": [
+          "guacamole",
+          "spaghetti_carbonara",
+          "caesar_salad"
+        ],
+        "probabilities": [
+          0.9443292924203489,
+          0.0028108121699961406,
+          0.00242710902388754
+        ],
+        "forward_ms": 54.018476,
+        "jpeg_to_top3_ms": 58.575,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          51,
+          11,
+          18
+        ],
+        "dishes": [
+          "guacamole",
+          "caesar_salad",
+          "chicken_curry"
+        ],
+        "probabilities": [
+          0.8257623131624744,
+          0.10453736092177443,
+          0.0034091730221913648
+        ],
+        "forward_ms": 6.246758,
+        "jpeg_to_top3_ms": 11.060742,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "gyoza\/3368789",
+      "teacher": {
+        "top3": [
+          52,
+          32,
+          97
+        ],
+        "dishes": [
+          "gyoza",
+          "dumplings",
+          "takoyaki"
+        ],
+        "probabilities": [
+          0.9044254120482774,
+          0.0245163638340376,
+          0.00284265884802893
+        ],
+        "forward_ms": 53.88539,
+        "jpeg_to_top3_ms": 58.57582,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          52,
+          32,
+          41
+        ],
+        "dishes": [
+          "gyoza",
+          "dumplings",
+          "french_onion_soup"
+        ],
+        "probabilities": [
+          0.9559045835709266,
+          0.019835619500151495,
+          0.0036996381082823647
+        ],
+        "forward_ms": 5.605625,
+        "jpeg_to_top3_ms": 10.476328,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "hamburger\/2906568",
+      "teacher": {
+        "top3": [
+          53,
+          80,
+          55
+        ],
+        "dishes": [
+          "hamburger",
+          "pulled_pork_sandwich",
+          "hot_dog"
+        ],
+        "probabilities": [
+          0.7767546064694808,
+          0.03578423912943163,
+          0.023903391274035724
+        ],
+        "forward_ms": 53.900352,
+        "jpeg_to_top3_ms": 58.533984,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          53,
+          99,
+          100
+        ],
+        "dishes": [
+          "hamburger",
+          "tuna_tartare",
+          "waffles"
+        ],
+        "probabilities": [
+          0.3062619332957476,
+          0.07889579847712473,
+          0.06093347704638365
+        ],
+        "forward_ms": 5.808437,
+        "jpeg_to_top3_ms": 10.563907,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "hot_and_sour_soup\/1134579",
+      "teacher": {
+        "top3": [
+          54,
+          75,
+          41
+        ],
+        "dishes": [
+          "hot_and_sour_soup",
+          "pho",
+          "french_onion_soup"
+        ],
+        "probabilities": [
+          0.9080210630895931,
+          0.007813952409045385,
+          0.007676698798345575
+        ],
+        "forward_ms": 54.171172,
+        "jpeg_to_top3_ms": 58.575157,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          54,
+          75,
+          41
+        ],
+        "dishes": [
+          "hot_and_sour_soup",
+          "pho",
+          "french_onion_soup"
+        ],
+        "probabilities": [
+          0.8917689248507051,
+          0.016262395699452033,
+          0.00970037650018097
+        ],
+        "forward_ms": 5.851016,
+        "jpeg_to_top3_ms": 9.910821,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "hot_dog\/67755",
+      "teacher": {
+        "top3": [
+          55,
+          61,
+          38
+        ],
+        "dishes": [
+          "hot_dog",
+          "lobster_roll_sandwich",
+          "fish_and_chips"
+        ],
+        "probabilities": [
+          0.9329262323799631,
+          0.017324239829283845,
+          0.0023553919160175345
+        ],
+        "forward_ms": 54.124375,
+        "jpeg_to_top3_ms": 58.361914,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          55,
+          53,
+          61
+        ],
+        "dishes": [
+          "hot_dog",
+          "hamburger",
+          "lobster_roll_sandwich"
+        ],
+        "probabilities": [
+          0.6696599323911849,
+          0.11708958658263163,
+          0.06547462636782625
+        ],
+        "forward_ms": 5.86289,
+        "jpeg_to_top3_ms": 10.001446,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "huevos_rancheros\/728966",
+      "teacher": {
+        "top3": [
+          56,
+          90,
+          59
+        ],
+        "dishes": [
+          "huevos_rancheros",
+          "spaghetti_bolognese",
+          "lasagna"
+        ],
+        "probabilities": [
+          0.64842062307103,
+          0.05284972919560384,
+          0.04543337870065304
+        ],
+        "forward_ms": 54.2575,
+        "jpeg_to_top3_ms": 59.234804,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          56,
+          59,
+          7
+        ],
+        "dishes": [
+          "huevos_rancheros",
+          "lasagna",
+          "bibimbap"
+        ],
+        "probabilities": [
+          0.5574153241514417,
+          0.05109143495921693,
+          0.04209201370644379
+        ],
+        "forward_ms": 5.806679,
+        "jpeg_to_top3_ms": 10.607461,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "hummus\/868622",
+      "teacher": {
+        "top3": [
+          86,
+          57,
+          75
+        ],
+        "dishes": [
+          "sashimi",
+          "hummus",
+          "pho"
+        ],
+        "probabilities": [
+          0.5532428657141907,
+          0.21003616297754246,
+          0.026307755388354996
+        ],
+        "forward_ms": 54.081445,
+        "jpeg_to_top3_ms": 58.202383,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          86,
+          57,
+          75
+        ],
+        "dishes": [
+          "sashimi",
+          "hummus",
+          "pho"
+        ],
+        "probabilities": [
+          0.37272634860773807,
+          0.07415715091676182,
+          0.06517095791243593
+        ],
+        "forward_ms": 5.256563,
+        "jpeg_to_top3_ms": 9.158359,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "ice_cream\/2005858",
+      "teacher": {
+        "top3": [
+          58,
+          29,
+          22
+        ],
+        "dishes": [
+          "ice_cream",
+          "cup_cakes",
+          "chocolate_mousse"
+        ],
+        "probabilities": [
+          0.8943320359975101,
+          0.009773062388170769,
+          0.007952345650534275
+        ],
+        "forward_ms": 54.022696,
+        "jpeg_to_top3_ms": 58.704493,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          58,
+          22,
+          21
+        ],
+        "dishes": [
+          "ice_cream",
+          "chocolate_mousse",
+          "chocolate_cake"
+        ],
+        "probabilities": [
+          0.9289666207046099,
+          0.01226548751512922,
+          0.008325070433616145
+        ],
+        "forward_ms": 5.242383,
+        "jpeg_to_top3_ms": 10.1125,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "lasagna\/3437022",
+      "teacher": {
+        "top3": [
+          59,
+          56,
+          28
+        ],
+        "dishes": [
+          "lasagna",
+          "huevos_rancheros",
+          "croque_madame"
+        ],
+        "probabilities": [
+          0.9144012964384496,
+          0.010361022007841994,
+          0.007020875069882222
+        ],
+        "forward_ms": 53.989687,
+        "jpeg_to_top3_ms": 58.946523,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          59,
+          77,
+          93
+        ],
+        "dishes": [
+          "lasagna",
+          "pork_chop",
+          "steak"
+        ],
+        "probabilities": [
+          0.40515319225160246,
+          0.10437106650593338,
+          0.10437106650593338
+        ],
+        "forward_ms": 5.365821,
+        "jpeg_to_top3_ms": 10.307773,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "lobster_bisque\/2179217",
+      "teacher": {
+        "top3": [
+          60,
+          18,
+          64
+        ],
+        "dishes": [
+          "lobster_bisque",
+          "chicken_curry",
+          "miso_soup"
+        ],
+        "probabilities": [
+          0.9865761650505275,
+          0.00165970469289057,
+          0.0011338089608973572
+        ],
+        "forward_ms": 54.074453,
+        "jpeg_to_top3_ms": 58.589844,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          60,
+          18,
+          41
+        ],
+        "dishes": [
+          "lobster_bisque",
+          "chicken_curry",
+          "french_onion_soup"
+        ],
+        "probabilities": [
+          0.9861813331469819,
+          0.0038168173211224456,
+          0.0010488459278268345
+        ],
+        "forward_ms": 5.63125,
+        "jpeg_to_top3_ms": 10.232187,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "lobster_roll_sandwich\/1863757",
+      "teacher": {
+        "top3": [
+          61,
+          38,
+          25
+        ],
+        "dishes": [
+          "lobster_roll_sandwich",
+          "fish_and_chips",
+          "club_sandwich"
+        ],
+        "probabilities": [
+          0.988229632923465,
+          0.001382350411495402,
+          0.0011858587546386113
+        ],
+        "forward_ms": 54.004297,
+        "jpeg_to_top3_ms": 58.693789,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          61,
+          80,
+          10
+        ],
+        "dishes": [
+          "lobster_roll_sandwich",
+          "pulled_pork_sandwich",
+          "bruschetta"
+        ],
+        "probabilities": [
+          0.9907390059919181,
+          0.0024398180651930335,
+          5.178093041396197E-4
+        ],
+        "forward_ms": 5.666797,
+        "jpeg_to_top3_ms": 10.502071,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "macaroni_and_cheese\/1439523",
+      "teacher": {
+        "top3": [
+          62,
+          91,
+          78
+        ],
+        "dishes": [
+          "macaroni_and_cheese",
+          "spaghetti_carbonara",
+          "poutine"
+        ],
+        "probabilities": [
+          0.9232299085157903,
+          0.013287526707597093,
+          0.00369258825554613
+        ],
+        "forward_ms": 56.286406,
+        "jpeg_to_top3_ms": 60.853242,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          62,
+          91,
+          40
+        ],
+        "dishes": [
+          "macaroni_and_cheese",
+          "spaghetti_carbonara",
+          "french_fries"
+        ],
+        "probabilities": [
+          0.9654119741585063,
+          0.0062640195950113085,
+          0.0045352969398424784
+        ],
+        "forward_ms": 7.242461,
+        "jpeg_to_top3_ms": 12.027968,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "macarons\/3166758",
+      "teacher": {
+        "top3": [
+          63,
+          55,
+          83
+        ],
+        "dishes": [
+          "macarons",
+          "hot_dog",
+          "red_velvet_cake"
+        ],
+        "probabilities": [
+          0.9575806720043502,
+          0.0023842067998210473,
+          0.0017612295811656824
+        ],
+        "forward_ms": 53.974687,
+        "jpeg_to_top3_ms": 59.736992,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          63,
+          94,
+          98
+        ],
+        "dishes": [
+          "macarons",
+          "strawberry_shortcake",
+          "tiramisu"
+        ],
+        "probabilities": [
+          0.7523057178661697,
+          0.06895463368965098,
+          0.02791712734733081
+        ],
+        "forward_ms": 5.647109,
+        "jpeg_to_top3_ms": 11.078399,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "miso_soup\/3218344",
+      "teacher": {
+        "top3": [
+          64,
+          54,
+          15
+        ],
+        "dishes": [
+          "miso_soup",
+          "hot_and_sour_soup",
+          "ceviche"
+        ],
+        "probabilities": [
+          0.4145518278705505,
+          0.27902372127145586,
+          0.03207354581380265
+        ],
+        "forward_ms": 54.704805,
+        "jpeg_to_top3_ms": 57.783907,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          54,
+          64,
+          15
+        ],
+        "dishes": [
+          "hot_and_sour_soup",
+          "miso_soup",
+          "ceviche"
+        ],
+        "probabilities": [
+          0.5239269470765305,
+          0.21211818600657179,
+          0.03476901988458308
+        ],
+        "forward_ms": 5.383477,
+        "jpeg_to_top3_ms": 8.478945,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "mussels\/1032631",
+      "teacher": {
+        "top3": [
+          65,
+          71,
+          24
+        ],
+        "dishes": [
+          "mussels",
+          "paella",
+          "clam_chowder"
+        ],
+        "probabilities": [
+          0.9871955470868287,
+          9.127122897008486E-4,
+          7.249876429035445E-4
+        ],
+        "forward_ms": 54.128398,
+        "jpeg_to_top3_ms": 57.229297,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          65,
+          71,
+          17
+        ],
+        "dishes": [
+          "mussels",
+          "paella",
+          "cheesecake"
+        ],
+        "probabilities": [
+          0.982458686013344,
+          0.001751722064682782,
+          8.608369923458229E-4
+        ],
+        "forward_ms": 5.366328,
+        "jpeg_to_top3_ms": 8.517617,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "nachos\/121508",
+      "teacher": {
+        "top3": [
+          66,
+          51,
+          19
+        ],
+        "dishes": [
+          "nachos",
+          "guacamole",
+          "chicken_quesadilla"
+        ],
+        "probabilities": [
+          0.8545400168614949,
+          0.09790107225202521,
+          0.007251872074640424
+        ],
+        "forward_ms": 54.476758,
+        "jpeg_to_top3_ms": 58.741445,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          66,
+          96,
+          56
+        ],
+        "dishes": [
+          "nachos",
+          "tacos",
+          "huevos_rancheros"
+        ],
+        "probabilities": [
+          0.9239058833568707,
+          0.03428499556773314,
+          0.016848444774520722
+        ],
+        "forward_ms": 5.295117,
+        "jpeg_to_top3_ms": 9.541367,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "omelette\/3156980",
+      "teacher": {
+        "top3": [
+          72,
+          49,
+          27
+        ],
+        "dishes": [
+          "pancakes",
+          "grilled_cheese_sandwich",
+          "creme_brulee"
+        ],
+        "probabilities": [
+          0.7057539452917523,
+          0.07848717345239879,
+          0.017619408698729362
+        ],
+        "forward_ms": 54.162539,
+        "jpeg_to_top3_ms": 57.699882,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          0,
+          72,
+          85
+        ],
+        "dishes": [
+          "apple_pie",
+          "pancakes",
+          "samosa"
+        ],
+        "probabilities": [
+          0.4328174044084715,
+          0.1353362135376939,
+          0.03718984287536444
+        ],
+        "forward_ms": 5.321758,
+        "jpeg_to_top3_ms": 9.095586,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "onion_rings\/71645",
+      "teacher": {
+        "top3": [
+          68,
+          43,
+          20
+        ],
+        "dishes": [
+          "onion_rings",
+          "fried_calamari",
+          "chicken_wings"
+        ],
+        "probabilities": [
+          0.9380808855794007,
+          0.039324962357385404,
+          0.0023004493655251613
+        ],
+        "forward_ms": 56.560429,
+        "jpeg_to_top3_ms": 60.499961,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          68,
+          43,
+          23
+        ],
+        "dishes": [
+          "onion_rings",
+          "fried_calamari",
+          "churros"
+        ],
+        "probabilities": [
+          0.8965880552477596,
+          0.07222097001813815,
+          0.008034907092581403
+        ],
+        "forward_ms": 5.215235,
+        "jpeg_to_top3_ms": 9.304336,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "oysters\/168218",
+      "teacher": {
+        "top3": [
+          37,
+          93,
+          69
+        ],
+        "dishes": [
+          "filet_mignon",
+          "steak",
+          "oysters"
+        ],
+        "probabilities": [
+          0.29023477882986337,
+          0.2739958322284356,
+          0.1291422676056079
+        ],
+        "forward_ms": 53.729531,
+        "jpeg_to_top3_ms": 57.73168,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          37,
+          36,
+          93
+        ],
+        "dishes": [
+          "filet_mignon",
+          "falafel",
+          "steak"
+        ],
+        "probabilities": [
+          0.3789940347829609,
+          0.126412842594217,
+          0.11109439856107785
+        ],
+        "forward_ms": 5.518516,
+        "jpeg_to_top3_ms": 9.606211,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "pad_thai\/3828756",
+      "teacher": {
+        "top3": [
+          70,
+          18,
+          50
+        ],
+        "dishes": [
+          "pad_thai",
+          "chicken_curry",
+          "grilled_salmon"
+        ],
+        "probabilities": [
+          0.8182539871963757,
+          0.06556021339909802,
+          0.008747482435354172
+        ],
+        "forward_ms": 53.887578,
+        "jpeg_to_top3_ms": 57.096484,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          70,
+          44,
+          50
+        ],
+        "dishes": [
+          "pad_thai",
+          "fried_rice",
+          "grilled_salmon"
+        ],
+        "probabilities": [
+          0.6274226801060403,
+          0.030146343873105965,
+          0.030146343873105965
+        ],
+        "forward_ms": 5.229102,
+        "jpeg_to_top3_ms": 8.589414,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "paella\/797855",
+      "teacher": {
+        "top3": [
+          71,
+          7,
+          84
+        ],
+        "dishes": [
+          "paella",
+          "bibimbap",
+          "risotto"
+        ],
+        "probabilities": [
+          0.8688411343953996,
+          0.011699240370324241,
+          0.010672769251149716
+        ],
+        "forward_ms": 54.120703,
+        "jpeg_to_top3_ms": 58.97875,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          71,
+          65,
+          7
+        ],
+        "dishes": [
+          "paella",
+          "mussels",
+          "bibimbap"
+        ],
+        "probabilities": [
+          0.837730200136136,
+          0.025611327397086846,
+          0.017383418654672574
+        ],
+        "forward_ms": 5.547227,
+        "jpeg_to_top3_ms": 10.549414,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "pancakes\/470161",
+      "teacher": {
+        "top3": [
+          72,
+          42,
+          56
+        ],
+        "dishes": [
+          "pancakes",
+          "french_toast",
+          "huevos_rancheros"
+        ],
+        "probabilities": [
+          0.9626601383806517,
+          0.007727790051768909,
+          0.00474989330689458
+        ],
+        "forward_ms": 54.160196,
+        "jpeg_to_top3_ms": 58.812617,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          72,
+          42,
+          56
+        ],
+        "dishes": [
+          "pancakes",
+          "french_toast",
+          "huevos_rancheros"
+        ],
+        "probabilities": [
+          0.8197915883538689,
+          0.08015340287839104,
+          0.023495346604911472
+        ],
+        "forward_ms": 5.659804,
+        "jpeg_to_top3_ms": 10.424571,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "panna_cotta\/3746420",
+      "teacher": {
+        "top3": [
+          73,
+          99,
+          57
+        ],
+        "dishes": [
+          "panna_cotta",
+          "tuna_tartare",
+          "hummus"
+        ],
+        "probabilities": [
+          0.9040158649882847,
+          0.006784677125312165,
+          0.0035576959018471495
+        ],
+        "forward_ms": 54.40875,
+        "jpeg_to_top3_ms": 59.470781,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          73,
+          17,
+          13
+        ],
+        "dishes": [
+          "panna_cotta",
+          "cheesecake",
+          "caprese_salad"
+        ],
+        "probabilities": [
+          0.9940782416005925,
+          0.0012030247813610262,
+          4.012669550596604E-4
+        ],
+        "forward_ms": 5.852695,
+        "jpeg_to_top3_ms": 10.654804,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "peking_duck\/3020706",
+      "teacher": {
+        "top3": [
+          7,
+          80,
+          70
+        ],
+        "dishes": [
+          "bibimbap",
+          "pulled_pork_sandwich",
+          "pad_thai"
+        ],
+        "probabilities": [
+          0.36688639603684886,
+          0.0956144103220416,
+          0.07549527294533712
+        ],
+        "forward_ms": 54.098359,
+        "jpeg_to_top3_ms": 58.893828,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          7,
+          70,
+          80
+        ],
+        "dishes": [
+          "bibimbap",
+          "pad_thai",
+          "pulled_pork_sandwich"
+        ],
+        "probabilities": [
+          0.23112132873379446,
+          0.12115606533095058,
+          0.11357840008152148
+        ],
+        "forward_ms": 5.840547,
+        "jpeg_to_top3_ms": 10.725312,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "pho\/1217919",
+      "teacher": {
+        "top3": [
+          75,
+          70,
+          54
+        ],
+        "dishes": [
+          "pho",
+          "pad_thai",
+          "hot_and_sour_soup"
+        ],
+        "probabilities": [
+          0.7823761495374134,
+          0.025829729058188974,
+          0.021801419944201206
+        ],
+        "forward_ms": 54.282656,
+        "jpeg_to_top3_ms": 59.28375,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          75,
+          54,
+          70
+        ],
+        "dishes": [
+          "pho",
+          "hot_and_sour_soup",
+          "pad_thai"
+        ],
+        "probabilities": [
+          0.9372328347572819,
+          0.006081180883554801,
+          0.005700834796318605
+        ],
+        "forward_ms": 5.60875,
+        "jpeg_to_top3_ms": 10.508477,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "pizza\/2406842",
+      "teacher": {
+        "top3": [
+          76,
+          67,
+          56
+        ],
+        "dishes": [
+          "pizza",
+          "omelette",
+          "huevos_rancheros"
+        ],
+        "probabilities": [
+          0.6794123953326384,
+          0.05274577697014648,
+          0.028287355486447754
+        ],
+        "forward_ms": 54.159648,
+        "jpeg_to_top3_ms": 59.096875,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          76,
+          67,
+          66
+        ],
+        "dishes": [
+          "pizza",
+          "omelette",
+          "nachos"
+        ],
+        "probabilities": [
+          0.8240034648127816,
+          0.0395916382854993,
+          0.022139006393739932
+        ],
+        "forward_ms": 5.813008,
+        "jpeg_to_top3_ms": 10.706758,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "pork_chop\/3661948",
+      "teacher": {
+        "top3": [
+          77,
+          37,
+          93
+        ],
+        "dishes": [
+          "pork_chop",
+          "filet_mignon",
+          "steak"
+        ],
+        "probabilities": [
+          0.9729100856980114,
+          0.012229636533119724,
+          0.00398389432265251
+        ],
+        "forward_ms": 54.308985,
+        "jpeg_to_top3_ms": 60.574532,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          77,
+          37,
+          93
+        ],
+        "dishes": [
+          "pork_chop",
+          "filet_mignon",
+          "steak"
+        ],
+        "probabilities": [
+          0.9387718171811192,
+          0.02522255809635191,
+          0.007886756571538554
+        ],
+        "forward_ms": 5.835664,
+        "jpeg_to_top3_ms": 10.663125,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "poutine\/2312311",
+      "teacher": {
+        "top3": [
+          78,
+          40,
+          47
+        ],
+        "dishes": [
+          "poutine",
+          "french_fries",
+          "gnocchi"
+        ],
+        "probabilities": [
+          0.8850343135886419,
+          0.039869689727181815,
+          0.011369179957402515
+        ],
+        "forward_ms": 54.35082,
+        "jpeg_to_top3_ms": 59.181094,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          47,
+          82,
+          10
+        ],
+        "dishes": [
+          "gnocchi",
+          "ravioli",
+          "bruschetta"
+        ],
+        "probabilities": [
+          0.5682577299845866,
+          0.11305980748602446,
+          0.0429107494386451
+        ],
+        "forward_ms": 6.059493,
+        "jpeg_to_top3_ms": 10.763125,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "prime_rib\/3260842",
+      "teacher": {
+        "top3": [
+          79,
+          93,
+          37
+        ],
+        "dishes": [
+          "prime_rib",
+          "steak",
+          "filet_mignon"
+        ],
+        "probabilities": [
+          0.4942976092763201,
+          0.20596186381760953,
+          0.0839071252786918
+        ],
+        "forward_ms": 54.15,
+        "jpeg_to_top3_ms": 58.48957,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          79,
+          93,
+          77
+        ],
+        "dishes": [
+          "prime_rib",
+          "steak",
+          "pork_chop"
+        ],
+        "probabilities": [
+          0.40220050212861513,
+          0.21083739419937708,
+          0.18528864782228835
+        ],
+        "forward_ms": 5.663281,
+        "jpeg_to_top3_ms": 9.821172,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "pulled_pork_sandwich\/3760542",
+      "teacher": {
+        "top3": [
+          80,
+          70,
+          7
+        ],
+        "dishes": [
+          "pulled_pork_sandwich",
+          "pad_thai",
+          "bibimbap"
+        ],
+        "probabilities": [
+          0.2748383312852663,
+          0.2479315831688125,
+          0.03927125724678337
+        ],
+        "forward_ms": 54.00336,
+        "jpeg_to_top3_ms": 57.596094,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          70,
+          80,
+          91
+        ],
+        "dishes": [
+          "pad_thai",
+          "pulled_pork_sandwich",
+          "spaghetti_carbonara"
+        ],
+        "probabilities": [
+          0.7972769019091368,
+          0.06422133714093739,
+          0.016543989723068024
+        ],
+        "forward_ms": 5.353204,
+        "jpeg_to_top3_ms": 9.041875,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "ramen\/3242614",
+      "teacher": {
+        "top3": [
+          81,
+          54,
+          75
+        ],
+        "dishes": [
+          "ramen",
+          "hot_and_sour_soup",
+          "pho"
+        ],
+        "probabilities": [
+          0.9594198534754842,
+          0.003972441954950003,
+          0.0035793283132687136
+        ],
+        "forward_ms": 54.133594,
+        "jpeg_to_top3_ms": 58.296055,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          81,
+          56,
+          18
+        ],
+        "dishes": [
+          "ramen",
+          "huevos_rancheros",
+          "chicken_curry"
+        ],
+        "probabilities": [
+          0.8714712339302697,
+          0.036798359364423765,
+          0.019290065173151183
+        ],
+        "forward_ms": 5.608515,
+        "jpeg_to_top3_ms": 9.736328,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "ravioli\/3086649",
+      "teacher": {
+        "top3": [
+          82,
+          3,
+          18
+        ],
+        "dishes": [
+          "ravioli",
+          "beef_carpaccio",
+          "chicken_curry"
+        ],
+        "probabilities": [
+          0.9709330329899727,
+          0.002832050669032063,
+          0.002816590793505549
+        ],
+        "forward_ms": 54.250039,
+        "jpeg_to_top3_ms": 58.273516,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          82,
+          91,
+          89
+        ],
+        "dishes": [
+          "ravioli",
+          "spaghetti_carbonara",
+          "shrimp_and_grits"
+        ],
+        "probabilities": [
+          0.7670398315898711,
+          0.04193640330161968,
+          0.03931350509906847
+        ],
+        "forward_ms": 5.707344,
+        "jpeg_to_top3_ms": 9.822891,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "red_velvet_cake\/1802478",
+      "teacher": {
+        "top3": [
+          83,
+          21,
+          98
+        ],
+        "dishes": [
+          "red_velvet_cake",
+          "chocolate_cake",
+          "tiramisu"
+        ],
+        "probabilities": [
+          0.7770059482439402,
+          0.0557701306171514,
+          0.04387762902023403
+        ],
+        "forward_ms": 54.054336,
+        "jpeg_to_top3_ms": 58.753438,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          83,
+          98,
+          21
+        ],
+        "dishes": [
+          "red_velvet_cake",
+          "tiramisu",
+          "chocolate_cake"
+        ],
+        "probabilities": [
+          0.46890868778190603,
+          0.26220618510464594,
+          0.13745101887700975
+        ],
+        "forward_ms": 5.605118,
+        "jpeg_to_top3_ms": 10.511446,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "risotto\/2739060",
+      "teacher": {
+        "top3": [
+          84,
+          89,
+          62
+        ],
+        "dishes": [
+          "risotto",
+          "shrimp_and_grits",
+          "macaroni_and_cheese"
+        ],
+        "probabilities": [
+          0.9326179082613838,
+          0.005584151490439078,
+          0.005341044833148752
+        ],
+        "forward_ms": 54.059101,
+        "jpeg_to_top3_ms": 58.803321,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          84,
+          24,
+          47
+        ],
+        "dishes": [
+          "risotto",
+          "clam_chowder",
+          "gnocchi"
+        ],
+        "probabilities": [
+          0.8274389738882644,
+          0.04523861911788139,
+          0.014145511143331846
+        ],
+        "forward_ms": 5.83832,
+        "jpeg_to_top3_ms": 10.60625,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "samosa\/144404",
+      "teacher": {
+        "top3": [
+          85,
+          51,
+          32
+        ],
+        "dishes": [
+          "samosa",
+          "guacamole",
+          "dumplings"
+        ],
+        "probabilities": [
+          0.9923035276301211,
+          0.0010484839391792225,
+          4.509271108177895E-4
+        ],
+        "forward_ms": 53.813008,
+        "jpeg_to_top3_ms": 57.426953,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          85,
+          32,
+          52
+        ],
+        "dishes": [
+          "samosa",
+          "dumplings",
+          "gyoza"
+        ],
+        "probabilities": [
+          0.9966594553930146,
+          4.291499177795543E-4,
+          4.023088329325971E-4
+        ],
+        "forward_ms": 5.252617,
+        "jpeg_to_top3_ms": 9.091289,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "sashimi\/1225779",
+      "teacher": {
+        "top3": [
+          86,
+          95,
+          79
+        ],
+        "dishes": [
+          "sashimi",
+          "sushi",
+          "prime_rib"
+        ],
+        "probabilities": [
+          0.9089232565692178,
+          0.014657802678383748,
+          0.003603734886064453
+        ],
+        "forward_ms": 54.101211,
+        "jpeg_to_top3_ms": 59.303828,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          86,
+          95,
+          79
+        ],
+        "dishes": [
+          "sashimi",
+          "sushi",
+          "prime_rib"
+        ],
+        "probabilities": [
+          0.9170774279844864,
+          0.019029931675527037,
+          0.0022584178031824606
+        ],
+        "forward_ms": 5.821133,
+        "jpeg_to_top3_ms": 10.785781,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "scallops\/457077",
+      "teacher": {
+        "top3": [
+          87,
+          50,
+          26
+        ],
+        "dishes": [
+          "scallops",
+          "grilled_salmon",
+          "crab_cakes"
+        ],
+        "probabilities": [
+          0.9203345397209327,
+          0.01564255703281941,
+          0.006822762617884381
+        ],
+        "forward_ms": 54.124687,
+        "jpeg_to_top3_ms": 58.306641,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          87,
+          26,
+          24
+        ],
+        "dishes": [
+          "scallops",
+          "crab_cakes",
+          "clam_chowder"
+        ],
+        "probabilities": [
+          0.8093334047506371,
+          0.036454595201473844,
+          0.021744851709534822
+        ],
+        "forward_ms": 5.845937,
+        "jpeg_to_top3_ms": 9.941407,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "seaweed_salad\/3270222",
+      "teacher": {
+        "top3": [
+          88,
+          84,
+          29
+        ],
+        "dishes": [
+          "seaweed_salad",
+          "risotto",
+          "cup_cakes"
+        ],
+        "probabilities": [
+          0.9396142030567206,
+          0.0029287565308387577,
+          0.0015757349866043493
+        ],
+        "forward_ms": 54.018711,
+        "jpeg_to_top3_ms": 58.844453,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          88,
+          84,
+          5
+        ],
+        "dishes": [
+          "seaweed_salad",
+          "risotto",
+          "beet_salad"
+        ],
+        "probabilities": [
+          0.9576328777508959,
+          0.0019428923039032755,
+          0.001500551181287698
+        ],
+        "forward_ms": 5.846015,
+        "jpeg_to_top3_ms": 10.581171,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "shrimp_and_grits\/552618",
+      "teacher": {
+        "top3": [
+          89,
+          47,
+          87
+        ],
+        "dishes": [
+          "shrimp_and_grits",
+          "gnocchi",
+          "scallops"
+        ],
+        "probabilities": [
+          0.5351845554261828,
+          0.14078035248403828,
+          0.024522339696009438
+        ],
+        "forward_ms": 53.846641,
+        "jpeg_to_top3_ms": 58.568515,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          89,
+          47,
+          62
+        ],
+        "dishes": [
+          "shrimp_and_grits",
+          "gnocchi",
+          "macaroni_and_cheese"
+        ],
+        "probabilities": [
+          0.5234803427007392,
+          0.27441345991737975,
+          0.06626998186776557
+        ],
+        "forward_ms": 5.834102,
+        "jpeg_to_top3_ms": 10.72418,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "spaghetti_bolognese\/3248158",
+      "teacher": {
+        "top3": [
+          91,
+          90,
+          81
+        ],
+        "dishes": [
+          "spaghetti_carbonara",
+          "spaghetti_bolognese",
+          "ramen"
+        ],
+        "probabilities": [
+          0.5418605626546891,
+          0.2913503507661004,
+          0.005872544616623691
+        ],
+        "forward_ms": 53.876836,
+        "jpeg_to_top3_ms": 57.765937,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          90,
+          91,
+          93
+        ],
+        "dishes": [
+          "spaghetti_bolognese",
+          "spaghetti_carbonara",
+          "steak"
+        ],
+        "probabilities": [
+          0.9205216798738888,
+          0.038869551094752736,
+          0.00226689956888171
+        ],
+        "forward_ms": 5.599414,
+        "jpeg_to_top3_ms": 9.580508,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "spaghetti_carbonara\/1804630",
+      "teacher": {
+        "top3": [
+          91,
+          90,
+          62
+        ],
+        "dishes": [
+          "spaghetti_carbonara",
+          "spaghetti_bolognese",
+          "macaroni_and_cheese"
+        ],
+        "probabilities": [
+          0.983633242322291,
+          0.00451800929238955,
+          0.0010912368059166496
+        ],
+        "forward_ms": 53.979453,
+        "jpeg_to_top3_ms": 58.958867,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          91,
+          90,
+          67
+        ],
+        "dishes": [
+          "spaghetti_carbonara",
+          "spaghetti_bolognese",
+          "omelette"
+        ],
+        "probabilities": [
+          0.929687418564669,
+          0.011507265715081889,
+          0.006032222169168582
+        ],
+        "forward_ms": 5.93,
+        "jpeg_to_top3_ms": 10.637578,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "spring_rolls\/3619897",
+      "teacher": {
+        "top3": [
+          92,
+          20,
+          38
+        ],
+        "dishes": [
+          "spring_rolls",
+          "chicken_wings",
+          "fish_and_chips"
+        ],
+        "probabilities": [
+          0.9847776152550438,
+          0.002467159361653256,
+          0.001422341958273026
+        ],
+        "forward_ms": 53.82461,
+        "jpeg_to_top3_ms": 58.676797,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          92,
+          38,
+          85
+        ],
+        "dishes": [
+          "spring_rolls",
+          "fish_and_chips",
+          "samosa"
+        ],
+        "probabilities": [
+          0.9931581475704425,
+          7.647615614569705E-4,
+          7.169297220266708E-4
+        ],
+        "forward_ms": 5.325117,
+        "jpeg_to_top3_ms": 10.057227,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "steak\/504349",
+      "teacher": {
+        "top3": [
+          93,
+          79,
+          37
+        ],
+        "dishes": [
+          "steak",
+          "prime_rib",
+          "filet_mignon"
+        ],
+        "probabilities": [
+          0.7624148062132564,
+          0.10327439669338523,
+          0.03722265646399554
+        ],
+        "forward_ms": 53.984101,
+        "jpeg_to_top3_ms": 59.882305,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          93,
+          37,
+          77
+        ],
+        "dishes": [
+          "steak",
+          "filet_mignon",
+          "pork_chop"
+        ],
+        "probabilities": [
+          0.6867030026858839,
+          0.1887032689742935,
+          0.03754415318344336
+        ],
+        "forward_ms": 5.654843,
+        "jpeg_to_top3_ms": 11.38,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "strawberry_shortcake\/1196710",
+      "teacher": {
+        "top3": [
+          94,
+          99,
+          17
+        ],
+        "dishes": [
+          "strawberry_shortcake",
+          "tuna_tartare",
+          "cheesecake"
+        ],
+        "probabilities": [
+          0.8233476133982865,
+          0.023219108888101744,
+          0.016232760733755926
+        ],
+        "forward_ms": 54.315274,
+        "jpeg_to_top3_ms": 58.970664,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          94,
+          17,
+          27
+        ],
+        "dishes": [
+          "strawberry_shortcake",
+          "cheesecake",
+          "creme_brulee"
+        ],
+        "probabilities": [
+          0.7265523000328613,
+          0.045200077586202,
+          0.01952072386245353
+        ],
+        "forward_ms": 5.733594,
+        "jpeg_to_top3_ms": 10.467265,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "sushi\/1245193",
+      "teacher": {
+        "top3": [
+          95,
+          86,
+          76
+        ],
+        "dishes": [
+          "sushi",
+          "sashimi",
+          "pizza"
+        ],
+        "probabilities": [
+          0.9793281521806024,
+          0.005878841106226042,
+          0.0022523868341359234
+        ],
+        "forward_ms": 54.265196,
+        "jpeg_to_top3_ms": 57.587304,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          95,
+          86,
+          76
+        ],
+        "dishes": [
+          "sushi",
+          "sashimi",
+          "pizza"
+        ],
+        "probabilities": [
+          0.9557295242264704,
+          0.005813343893886212,
+          0.005449748961118809
+        ],
+        "forward_ms": 5.239532,
+        "jpeg_to_top3_ms": 8.637265,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "tacos\/622425",
+      "teacher": {
+        "top3": [
+          96,
+          11,
+          36
+        ],
+        "dishes": [
+          "tacos",
+          "caesar_salad",
+          "falafel"
+        ],
+        "probabilities": [
+          0.8477779217004361,
+          0.07458578322356307,
+          0.007542647857494967
+        ],
+        "forward_ms": 54.106093,
+        "jpeg_to_top3_ms": 58.211758,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          96,
+          11,
+          36
+        ],
+        "dishes": [
+          "tacos",
+          "caesar_salad",
+          "falafel"
+        ],
+        "probabilities": [
+          0.857031287904045,
+          0.08938501178166282,
+          0.003774332472922314
+        ],
+        "forward_ms": 8.017383,
+        "jpeg_to_top3_ms": 12.204024,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "takoyaki\/893088",
+      "teacher": {
+        "top3": [
+          97,
+          7,
+          74
+        ],
+        "dishes": [
+          "takoyaki",
+          "bibimbap",
+          "peking_duck"
+        ],
+        "probabilities": [
+          0.9474567180332019,
+          0.005604596522056139,
+          0.0027926139262108075
+        ],
+        "forward_ms": 54.331093,
+        "jpeg_to_top3_ms": 59.342969,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          97,
+          10,
+          6
+        ],
+        "dishes": [
+          "takoyaki",
+          "bruschetta",
+          "beignets"
+        ],
+        "probabilities": [
+          0.9340807245026728,
+          0.005326303445610931,
+          0.0038563680192071357
+        ],
+        "forward_ms": 5.958398,
+        "jpeg_to_top3_ms": 11.024453,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "tiramisu\/2026255",
+      "teacher": {
+        "top3": [
+          98,
+          8,
+          22
+        ],
+        "dishes": [
+          "tiramisu",
+          "bread_pudding",
+          "chocolate_mousse"
+        ],
+        "probabilities": [
+          0.8632374744347185,
+          0.022407475733788863,
+          0.007175688290410744
+        ],
+        "forward_ms": 54.087539,
+        "jpeg_to_top3_ms": 58.828359,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          98,
+          49,
+          14
+        ],
+        "dishes": [
+          "tiramisu",
+          "grilled_cheese_sandwich",
+          "carrot_cake"
+        ],
+        "probabilities": [
+          0.965450044302541,
+          0.007603591664934131,
+          0.006264268104450317
+        ],
+        "forward_ms": 5.850469,
+        "jpeg_to_top3_ms": 10.691758,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "tuna_tartare\/884242",
+      "teacher": {
+        "top3": [
+          99,
+          4,
+          8
+        ],
+        "dishes": [
+          "tuna_tartare",
+          "beef_tartare",
+          "bread_pudding"
+        ],
+        "probabilities": [
+          0.9308655052583169,
+          0.010490260107399934,
+          0.007754492952999762
+        ],
+        "forward_ms": 54.097617,
+        "jpeg_to_top3_ms": 58.887891,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          99,
+          4,
+          15
+        ],
+        "dishes": [
+          "tuna_tartare",
+          "beef_tartare",
+          "ceviche"
+        ],
+        "probabilities": [
+          0.9877984712587718,
+          0.003823076130276773,
+          0.0016510857620863244
+        ],
+        "forward_ms": 5.844844,
+        "jpeg_to_top3_ms": 10.743477,
+        "ordered_match": true
+      }
+    },
+    {
+      "id": "waffles\/1648664",
+      "teacher": {
+        "top3": [
+          100,
+          5,
+          73
+        ],
+        "dishes": [
+          "waffles",
+          "beet_salad",
+          "panna_cotta"
+        ],
+        "probabilities": [
+          0.9590066754833219,
+          0.005443916141349775,
+          0.004171734905581613
+        ],
+        "forward_ms": 54.514023,
+        "jpeg_to_top3_ms": 60.002969,
+        "ordered_match": true
+      },
+      "resnet18_int8": {
+        "top3": [
+          100,
+          82,
+          47
+        ],
+        "dishes": [
+          "waffles",
+          "ravioli",
+          "gnocchi"
+        ],
+        "probabilities": [
+          0.12527296583569997,
+          0.11009264968554869,
+          0.08502769567044775
+        ],
+        "forward_ms": 5.862148,
+        "jpeg_to_top3_ms": 10.081368,
+        "ordered_match": true
+      }
+    }
+  ]
+}

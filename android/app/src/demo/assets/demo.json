@@ -1,0 +1,1763 @@
+{
+  "photos": [
+    {
+      "id": "apple_pie/343461",
+      "asset": "photos/000.jpg",
+      "sha256": "14db6e36451c6ab48178350215abf6201da7a0659d4f0b4c206a62ac06fe1b03",
+      "teacher": [
+        0,
+        49,
+        2
+      ],
+      "resnet18_int8": [
+        0,
+        49,
+        2
+      ],
+      "class_name": "apple_pie",
+      "label": 0
+    },
+    {
+      "id": "baby_back_ribs/519489",
+      "asset": "photos/001.jpg",
+      "sha256": "179531ddb312403eece8db64a43365b558c6be3e5385192588f43e1a2387fffd",
+      "teacher": [
+        1,
+        80,
+        7
+      ],
+      "resnet18_int8": [
+        1,
+        66,
+        96
+      ],
+      "class_name": "baby_back_ribs",
+      "label": 1
+    },
+    {
+      "id": "baklava/2379083",
+      "asset": "photos/002.jpg",
+      "sha256": "23655210853c863e4bb7b392a854dd806523f45562d0e8b8018ef1ed2c4015df",
+      "teacher": [
+        2,
+        85,
+        31
+      ],
+      "resnet18_int8": [
+        2,
+        85,
+        0
+      ],
+      "class_name": "baklava",
+      "label": 2
+    },
+    {
+      "id": "beef_carpaccio/3889985",
+      "asset": "photos/003.jpg",
+      "sha256": "00b2b08ad2d15c5156c40b09f421490e9d473614a0cf287b0569bb335e16dcc7",
+      "teacher": [
+        3,
+        10,
+        4
+      ],
+      "resnet18_int8": [
+        3,
+        4,
+        99
+      ],
+      "class_name": "beef_carpaccio",
+      "label": 3
+    },
+    {
+      "id": "beef_tartare/3095479",
+      "asset": "photos/004.jpg",
+      "sha256": "017500acecc0df6860154d80d1346bb27a818fbc36a498f204a53b6ceabefe5d",
+      "teacher": [
+        4,
+        3,
+        84
+      ],
+      "resnet18_int8": [
+        4,
+        5,
+        50
+      ],
+      "class_name": "beef_tartare",
+      "label": 4
+    },
+    {
+      "id": "beet_salad/177929",
+      "asset": "photos/005.jpg",
+      "sha256": "270e81b129321c6d660e8f08ebfa3a88e47e069f95b93ccce0afcbe3d626d03c",
+      "teacher": [
+        5,
+        88,
+        11
+      ],
+      "resnet18_int8": [
+        5,
+        39,
+        13
+      ],
+      "class_name": "beet_salad",
+      "label": 5
+    },
+    {
+      "id": "beignets/1222571",
+      "asset": "photos/006.jpg",
+      "sha256": "71dc601eca3cbfd496242db63e01bf97e820a558eb3327815474e10611e7ce2c",
+      "teacher": [
+        6,
+        12,
+        21
+      ],
+      "resnet18_int8": [
+        6,
+        9,
+        36
+      ],
+      "class_name": "beignets",
+      "label": 6
+    },
+    {
+      "id": "bibimbap/83215",
+      "asset": "photos/007.jpg",
+      "sha256": "0ba63035b57d1366a53347b16ef87d5c85c78833d01723d47ff44fa004ddf129",
+      "teacher": [
+        7,
+        81,
+        97
+      ],
+      "resnet18_int8": [
+        7,
+        81,
+        88
+      ],
+      "class_name": "bibimbap",
+      "label": 7
+    },
+    {
+      "id": "bread_pudding/423174",
+      "asset": "photos/008.jpg",
+      "sha256": "327d6be2a44812b8b576af8ebd94c8ebc53fe33488b2c228cee9a90226b6175b",
+      "teacher": [
+        8,
+        0,
+        20
+      ],
+      "resnet18_int8": [
+        8,
+        0,
+        74
+      ],
+      "class_name": "bread_pudding",
+      "label": 8
+    },
+    {
+      "id": "breakfast_burrito/140461",
+      "asset": "photos/009.jpg",
+      "sha256": "48c70747970ceed8a97e2e553d2166935c57137dada78d4a24f1a12d5a079721",
+      "teacher": [
+        17,
+        10,
+        9
+      ],
+      "resnet18_int8": [
+        10,
+        17,
+        9
+      ],
+      "class_name": "breakfast_burrito",
+      "label": 9
+    },
+    {
+      "id": "bruschetta/642089",
+      "asset": "photos/010.jpg",
+      "sha256": "0c243dfe5f9004266634d4b99e5019ffa491806c12d35989a1a3db3c4b19c1b5",
+      "teacher": [
+        10,
+        42,
+        97
+      ],
+      "resnet18_int8": [
+        10,
+        42,
+        31
+      ],
+      "class_name": "bruschetta",
+      "label": 10
+    },
+    {
+      "id": "caesar_salad/2070814",
+      "asset": "photos/011.jpg",
+      "sha256": "4e8b02445dfdca52fd84c9e49827a1ed408c2a1f62ef75001ba3e73ec1bcc2fe",
+      "teacher": [
+        11,
+        5,
+        3
+      ],
+      "resnet18_int8": [
+        11,
+        5,
+        96
+      ],
+      "class_name": "caesar_salad",
+      "label": 11
+    },
+    {
+      "id": "cannoli/2181827",
+      "asset": "photos/012.jpg",
+      "sha256": "0bc1c1c0c4de3ed8c9714385eaee45d89008be30ef08c68c8e84adb689a5c380",
+      "teacher": [
+        12,
+        50,
+        92
+      ],
+      "resnet18_int8": [
+        12,
+        2,
+        39
+      ],
+      "class_name": "cannoli",
+      "label": 12
+    },
+    {
+      "id": "caprese_salad/2118947",
+      "asset": "photos/013.jpg",
+      "sha256": "09158773b4bae9eaeea418e7e5bcca991d919931436b2aa3c5f047b4fa9ccbe8",
+      "teacher": [
+        46,
+        10,
+        13
+      ],
+      "resnet18_int8": [
+        13,
+        48,
+        16
+      ],
+      "class_name": "caprese_salad",
+      "label": 13
+    },
+    {
+      "id": "carrot_cake/2894362",
+      "asset": "photos/014.jpg",
+      "sha256": "0d2b8a3108efd7298b8fe92ebca06a572363e74241ce0800dd5e0409eb9d370a",
+      "teacher": [
+        14,
+        98,
+        8
+      ],
+      "resnet18_int8": [
+        14,
+        98,
+        83
+      ],
+      "class_name": "carrot_cake",
+      "label": 14
+    },
+    {
+      "id": "ceviche/826746",
+      "asset": "photos/015.jpg",
+      "sha256": "18b5b832ed118cfdf0aaeb65ad48cf907a449530fcf53b09676749f8526e411f",
+      "teacher": [
+        15,
+        89,
+        92
+      ],
+      "resnet18_int8": [
+        15,
+        87,
+        89
+      ],
+      "class_name": "ceviche",
+      "label": 15
+    },
+    {
+      "id": "cheese_plate/1769785",
+      "asset": "photos/016.jpg",
+      "sha256": "2decf0492fc198619a7b959d4559110e0dd220ac5e2d137bac63639ae6298a67",
+      "teacher": [
+        16,
+        67,
+        57
+      ],
+      "resnet18_int8": [
+        16,
+        34,
+        67
+      ],
+      "class_name": "cheese_plate",
+      "label": 16
+    },
+    {
+      "id": "cheesecake/1725587",
+      "asset": "photos/017.jpg",
+      "sha256": "2369fbedde35f41eda6388e5a6b3cf0f0759e15de86676a958b4ade1b12b65d4",
+      "teacher": [
+        94,
+        17,
+        13
+      ],
+      "resnet18_int8": [
+        94,
+        17,
+        98
+      ],
+      "class_name": "cheesecake",
+      "label": 17
+    },
+    {
+      "id": "chicken_curry/418069",
+      "asset": "photos/018.jpg",
+      "sha256": "0f4e5dec2373102369b1996de61fea371f62e22eaa6d9f716fa0caf3126d5207",
+      "teacher": [
+        18,
+        77,
+        93
+      ],
+      "resnet18_int8": [
+        18,
+        89,
+        93
+      ],
+      "class_name": "chicken_curry",
+      "label": 18
+    },
+    {
+      "id": "chicken_quesadilla/779730",
+      "asset": "photos/019.jpg",
+      "sha256": "19686149c89ae8b4efd27f07e07566b7bb5989eefe1f3813ebf51a6e4c442ffa",
+      "teacher": [
+        19,
+        25,
+        50
+      ],
+      "resnet18_int8": [
+        25,
+        19,
+        69
+      ],
+      "class_name": "chicken_quesadilla",
+      "label": 19
+    },
+    {
+      "id": "chicken_wings/3250522",
+      "asset": "photos/020.jpg",
+      "sha256": "1ec085bb5daddf65251b289fac31346622dbb4678ceed2b1cb53f2fe652310d2",
+      "teacher": [
+        20,
+        71,
+        1
+      ],
+      "resnet18_int8": [
+        20,
+        1,
+        40
+      ],
+      "class_name": "chicken_wings",
+      "label": 20
+    },
+    {
+      "id": "chocolate_cake/3120351",
+      "asset": "photos/021.jpg",
+      "sha256": "708fba8349203fd8720fb3b3dbe53993abb5b592720017f2130fa252020286d6",
+      "teacher": [
+        12,
+        21,
+        23
+      ],
+      "resnet18_int8": [
+        21,
+        42,
+        72
+      ],
+      "class_name": "chocolate_cake",
+      "label": 21
+    },
+    {
+      "id": "chocolate_mousse/2868214",
+      "asset": "photos/022.jpg",
+      "sha256": "04cda73e86dcf4d9697e4b57e6c77cdd3d9013cbb3ce89c492ffea20bb5e0718",
+      "teacher": [
+        22,
+        21,
+        39
+      ],
+      "resnet18_int8": [
+        21,
+        22,
+        39
+      ],
+      "class_name": "chocolate_mousse",
+      "label": 22
+    },
+    {
+      "id": "churros/3479518",
+      "asset": "photos/023.jpg",
+      "sha256": "0c01ff934aa4e8ea005aed89f965c22fc584528574fb70f85849ac65b9141654",
+      "teacher": [
+        23,
+        93,
+        42
+      ],
+      "resnet18_int8": [
+        23,
+        1,
+        42
+      ],
+      "class_name": "churros",
+      "label": 23
+    },
+    {
+      "id": "clam_chowder/3868218",
+      "asset": "photos/024.jpg",
+      "sha256": "017c4471c7740474468680fc05ed5734b5c30b559866b239d3a84220cd9ccbf0",
+      "teacher": [
+        24,
+        60,
+        41
+      ],
+      "resnet18_int8": [
+        24,
+        60,
+        41
+      ],
+      "class_name": "clam_chowder",
+      "label": 24
+    },
+    {
+      "id": "club_sandwich/2369002",
+      "asset": "photos/025.jpg",
+      "sha256": "7dc2c81f62cd02cef3bc69d05b90c6666a9730cc8c8b3b4059e5fc63f2bd71fc",
+      "teacher": [
+        25,
+        63,
+        53
+      ],
+      "resnet18_int8": [
+        25,
+        53,
+        36
+      ],
+      "class_name": "club_sandwich",
+      "label": 25
+    },
+    {
+      "id": "crab_cakes/2316460",
+      "asset": "photos/026.jpg",
+      "sha256": "5f617dfe38b2f8be5c79680ae5fe201c24a0bddccc26ad164923b8a391611533",
+      "teacher": [
+        26,
+        87,
+        50
+      ],
+      "resnet18_int8": [
+        26,
+        37,
+        50
+      ],
+      "class_name": "crab_cakes",
+      "label": 26
+    },
+    {
+      "id": "creme_brulee/856848",
+      "asset": "photos/027.jpg",
+      "sha256": "30aff4b388ef61dc5b93ba4a0648c495544c0a9205471463695cb4a44b00e6e6",
+      "teacher": [
+        27,
+        41,
+        35
+      ],
+      "resnet18_int8": [
+        41,
+        35,
+        27
+      ],
+      "class_name": "creme_brulee",
+      "label": 27
+    },
+    {
+      "id": "croque_madame/940149",
+      "asset": "photos/028.jpg",
+      "sha256": "0ec077144b259aa4ea0d647004e02f405599e0bd813df77b6161580f5ea5d5b4",
+      "teacher": [
+        28,
+        7,
+        34
+      ],
+      "resnet18_int8": [
+        28,
+        56,
+        34
+      ],
+      "class_name": "croque_madame",
+      "label": 28
+    },
+    {
+      "id": "cup_cakes/198629",
+      "asset": "photos/029.jpg",
+      "sha256": "4dde164045caab54818413b91c52043eeb5635f396270d9f0603d4c424d018ec",
+      "teacher": [
+        29,
+        83,
+        21
+      ],
+      "resnet18_int8": [
+        29,
+        83,
+        21
+      ],
+      "class_name": "cup_cakes",
+      "label": 29
+    },
+    {
+      "id": "deviled_eggs/1642423",
+      "asset": "photos/030.jpg",
+      "sha256": "273042b75da54358e27220693955ef5ad9566d1ed51e3bad424f4bbbb4000da7",
+      "teacher": [
+        30,
+        32,
+        87
+      ],
+      "resnet18_int8": [
+        30,
+        87,
+        16
+      ],
+      "class_name": "deviled_eggs",
+      "label": 30
+    },
+    {
+      "id": "donuts/361877",
+      "asset": "photos/031.jpg",
+      "sha256": "0d838ea98e1aa3876dab36aea15c7698f9390ca18c068914ae01b9220f69840e",
+      "teacher": [
+        31,
+        29,
+        63
+      ],
+      "resnet18_int8": [
+        31,
+        29,
+        37
+      ],
+      "class_name": "donuts",
+      "label": 31
+    },
+    {
+      "id": "dumplings/2630977",
+      "asset": "photos/032.jpg",
+      "sha256": "3231741e5715e501fb1ab631b781849c23a29415a3acd4aed498f3fede4e9b70",
+      "teacher": [
+        32,
+        94,
+        75
+      ],
+      "resnet18_int8": [
+        32,
+        76,
+        86
+      ],
+      "class_name": "dumplings",
+      "label": 32
+    },
+    {
+      "id": "edamame/3669870",
+      "asset": "photos/033.jpg",
+      "sha256": "01d734c307e4ee54c744d28c3babc894ee275d3aaf86a7b2cdfc55407ce75a65",
+      "teacher": [
+        33,
+        85,
+        99
+      ],
+      "resnet18_int8": [
+        33,
+        88,
+        99
+      ],
+      "class_name": "edamame",
+      "label": 33
+    },
+    {
+      "id": "eggs_benedict/1653071",
+      "asset": "photos/034.jpg",
+      "sha256": "2a4b10906f51d5dc220cb294ea680b8500087a6cb096ec447dd82423bb7edcb4",
+      "teacher": [
+        34,
+        10,
+        28
+      ],
+      "resnet18_int8": [
+        34,
+        13,
+        26
+      ],
+      "class_name": "eggs_benedict",
+      "label": 34
+    },
+    {
+      "id": "escargots/3803422",
+      "asset": "photos/035.jpg",
+      "sha256": "4908d996f4d94640c1f67d06be8edc8ba0a76ab49b1dbffc9d7b8bb125998b22",
+      "teacher": [
+        35,
+        87,
+        32
+      ],
+      "resnet18_int8": [
+        35,
+        97,
+        32
+      ],
+      "class_name": "escargots",
+      "label": 35
+    },
+    {
+      "id": "falafel/3376916",
+      "asset": "photos/036.jpg",
+      "sha256": "a64c33b5e3ecfc702ef66d72301ba5a587b17d53cd62c2298dac53e24463e392",
+      "teacher": [
+        36,
+        26,
+        31
+      ],
+      "resnet18_int8": [
+        36,
+        26,
+        4
+      ],
+      "class_name": "falafel",
+      "label": 36
+    },
+    {
+      "id": "filet_mignon/138362",
+      "asset": "photos/037.jpg",
+      "sha256": "362e3102cb4afd478120585b288b01d9993848ef4cb9e4b894c618029896c1da",
+      "teacher": [
+        37,
+        93,
+        26
+      ],
+      "resnet18_int8": [
+        37,
+        26,
+        99
+      ],
+      "class_name": "filet_mignon",
+      "label": 37
+    },
+    {
+      "id": "fish_and_chips/2497717",
+      "asset": "photos/038.jpg",
+      "sha256": "034905ab30865591207199e36fa655868627f2cfbfe4baa5201f6133ef2b4062",
+      "teacher": [
+        38,
+        20,
+        97
+      ],
+      "resnet18_int8": [
+        38,
+        97,
+        20
+      ],
+      "class_name": "fish_and_chips",
+      "label": 38
+    },
+    {
+      "id": "foie_gras/1979453",
+      "asset": "photos/039.jpg",
+      "sha256": "2eb4ec2b346a7b040d7f7127b27eb3983396309b9ac4749a9a52a64eea205859",
+      "teacher": [
+        39,
+        87,
+        93
+      ],
+      "resnet18_int8": [
+        37,
+        81,
+        79
+      ],
+      "class_name": "foie_gras",
+      "label": 39
+    },
+    {
+      "id": "french_fries/3543947",
+      "asset": "photos/040.jpg",
+      "sha256": "250b4b9e728e9b146a148dd37a55f8ef8aaeadacc797948e0830bb0917445f72",
+      "teacher": [
+        40,
+        78,
+        45
+      ],
+      "resnet18_int8": [
+        40,
+        23,
+        20
+      ],
+      "class_name": "french_fries",
+      "label": 40
+    },
+    {
+      "id": "french_onion_soup/801168",
+      "asset": "photos/041.jpg",
+      "sha256": "1dd76da330f94879392a787a9402f43f815c6fbdfe90bb5905890025e66f0a63",
+      "teacher": [
+        41,
+        59,
+        90
+      ],
+      "resnet18_int8": [
+        41,
+        59,
+        27
+      ],
+      "class_name": "french_onion_soup",
+      "label": 41
+    },
+    {
+      "id": "french_toast/1849074",
+      "asset": "photos/042.jpg",
+      "sha256": "12053d25f68b5dc465385d08c91e8ea3fb194fc1a118ac068def55fc286fd520",
+      "teacher": [
+        42,
+        50,
+        12
+      ],
+      "resnet18_int8": [
+        42,
+        31,
+        16
+      ],
+      "class_name": "french_toast",
+      "label": 42
+    },
+    {
+      "id": "fried_calamari/1021613",
+      "asset": "photos/043.jpg",
+      "sha256": "aacbeba1920c53ad4b8e7f06117fb1294fadaf66b5d790e801929740c2bf5da1",
+      "teacher": [
+        43,
+        68,
+        73
+      ],
+      "resnet18_int8": [
+        43,
+        68,
+        73
+      ],
+      "class_name": "fried_calamari",
+      "label": 43
+    },
+    {
+      "id": "fried_rice/3331345",
+      "asset": "photos/044.jpg",
+      "sha256": "0deafd59f1b9e7deb4334af6059e6874a5fa093dae270e5c0648e3a18a14ba7d",
+      "teacher": [
+        44,
+        71,
+        46
+      ],
+      "resnet18_int8": [
+        44,
+        71,
+        14
+      ],
+      "class_name": "fried_rice",
+      "label": 44
+    },
+    {
+      "id": "frozen_yogurt/2750098",
+      "asset": "photos/045.jpg",
+      "sha256": "12bc575e145f55a64ebf8393e24741b3f0627c8729b05cc90ffb4b4d30e294e8",
+      "teacher": [
+        45,
+        58,
+        78
+      ],
+      "resnet18_int8": [
+        45,
+        5,
+        78
+      ],
+      "class_name": "frozen_yogurt",
+      "label": 45
+    },
+    {
+      "id": "garlic_bread/1799852",
+      "asset": "photos/046.jpg",
+      "sha256": "9080560d0cecea2aa905be253f9c719c6aecfb045a5d2b9009f3efe7fc5d36f8",
+      "teacher": [
+        46,
+        49,
+        42
+      ],
+      "resnet18_int8": [
+        46,
+        68,
+        10
+      ],
+      "class_name": "garlic_bread",
+      "label": 46
+    },
+    {
+      "id": "gnocchi/3821730",
+      "asset": "photos/047.jpg",
+      "sha256": "29587b70e7660da0dbc82fed763e5a37b9dbc852b56fe33b856d6ac0621f7e00",
+      "teacher": [
+        47,
+        82,
+        35
+      ],
+      "resnet18_int8": [
+        82,
+        47,
+        89
+      ],
+      "class_name": "gnocchi",
+      "label": 47
+    },
+    {
+      "id": "greek_salad/193155",
+      "asset": "photos/048.jpg",
+      "sha256": "481bb1fda9406248ab9fe923ed907e9d52944235a0ace02f8d0f5b6c5d0098e2",
+      "teacher": [
+        48,
+        11,
+        13
+      ],
+      "resnet18_int8": [
+        48,
+        36,
+        11
+      ],
+      "class_name": "greek_salad",
+      "label": 48
+    },
+    {
+      "id": "grilled_cheese_sandwich/226046",
+      "asset": "photos/049.jpg",
+      "sha256": "11d6cc468878697e9b4711191c394717a7ca66f00a985fed47419147643a3c3b",
+      "teacher": [
+        49,
+        28,
+        67
+      ],
+      "resnet18_int8": [
+        49,
+        98,
+        25
+      ],
+      "class_name": "grilled_cheese_sandwich",
+      "label": 49
+    },
+    {
+      "id": "grilled_salmon/2540331",
+      "asset": "photos/050.jpg",
+      "sha256": "2840e0aaa0c49c083f1bcd969b8fc73b0f9e717c37e41ed84dffa42a81fbfadd",
+      "teacher": [
+        50,
+        46,
+        55
+      ],
+      "resnet18_int8": [
+        50,
+        46,
+        12
+      ],
+      "class_name": "grilled_salmon",
+      "label": 50
+    },
+    {
+      "id": "guacamole/1407255",
+      "asset": "photos/051.jpg",
+      "sha256": "3d3a75ce5bd4eb4b725634c5b0a51e836ea5ea5432893ded028441db846b7f25",
+      "teacher": [
+        51,
+        91,
+        11
+      ],
+      "resnet18_int8": [
+        51,
+        11,
+        18
+      ],
+      "class_name": "guacamole",
+      "label": 51
+    },
+    {
+      "id": "gyoza/3368789",
+      "asset": "photos/052.jpg",
+      "sha256": "0534ef796cb841b498b5d9c766115955aafaec985abd544748ecfb0cd295d071",
+      "teacher": [
+        52,
+        32,
+        97
+      ],
+      "resnet18_int8": [
+        52,
+        32,
+        41
+      ],
+      "class_name": "gyoza",
+      "label": 52
+    },
+    {
+      "id": "hamburger/2906568",
+      "asset": "photos/053.jpg",
+      "sha256": "000fd17ddd979a80ef71d96f69cc3b4cfdc8027dd3406e30d438a0a09051c75d",
+      "teacher": [
+        53,
+        80,
+        55
+      ],
+      "resnet18_int8": [
+        53,
+        99,
+        100
+      ],
+      "class_name": "hamburger",
+      "label": 53
+    },
+    {
+      "id": "hot_and_sour_soup/1134579",
+      "asset": "photos/054.jpg",
+      "sha256": "09d2548f3e1e766ef939e5d67909efc6a65b52dbccf8329f0ed9610573afb940",
+      "teacher": [
+        54,
+        75,
+        41
+      ],
+      "resnet18_int8": [
+        54,
+        75,
+        41
+      ],
+      "class_name": "hot_and_sour_soup",
+      "label": 54
+    },
+    {
+      "id": "hot_dog/67755",
+      "asset": "photos/055.jpg",
+      "sha256": "3c5b06962cd85c0918b03e3cd3b749ef746794da061db1e972a9d8d2895bfefb",
+      "teacher": [
+        55,
+        61,
+        38
+      ],
+      "resnet18_int8": [
+        55,
+        53,
+        61
+      ],
+      "class_name": "hot_dog",
+      "label": 55
+    },
+    {
+      "id": "huevos_rancheros/728966",
+      "asset": "photos/056.jpg",
+      "sha256": "0df993bcf7ec2175acd431f66ebf2b4a755655c39139807d2c18a5ded978b4e3",
+      "teacher": [
+        56,
+        90,
+        59
+      ],
+      "resnet18_int8": [
+        56,
+        59,
+        7
+      ],
+      "class_name": "huevos_rancheros",
+      "label": 56
+    },
+    {
+      "id": "hummus/868622",
+      "asset": "photos/057.jpg",
+      "sha256": "1469649150816ae822024ac33b3f754da25bcf4d090f95b4049468c20c61d0ac",
+      "teacher": [
+        86,
+        57,
+        75
+      ],
+      "resnet18_int8": [
+        86,
+        57,
+        75
+      ],
+      "class_name": "hummus",
+      "label": 57
+    },
+    {
+      "id": "ice_cream/2005858",
+      "asset": "photos/058.jpg",
+      "sha256": "51c04de8bf2ced71078ffc44544e0c73f31fc4a495213318ddc90fe8be4f5953",
+      "teacher": [
+        58,
+        29,
+        22
+      ],
+      "resnet18_int8": [
+        58,
+        22,
+        21
+      ],
+      "class_name": "ice_cream",
+      "label": 58
+    },
+    {
+      "id": "lasagna/3437022",
+      "asset": "photos/059.jpg",
+      "sha256": "26a9c67f3345f493701388de1b9827173e65e356da399333d1a647bdfebe46dc",
+      "teacher": [
+        59,
+        56,
+        28
+      ],
+      "resnet18_int8": [
+        59,
+        77,
+        93
+      ],
+      "class_name": "lasagna",
+      "label": 59
+    },
+    {
+      "id": "lobster_bisque/2179217",
+      "asset": "photos/060.jpg",
+      "sha256": "0787e0c79091d215ae745cfd430ff05640f5d801368c053c94c841ee4bca9ea2",
+      "teacher": [
+        60,
+        18,
+        64
+      ],
+      "resnet18_int8": [
+        60,
+        18,
+        41
+      ],
+      "class_name": "lobster_bisque",
+      "label": 60
+    },
+    {
+      "id": "lobster_roll_sandwich/1863757",
+      "asset": "photos/061.jpg",
+      "sha256": "5367fadc168cc7525f99cade79dddbfd36339b9dbd57d50bc0858ede02fb40ee",
+      "teacher": [
+        61,
+        38,
+        25
+      ],
+      "resnet18_int8": [
+        61,
+        80,
+        10
+      ],
+      "class_name": "lobster_roll_sandwich",
+      "label": 61
+    },
+    {
+      "id": "macaroni_and_cheese/1439523",
+      "asset": "photos/062.jpg",
+      "sha256": "24d3e05ba557354c6ccb3e96998686e68a1a561cf35d3f2d375c9450253d2fad",
+      "teacher": [
+        62,
+        91,
+        78
+      ],
+      "resnet18_int8": [
+        62,
+        91,
+        40
+      ],
+      "class_name": "macaroni_and_cheese",
+      "label": 62
+    },
+    {
+      "id": "macarons/3166758",
+      "asset": "photos/063.jpg",
+      "sha256": "34ad2c6d091f96f79112b0121add0a3b11786cb88cc95b6dc922e46b8c9adb99",
+      "teacher": [
+        63,
+        55,
+        83
+      ],
+      "resnet18_int8": [
+        63,
+        94,
+        98
+      ],
+      "class_name": "macarons",
+      "label": 63
+    },
+    {
+      "id": "miso_soup/3218344",
+      "asset": "photos/064.jpg",
+      "sha256": "6255777a293dfdbb0d4662f910d0fcf7ed1872d94ef3fe92680b680a4d47bd37",
+      "teacher": [
+        64,
+        54,
+        15
+      ],
+      "resnet18_int8": [
+        54,
+        64,
+        15
+      ],
+      "class_name": "miso_soup",
+      "label": 64
+    },
+    {
+      "id": "mussels/1032631",
+      "asset": "photos/065.jpg",
+      "sha256": "02cf5dc8916412ae926e202fee3b17963d8bb80056170734927c3a36a8ca25d7",
+      "teacher": [
+        65,
+        71,
+        24
+      ],
+      "resnet18_int8": [
+        65,
+        71,
+        17
+      ],
+      "class_name": "mussels",
+      "label": 65
+    },
+    {
+      "id": "nachos/121508",
+      "asset": "photos/066.jpg",
+      "sha256": "0b14e5a674933b342f44b1a35f1619704db02b30c0889417d1241a8e5bae7e26",
+      "teacher": [
+        66,
+        51,
+        19
+      ],
+      "resnet18_int8": [
+        66,
+        96,
+        56
+      ],
+      "class_name": "nachos",
+      "label": 66
+    },
+    {
+      "id": "omelette/3156980",
+      "asset": "photos/067.jpg",
+      "sha256": "0ad72b862a781833863a66f195c115b04110df64a261bd2ef9a5d3b5cbc96517",
+      "teacher": [
+        72,
+        49,
+        27
+      ],
+      "resnet18_int8": [
+        0,
+        72,
+        85
+      ],
+      "class_name": "omelette",
+      "label": 67
+    },
+    {
+      "id": "onion_rings/71645",
+      "asset": "photos/068.jpg",
+      "sha256": "081f72af11d3dc89a557ac05c890e918cd1026a92446209e4d67d22467fd849b",
+      "teacher": [
+        68,
+        43,
+        20
+      ],
+      "resnet18_int8": [
+        68,
+        43,
+        23
+      ],
+      "class_name": "onion_rings",
+      "label": 68
+    },
+    {
+      "id": "oysters/168218",
+      "asset": "photos/069.jpg",
+      "sha256": "09282341b27029b2717d5e511497bccd92900983ea71c12bdac892d35f26fe88",
+      "teacher": [
+        37,
+        93,
+        69
+      ],
+      "resnet18_int8": [
+        37,
+        36,
+        93
+      ],
+      "class_name": "oysters",
+      "label": 69
+    },
+    {
+      "id": "pad_thai/3828756",
+      "asset": "photos/070.jpg",
+      "sha256": "2cf6233d928d9389f363ad80c412ecf7a266897fb96ca392e8cd61a9fb1a8607",
+      "teacher": [
+        70,
+        18,
+        50
+      ],
+      "resnet18_int8": [
+        70,
+        44,
+        50
+      ],
+      "class_name": "pad_thai",
+      "label": 70
+    },
+    {
+      "id": "paella/797855",
+      "asset": "photos/071.jpg",
+      "sha256": "002d7fe0a801f7202b9df11320b0f81241cefa6160e5f4bd51f407e690053acb",
+      "teacher": [
+        71,
+        7,
+        84
+      ],
+      "resnet18_int8": [
+        71,
+        65,
+        7
+      ],
+      "class_name": "paella",
+      "label": 71
+    },
+    {
+      "id": "pancakes/470161",
+      "asset": "photos/072.jpg",
+      "sha256": "6bc99408ebcf16f6368deb5a4d4db979d15330291c5350f9c673e5f8e23552be",
+      "teacher": [
+        72,
+        42,
+        56
+      ],
+      "resnet18_int8": [
+        72,
+        42,
+        56
+      ],
+      "class_name": "pancakes",
+      "label": 72
+    },
+    {
+      "id": "panna_cotta/3746420",
+      "asset": "photos/073.jpg",
+      "sha256": "52f0e0a7f49930b29e271d07044e29eaac0975d132970552bc52c5421c5cb122",
+      "teacher": [
+        73,
+        99,
+        57
+      ],
+      "resnet18_int8": [
+        73,
+        17,
+        13
+      ],
+      "class_name": "panna_cotta",
+      "label": 73
+    },
+    {
+      "id": "peking_duck/3020706",
+      "asset": "photos/074.jpg",
+      "sha256": "3c9ba9475eb4a8663a306ee7cfb153dcf3e812e3766443ad6ca0f941ebb9b7ac",
+      "teacher": [
+        7,
+        80,
+        70
+      ],
+      "resnet18_int8": [
+        7,
+        70,
+        80
+      ],
+      "class_name": "peking_duck",
+      "label": 74
+    },
+    {
+      "id": "pho/1217919",
+      "asset": "photos/075.jpg",
+      "sha256": "105dcb8333fdfdc54f358e1617a994b6c4e0d231647406a0b701bdcbef950789",
+      "teacher": [
+        75,
+        70,
+        54
+      ],
+      "resnet18_int8": [
+        75,
+        54,
+        70
+      ],
+      "class_name": "pho",
+      "label": 75
+    },
+    {
+      "id": "pizza/2406842",
+      "asset": "photos/076.jpg",
+      "sha256": "01bd8716c78ecb753b08332d17928f785b668f75d2223280445ed9dd878c48c3",
+      "teacher": [
+        76,
+        67,
+        56
+      ],
+      "resnet18_int8": [
+        76,
+        67,
+        66
+      ],
+      "class_name": "pizza",
+      "label": 76
+    },
+    {
+      "id": "pork_chop/3661948",
+      "asset": "photos/077.jpg",
+      "sha256": "8a8c70fde9191ff8f58c5956a198be185ff2f2add9932ee9f06925f7e511917f",
+      "teacher": [
+        77,
+        37,
+        93
+      ],
+      "resnet18_int8": [
+        77,
+        37,
+        93
+      ],
+      "class_name": "pork_chop",
+      "label": 77
+    },
+    {
+      "id": "poutine/2312311",
+      "asset": "photos/078.jpg",
+      "sha256": "28ace57222cfcec8d908645c01d107bc7b1d56a73e9c0c44675cee498744fc82",
+      "teacher": [
+        78,
+        40,
+        47
+      ],
+      "resnet18_int8": [
+        47,
+        82,
+        10
+      ],
+      "class_name": "poutine",
+      "label": 78
+    },
+    {
+      "id": "prime_rib/3260842",
+      "asset": "photos/079.jpg",
+      "sha256": "6616ed4f04c8be39647e58d9d56d7ba1ee4ae2192f2d4ea046f8f958318cd4c9",
+      "teacher": [
+        79,
+        93,
+        37
+      ],
+      "resnet18_int8": [
+        79,
+        93,
+        77
+      ],
+      "class_name": "prime_rib",
+      "label": 79
+    },
+    {
+      "id": "pulled_pork_sandwich/3760542",
+      "asset": "photos/080.jpg",
+      "sha256": "05a077ea4212f79f8659720a4a992307bf7e50b9103dbf5d9cb88a5e211d6e21",
+      "teacher": [
+        80,
+        70,
+        7
+      ],
+      "resnet18_int8": [
+        70,
+        80,
+        91
+      ],
+      "class_name": "pulled_pork_sandwich",
+      "label": 80
+    },
+    {
+      "id": "ramen/3242614",
+      "asset": "photos/081.jpg",
+      "sha256": "007a78ae43399e6d8a3ac5c9d900e1944ecc77880104b9506fff52aa5909194d",
+      "teacher": [
+        81,
+        54,
+        75
+      ],
+      "resnet18_int8": [
+        81,
+        56,
+        18
+      ],
+      "class_name": "ramen",
+      "label": 81
+    },
+    {
+      "id": "ravioli/3086649",
+      "asset": "photos/082.jpg",
+      "sha256": "0a49f3aa284a137bb1899f705cca60c08c3fe609424f1b9925524ad2aa470e91",
+      "teacher": [
+        82,
+        3,
+        18
+      ],
+      "resnet18_int8": [
+        82,
+        91,
+        89
+      ],
+      "class_name": "ravioli",
+      "label": 82
+    },
+    {
+      "id": "red_velvet_cake/1802478",
+      "asset": "photos/083.jpg",
+      "sha256": "119985c88eb3095ee28ea9ad081a9bba9e2f2b62ed1b19a3cd426cb7f11b0a55",
+      "teacher": [
+        83,
+        21,
+        98
+      ],
+      "resnet18_int8": [
+        83,
+        98,
+        21
+      ],
+      "class_name": "red_velvet_cake",
+      "label": 83
+    },
+    {
+      "id": "risotto/2739060",
+      "asset": "photos/084.jpg",
+      "sha256": "41aa7ac61e93b15ceb45b415acaf0576fdef2db2dc4f69918aa08b911ff81f91",
+      "teacher": [
+        84,
+        89,
+        62
+      ],
+      "resnet18_int8": [
+        84,
+        24,
+        47
+      ],
+      "class_name": "risotto",
+      "label": 84
+    },
+    {
+      "id": "samosa/144404",
+      "asset": "photos/085.jpg",
+      "sha256": "0c3e3ad66f814fb0f11c71842201b3c02d75408d97e77d35d36bfa4044e5b936",
+      "teacher": [
+        85,
+        51,
+        32
+      ],
+      "resnet18_int8": [
+        85,
+        32,
+        52
+      ],
+      "class_name": "samosa",
+      "label": 85
+    },
+    {
+      "id": "sashimi/1225779",
+      "asset": "photos/086.jpg",
+      "sha256": "1f6ee4cda119b4bd3685de0fad0fa13143b0e77495dc6aa03ba9c1fbab6b37f6",
+      "teacher": [
+        86,
+        95,
+        79
+      ],
+      "resnet18_int8": [
+        86,
+        95,
+        79
+      ],
+      "class_name": "sashimi",
+      "label": 86
+    },
+    {
+      "id": "scallops/457077",
+      "asset": "photos/087.jpg",
+      "sha256": "23192b7b3cfd5164c3fcdc83dff3126e9153e0de260386c0bd092c32172d2fc5",
+      "teacher": [
+        87,
+        50,
+        26
+      ],
+      "resnet18_int8": [
+        87,
+        26,
+        24
+      ],
+      "class_name": "scallops",
+      "label": 87
+    },
+    {
+      "id": "seaweed_salad/3270222",
+      "asset": "photos/088.jpg",
+      "sha256": "025534b4a54b10d74204b33274688d2d3c39bc0aa45698ad7d4c51a1e9442d39",
+      "teacher": [
+        88,
+        84,
+        29
+      ],
+      "resnet18_int8": [
+        88,
+        84,
+        5
+      ],
+      "class_name": "seaweed_salad",
+      "label": 88
+    },
+    {
+      "id": "shrimp_and_grits/552618",
+      "asset": "photos/089.jpg",
+      "sha256": "1998f9d284fc82a2100efd74cf1c6610c6f6c1ab76b727cfa2099d264c075df6",
+      "teacher": [
+        89,
+        47,
+        87
+      ],
+      "resnet18_int8": [
+        89,
+        47,
+        62
+      ],
+      "class_name": "shrimp_and_grits",
+      "label": 89
+    },
+    {
+      "id": "spaghetti_bolognese/3248158",
+      "asset": "photos/090.jpg",
+      "sha256": "19d5953fee0e630138b343078ac8d615c01296a5ea7f79be5552e7d5e034a104",
+      "teacher": [
+        91,
+        90,
+        81
+      ],
+      "resnet18_int8": [
+        90,
+        91,
+        93
+      ],
+      "class_name": "spaghetti_bolognese",
+      "label": 90
+    },
+    {
+      "id": "spaghetti_carbonara/1804630",
+      "asset": "photos/091.jpg",
+      "sha256": "39d5cb707269e3db8114522cb5f8a75c8f4eabc30eb1af6b8126c83f55b196f6",
+      "teacher": [
+        91,
+        90,
+        62
+      ],
+      "resnet18_int8": [
+        91,
+        90,
+        67
+      ],
+      "class_name": "spaghetti_carbonara",
+      "label": 91
+    },
+    {
+      "id": "spring_rolls/3619897",
+      "asset": "photos/092.jpg",
+      "sha256": "15c5ba38037f7cb1568844bbd804c72a3ca6e3e514ac5199a27b3398cfed2bc1",
+      "teacher": [
+        92,
+        20,
+        38
+      ],
+      "resnet18_int8": [
+        92,
+        38,
+        85
+      ],
+      "class_name": "spring_rolls",
+      "label": 92
+    },
+    {
+      "id": "steak/504349",
+      "asset": "photos/093.jpg",
+      "sha256": "3f74acffa696d66b6d77f421b1d96825b04593bf9725603812792c709ffc1fd8",
+      "teacher": [
+        93,
+        79,
+        37
+      ],
+      "resnet18_int8": [
+        93,
+        37,
+        77
+      ],
+      "class_name": "steak",
+      "label": 93
+    },
+    {
+      "id": "strawberry_shortcake/1196710",
+      "asset": "photos/094.jpg",
+      "sha256": "0569391c82e00281ff95ef0d440b1b8a0a86d567feeffcacccf4c5a23ceca3ad",
+      "teacher": [
+        94,
+        99,
+        17
+      ],
+      "resnet18_int8": [
+        94,
+        17,
+        27
+      ],
+      "class_name": "strawberry_shortcake",
+      "label": 94
+    },
+    {
+      "id": "sushi/1245193",
+      "asset": "photos/095.jpg",
+      "sha256": "77d0db13939e092baed6793304c2dfa63026e0e63638e23bbf0d9b29310d2262",
+      "teacher": [
+        95,
+        86,
+        76
+      ],
+      "resnet18_int8": [
+        95,
+        86,
+        76
+      ],
+      "class_name": "sushi",
+      "label": 95
+    },
+    {
+      "id": "tacos/622425",
+      "asset": "photos/096.jpg",
+      "sha256": "43f4048fee5c4d732b3171f16bb6ef471870945b924e760d9786abef017b8bb3",
+      "teacher": [
+        96,
+        11,
+        36
+      ],
+      "resnet18_int8": [
+        96,
+        11,
+        36
+      ],
+      "class_name": "tacos",
+      "label": 96
+    },
+    {
+      "id": "takoyaki/893088",
+      "asset": "photos/097.jpg",
+      "sha256": "290f4a3fb0a45effd8400e6052611f847958dda72b7e7291f60faf3978c9c293",
+      "teacher": [
+        97,
+        7,
+        74
+      ],
+      "resnet18_int8": [
+        97,
+        10,
+        6
+      ],
+      "class_name": "takoyaki",
+      "label": 97
+    },
+    {
+      "id": "tiramisu/2026255",
+      "asset": "photos/098.jpg",
+      "sha256": "2021e589bb82df2c12d6915cca27c6897b13da5a4a3ebdb59076ae947d7d3a2e",
+      "teacher": [
+        98,
+        8,
+        22
+      ],
+      "resnet18_int8": [
+        98,
+        49,
+        14
+      ],
+      "class_name": "tiramisu",
+      "label": 98
+    },
+    {
+      "id": "tuna_tartare/884242",
+      "asset": "photos/099.jpg",
+      "sha256": "11dd552f13ca09ef4f984ebc67b965499503ea928cf362cf2272cbeec1ec9c06",
+      "teacher": [
+        99,
+        4,
+        8
+      ],
+      "resnet18_int8": [
+        99,
+        4,
+        15
+      ],
+      "class_name": "tuna_tartare",
+      "label": 99
+    },
+    {
+      "id": "waffles/1648664",
+      "asset": "photos/100.jpg",
+      "sha256": "103779287f2f2d4e021f4230a91f1f62143a5f8655370e4bf4ebfa45824b767a",
+      "teacher": [
+        100,
+        5,
+        73
+      ],
+      "resnet18_int8": [
+        100,
+        82,
+        47
+      ],
+      "class_name": "waffles",
+      "label": 100
+    }
+  ],
+  "models": {
+    "teacher": {
+      "model": "teacher",
+      "label": "ResNet-50 FP32",
+      "top1_percent": "85.8970297029703",
+      "top3_percent": "95.17623762376238",
+      "export_bytes": "94797844",
+      "export_mb": "94.797844",
+      "median_forward_ms": "54.619844",
+      "p95_jpeg_to_top3_ms": "70.5639607",
+      "sampled_peak_pss_mib_mean": "205.66634114583334",
+      "sampled_peak_pss_mib_min": "205.125",
+      "sampled_peak_pss_mib_max": "206.2119140625",
+      "pte_sha256": "5a8ebdc194825bcd9472470f76faea098cfd054d53a367b5a7c9cfd82eeb7831"
+    },
+    "resnet18_int8": {
+      "model": "resnet18_int8",
+      "label": "ResNet-18 KD INT8",
+      "top1_percent": "82.37227722772278",
+      "top3_percent": "93.61980198019802",
+      "export_bytes": "11307796",
+      "export_mb": "11.307796",
+      "median_forward_ms": "5.822383",
+      "p95_jpeg_to_top3_ms": "12.7664993",
+      "sampled_peak_pss_mib_mean": "118.7373046875",
+      "sampled_peak_pss_mib_min": "117.5537109375",
+      "sampled_peak_pss_mib_max": "120.4990234375",
+      "pte_sha256": "cef57b2a723b5f424f78363e051fa09f6bc87589fa703150a58f303ece26be75"
+    }
+  },
+  "threads": 4,
+  "batch": 1,
+  "accuracy_images": 25250,
+  "latency_requests_per_model": 303,
+  "memory_repeats": 3,
+  "device": "Galaxy S24+",
+  "display_labels_sha256": "8575b300a50078f654be9dec7ae3a77d5b7619edd4854ef88261e6e620e9da3f",
+  "sources": {
+    "android/app/src/hw2/assets/reference.json": "ede2455f2a8c444fce2f50ebab21dc7414ee95d0aca7a74162b87f564c68839a",
+    "results/hw2/android/summary.json": "34e1e35ce4b849c2beb1dff80cecf6d2a93cf231323eac7f7f710991c6dcce84",
+    "results/hw2/report_metrics.csv": "58cd3513612ecf2ac8739558d597f9ccc5a1004507e83ea3af30a7a54f3de5a0"
+  }
+}
